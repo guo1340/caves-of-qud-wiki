@@ -128,19 +128,19 @@
       "title": "Physical Mutations",
       "sub": "Mutations",
       "href": "/mutations/physical-mutations/",
-      "tags": "Physical mutations create durable, kinetic characters who solve problems with bodies adapted for Qud. Multiple Arms Wings Regeneration Carapace Heightened Quickness Multiple Arms Wings Regeneration"
+      "tags": "Choose Multiple Legs for movement or Heightened Quickness for faster actions. Compare two ways to spend the last four mutation points. Multiple Legs costs 5 Heightened Quickness costs 3 Multiple Arms or Wings costs 4 Rapid advancement starts at level 5 Which part of a fight feels too slow? Read the two numbers separately Spend the last four points on arms or wings Pick a rapid advancement"
     },
     {
       "title": "Mental Mutations",
       "sub": "Mutations",
       "href": "/mutations/mental-mutations/",
-      "tags": "Mental mutations are power, information and danger bound together. Clairvoyance Teleportation Temporal Fugue Light Manipulation Pyrokinesis Clairvoyance Teleportation Temporal Fugue"
+      "tags": "Track how firing Lase reduces your light, how Ego changes mental mutation levels and why those levels matter to psychic hunters. Light Manipulation costs 4 Lase uses one charge Clairvoyance costs 2 Ego can raise glimmer Decide how much light you can spend Scout a room before spending a shot Check Ego when several powers change together When to spend a point on Esper"
     },
     {
       "title": "Mutation Combos",
       "sub": "Mutations",
       "href": "/mutations/mutation-combos/",
-      "tags": "Strong mutation builds are less about one power and more about overlapping answers. Mobility plus ranged damage Vision plus teleportation Extra limbs plus melee Regeneration plus armor Crowd control plus escape Mobility plus ranged damage Vision plus teleportation Extra limbs plus melee"
+      "tags": "Spend 12 points on a scout who can teleport or a ranged fighter with a moving force field. Check the landing area or the field before committing. Mixed Mutated Human builds 12 points without a defect Skip Esper and Chimera Teleportation costs 5 Force Bubble costs 4 Choose a way out before choosing damage Scout with Clairvoyance and Teleportation Fight at range behind Force Bubble Check what can interrupt either plan"
     },
     {
       "title": "Mutation Tier List",

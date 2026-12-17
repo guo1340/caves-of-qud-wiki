@@ -605,219 +605,269 @@
       "category": "mutations",
       "id": "physical-mutations",
       "title": "Physical Mutations",
-      "summary": "Physical mutations create durable, kinetic characters who solve problems with bodies adapted for Qud.",
+      "summary": "Choose Multiple Legs for movement or Heightened Quickness for faster actions. Compare two ways to spend the last four mutation points.",
       "stats": [
-        "Multiple Arms",
-        "Wings",
-        "Regeneration",
-        "Carapace",
-        "Heightened Quickness"
+        "Multiple Legs costs 5",
+        "Heightened Quickness costs 3",
+        "Multiple Arms or Wings costs 4",
+        "Rapid advancement starts at level 5"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Physical mutations create durable, kinetic characters who solve problems with bodies adapted for Qud.</p>"
+          "h": "Which part of a fight feels too slow?",
+          "body": "<p>If enemies catch you while you retreat, take <strong>Multiple Legs</strong>. If they close the gap while you attack or reload, try <strong>Heightened Quickness</strong>. You can also take both on a Mutated Human.</p><p>At mutation level 1, Multiple Legs gives <strong>+20 movement speed</strong> and raises carrying capacity by 6%. Movement speed affects the cost of moving. Heightened Quickness gives <strong>+15 Quickness</strong> at level 1. Quickness affects actions in general, including movement, attacks and reloading.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Multiple Arms",
-            "Wings",
-            "Regeneration",
-            "Carapace",
-            "Heightened Quickness"
-          ]
+          "h": "Read the two numbers separately",
+          "body": "<p>Suppose both stats start at 100 and nothing else modifies them. With both mutations at level 1 you have <strong>120 movement speed</strong> and <strong>115 Quickness</strong>. When you stop to reload, only the Quickness bonus helps with that action. Use the <a href=\"/beginner-guide/combat-basics/\">combat guide</a> to plan your next move.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Spend the last four points on arms or wings",
+          "body": "<p>Start with 12 mutation points and skip defects and morphotypes for this example. Multiple Legs costs 5 and Heightened Quickness costs 3, leaving 4. Unspent creation points disappear when you start the game.</p><p><strong>Multiple Arms</strong> costs 4. It adds two arms and hands. Weapons in the extra hands get a chance to join a melee attack. Plan around the attack you initiate, since the extra swings can fail to happen.</p><p><strong>Wings</strong> also costs 4. Choose it if you want to fly outdoors. You cannot take off underground, so keep an ordinary retreat route when descending. For natural armor and healing instead, see the <a href=\"/beginner-guide/starting-builds/\">Carapace and Regeneration build</a>.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Pick a rapid advancement",
+          "body": "<p>At character level 5 and every 10 levels after that, you can give one eligible physical mutation a permanent bonus of three levels. The effect can be limited by your character level. Check the effective level before counting on the full increase.</p><p>If your last close call came while standing still to fire, I would advance Heightened Quickness. If it came while making a long retreat, I would advance Multiple Legs.</p>"
         }
       ],
       "related": [
         {
-          "label": "Multiple Arms",
-          "href": "/mutations/"
+          "href": "/mutations/mutation-combos/",
+          "label": "Compare two mixed builds"
         },
         {
-          "label": "Wings",
-          "href": "/mutations/"
+          "href": "/mutations/mental-mutations/",
+          "label": "Manage Lase charges and glimmer"
         },
         {
-          "label": "Regeneration",
-          "href": "/mutations/"
+          "href": "/beginner-guide/starting-builds/",
+          "label": "Build a Marauder from scratch"
+        },
+        {
+          "href": "/beginner-guide/combat-basics/",
+          "label": "Practice combat basics"
+        },
+        {
+          "href": "/builds/best-builds/",
+          "label": "Compare starting builds"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Unmodded PC base game, custom Mutated Human. Mutation costs use wiki records for 2.0.206.63. Stat examples use mutation level 1. Check your displayed bonuses on other branches.",
+      "references": [
+        {
+          "label": "Starting points and rapid advancement",
+          "url": "https://wiki.cavesofqud.com/wiki/Mutations"
+        },
+        {
+          "label": "Multiple Legs bonuses by level",
+          "url": "https://wiki.cavesofqud.com/wiki/Multiple_Legs"
+        },
+        {
+          "label": "Heightened Quickness bonuses by level",
+          "url": "https://wiki.cavesofqud.com/wiki/Heightened_Quickness"
+        },
+        {
+          "label": "Movement speed and action costs",
+          "url": "https://wiki.cavesofqud.com/wiki/Movement_speed"
+        },
+        {
+          "label": "Quickness, reloading and attacks",
+          "url": "https://wiki.cavesofqud.com/wiki/Quickness"
+        },
+        {
+          "label": "Extra hands and attack chances",
+          "url": "https://wiki.cavesofqud.com/wiki/Multiple_Arms"
+        },
+        {
+          "label": "Flight and underground limits",
+          "url": "https://wiki.cavesofqud.com/wiki/Wings"
+        }
       ]
     },
     {
       "category": "mutations",
       "id": "mental-mutations",
       "title": "Mental Mutations",
-      "summary": "Mental mutations are power, information and danger bound together.",
+      "summary": "Track how firing Lase reduces your light, how Ego changes mental mutation levels and why those levels matter to psychic hunters.",
       "stats": [
-        "Clairvoyance",
-        "Teleportation",
-        "Temporal Fugue",
-        "Light Manipulation",
-        "Pyrokinesis"
+        "Light Manipulation costs 4",
+        "Lase uses one charge",
+        "Clairvoyance costs 2",
+        "Ego can raise glimmer"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Mental mutations are power, information and danger bound together.</p>"
+          "h": "Decide how much light you can spend",
+          "body": "<p>Take <strong>Light Manipulation</strong> for 4 mutation points if you want both a ranged attack and light underground. Turn on Ambient Light. Every shot of <strong>Lase</strong> uses one charge and shrinks your light radius by one tile.</p><p>At effective mutation level 1 you have four charges when full. Fire three times before a recharge and you have <strong>one charge and a light radius of one tile</strong>. Fire again and both the light and your next shot are unavailable until you recover a charge. If this is your only light, consider moving while you can still see.</p><p>One charge returns every 15 turns up to the maximum. The recharge cycle runs independently of firing, so the time until the next charge depends on where you are in that cycle.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Clairvoyance",
-            "Teleportation",
-            "Temporal Fugue",
-            "Light Manipulation",
-            "Pyrokinesis"
-          ]
+          "h": "Scout a room before spending a shot",
+          "body": "<p><strong>Clairvoyance</strong> costs 2 points at creation. Select a tile in your current zone to see the area around it for a limited time, even beyond an intervening wall. Check for a second enemy or another exit before moving into the doorway.</p><p>Normality can interfere with activation or hide part of the area. If you cannot see the floor you need, scout another way. The <a href=\"/mutations/mutation-combos/\">Teleportation example</a> shows why the edge of your view matters.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Check Ego when several powers change together",
+          "body": "<p>The modifier beside your Ego affects the effective levels of mental mutations. An Ego of 16 gives a modifier of zero. At 18 it is +1. If you lose that bonus, the extra levels can go away too.</p><p>Suppose your only mental mutations are Light Manipulation at level 2 and Clairvoyance at level 3. Assume your character level allows the bonuses and no other effects change glimmer. At Ego 16 the two levels add up to <strong>5 glimmer</strong>. At Ego 18 they become 3 and 4, for <strong>7 glimmer</strong>.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "When to spend a point on Esper",
+          "body": "<p>Higher glimmer can attract psychic hunters. Check your mental mutation levels after an Ego change, especially if you have many powers. The points you paid to choose those powers at creation are separate from their current levels.</p><p>Choose <a href=\"/builds/esper-build/\">Esper</a> for 1 point if you want to restrict future mutation choices to mental powers. Leave Esper and Chimera off if you want to combine these powers with <a href=\"/mutations/physical-mutations/\">physical mutations</a>.</p>"
         }
       ],
       "related": [
         {
-          "label": "Clairvoyance",
-          "href": "/mutations/"
+          "href": "/mutations/mutation-combos/",
+          "label": "Compare two mixed builds"
         },
         {
-          "label": "Teleportation",
-          "href": "/mutations/"
+          "href": "/mutations/physical-mutations/",
+          "label": "Choose movement or action speed"
         },
         {
-          "label": "Temporal Fugue",
-          "href": "/mutations/"
+          "href": "/builds/esper-build/",
+          "label": "Build an Esper with Sunder Mind"
+        },
+        {
+          "href": "/beginner-guide/combat-basics/",
+          "label": "Practice combat basics"
+        },
+        {
+          "href": "/builds/best-builds/",
+          "label": "Compare starting builds"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Unmodded PC base game, custom Mutated Human. The wiki lists these powers for 2.0.206.63 and the Esper morphotype for 2.0.201.48. Examples use effective mutation levels. Hunter odds and thresholds are outside this guide.",
+      "references": [
+        {
+          "label": "Lase charges and the light radius",
+          "url": "https://wiki.cavesofqud.com/wiki/Light_Manipulation"
+        },
+        {
+          "label": "Remote vision and limits",
+          "url": "https://wiki.cavesofqud.com/wiki/Clairvoyance"
+        },
+        {
+          "label": "How normality can disrupt vision",
+          "url": "https://wiki.cavesofqud.com/wiki/Normality"
+        },
+        {
+          "label": "Ego and attribute modifiers",
+          "url": "https://wiki.cavesofqud.com/wiki/Attributes"
+        },
+        {
+          "label": "Mental levels and morphotype costs",
+          "url": "https://wiki.cavesofqud.com/wiki/Mutations"
+        },
+        {
+          "label": "Glimmer and psychic hunters",
+          "url": "https://wiki.cavesofqud.com/wiki/Glimmer"
+        },
+        {
+          "label": "Esper selection restrictions",
+          "url": "https://wiki.cavesofqud.com/wiki/Esper"
+        }
       ]
     },
     {
       "category": "mutations",
       "id": "mutation-combos",
       "title": "Mutation Combos",
-      "summary": "Strong mutation builds are less about one power and more about overlapping answers.",
+      "summary": "Spend 12 points on a scout who can teleport or a ranged fighter with a moving force field. Check the landing area or the field before committing.",
       "stats": [
-        "Mobility plus ranged damage",
-        "Vision plus teleportation",
-        "Extra limbs plus melee",
-        "Regeneration plus armor",
-        "Crowd control plus escape"
+        "Mixed Mutated Human builds",
+        "12 points without a defect",
+        "Skip Esper and Chimera",
+        "Teleportation costs 5",
+        "Force Bubble costs 4"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Strong mutation builds are less about one power and more about overlapping answers.</p>"
+          "h": "Choose a way out before choosing damage",
+          "body": "<p>Pick the scout if you want to see past walls and move around danger. Pick the ranged fighter if you would rather keep attacking while you back away. Both examples use <strong>12 mutation points</strong> at character creation.</p><p>Choose Mutated Human, take no defect and skip both morphotypes. Esper restricts you to mental mutations and Chimera to physical ones. Each build below combines the two kinds.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Mobility plus ranged damage",
-            "Vision plus teleportation",
-            "Extra limbs plus melee",
-            "Regeneration plus armor",
-            "Crowd control plus escape"
-          ]
+          "h": "Scout with Clairvoyance and Teleportation",
+          "body": "<p>Spend <strong>2 on Clairvoyance, 5 on Teleportation and 5 on Multiple Legs</strong>. Use Clairvoyance to reveal an area in the current zone. Teleport can target a visible or previously explored tile. Check the whole highlighted landing area before confirming.</p><p>At effective level 1, Clairvoyance shows a radius of <strong>4 tiles</strong> around your target. Teleportation has an uncertainty radius of <strong>12 tiles</strong>. Even with the same center, the possible landing area can reach eight tiles beyond what you just scouted.</p><p>If you only know the room in the middle, leave Teleport ready and use the <a href=\"/mutations/physical-mutations/\">movement bonus from Multiple Legs</a> to retreat along known ground. The destination is random within the marked area, and an obstructed landing can shift you or make the jump fail.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Fight at range behind Force Bubble",
+          "body": "<p>Take <strong>Force Bubble, Light Manipulation and Regeneration</strong> for 4 points each. Raise the bubble to put a moving barrier between you and nearby enemies. You can fire ranged mutations through your own field, so try Lase while moving toward an exit.</p><p>Watch your <a href=\"/mutations/mental-mutations/\">remaining light charges</a> and the barrier duration. Regeneration lets natural healing work in combat. If you need more time to heal, back away while the field still holds.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Check what can interrupt either plan",
+          "body": "<p>Normality can prevent Teleportation and bring down force fields. A phased creature can pass through the bubble. If your escape depends on either power, identify a walkable path before you close in.</p>"
         }
       ],
       "related": [
         {
-          "label": "Mobility plus ranged damage",
-          "href": "/mutations/"
+          "href": "/mutations/physical-mutations/",
+          "label": "Choose movement or action speed"
         },
         {
-          "label": "Vision plus teleportation",
-          "href": "/mutations/"
+          "href": "/mutations/mental-mutations/",
+          "label": "Manage Lase charges and glimmer"
         },
         {
-          "label": "Extra limbs plus melee",
-          "href": "/mutations/"
+          "href": "/builds/esper-build/",
+          "label": "Build an Esper with Sunder Mind"
+        },
+        {
+          "href": "/beginner-guide/starting-builds/",
+          "label": "Build a Marauder from scratch"
+        },
+        {
+          "href": "/beginner-guide/combat-basics/",
+          "label": "Practice combat basics"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Unmodded PC base game, custom Mutated Human. Mutation costs use wiki records for 2.0.206.63. Radii assume both powers are at effective level 1. Check costs again on other branches.",
+      "references": [
+        {
+          "label": "Creation budget and morphotype limits",
+          "url": "https://wiki.cavesofqud.com/wiki/Mutations"
+        },
+        {
+          "label": "Vision radius and exploration",
+          "url": "https://wiki.cavesofqud.com/wiki/Clairvoyance"
+        },
+        {
+          "label": "Landing radius and blocked tiles",
+          "url": "https://wiki.cavesofqud.com/wiki/Teleportation"
+        },
+        {
+          "label": "Movement bonus",
+          "url": "https://wiki.cavesofqud.com/wiki/Multiple_Legs"
+        },
+        {
+          "label": "Firing through the field and its limits",
+          "url": "https://wiki.cavesofqud.com/wiki/Force_Bubble"
+        },
+        {
+          "label": "Lase and light charges",
+          "url": "https://wiki.cavesofqud.com/wiki/Light_Manipulation"
+        },
+        {
+          "label": "Healing in combat",
+          "url": "https://wiki.cavesofqud.com/wiki/Regeneration"
+        },
+        {
+          "label": "Teleport and force field disruption",
+          "url": "https://wiki.cavesofqud.com/wiki/Normality"
+        }
       ]
     },
     {

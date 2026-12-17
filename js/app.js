@@ -133,6 +133,9 @@
   }
   function renderRightNav() {
     const fieldNote = {
+      '/mutations/physical-mutations': 'Think back to the last action that left you exposed. Did you need a faster step or a faster reload?',
+      '/mutations/mental-mutations': 'Before firing your last Lase charge, check whether you have another source of light.',
+      '/mutations/mutation-combos': 'Check the edges of the teleport area. You may land well beyond the room you scouted.',
       '/': 'Check the drams left after a trade before you head out of Joppa.',
       '/beginner-guide': 'Look at a creature before closing the distance. Check its attitude and difficulty.',
       '/beginner-guide/starting-builds': 'Check your final Strength after the Marauder bonus. The bonus costs no attribute points.'

@@ -395,6 +395,7 @@ aside li a:hover, aside li a.active { background: rgba(111,255,226,.08); border-
   color: var(--muted);
   font-size: 13px;
 }
+.source-notes li a { display: inline-block; max-width: 100%; }
 .src-head { color: var(--water); font: 800 16px var(--head-font); text-transform: uppercase; }
 .src-meta { display: flex; flex-wrap: wrap; gap: 4px 18px; margin: 7px 0; }
 code { background: #020706; border: 1px solid var(--line); color: var(--amber); padding: 1px 5px; }

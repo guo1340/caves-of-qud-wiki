@@ -209,73 +209,93 @@
       "category": "beginner-guide",
       "id": "water-economy",
       "title": "Water Economy",
-      "summary": "Water is food, money, reputation pressure and route planning all at once.",
+      "summary": "Before trading, set aside fresh water for the trip out, the way home and a delay. Only the drams left over are available to spend.",
       "stats": [
-        "Trade value",
-        "Weight burden",
-        "Desert travel",
-        "Merchant planning",
-        "When to spend"
+        "1 dram of fresh water = $1",
+        "4 drams weigh 1 lb",
+        "Waterskin capacity: 64 drams",
+        "Empty waterskin: 1 lb",
+        "Full of fresh water: 17 lb"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Water is food, money, reputation pressure and route planning all at once.</p>"
+          "h": "Count what you can carry",
+          "body": "<p>Check the liquid in each container. Fresh water quenches thirst and settles trades. Salt water does neither. If you have 32 drams of fresh water in one ordinary waterskin, the water weighs 8 lb and the skin weighs 1 lb, for 9 lb total.</p><p>That skin can take another 32 drams. If a trader owes you 36 and you have no other suitable container, 4 drams won’t fit. Add a container or sell fewer goods before accepting the offer.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Trade value",
-            "Weight burden",
-            "Desert travel",
-            "Merchant planning",
-            "When to spend"
-          ]
+          "h": "A shopping decision in Joppa",
+          "body": "<p>Suppose you’re at Tam’s shop in <a href=\"/maps/joppa/\">Joppa</a> before an expedition to Red Rock, two parasangs north. These are sample prices and allowances. Use the offers and water count in your own game.</p><ol><li><strong>Plan the trip.</strong> Allow 7 drams for getting there and exploring, 9 to get back and 4 for delays. You need 7 + 9 + 4 = 20 drams at departure. If you have only 17, you’re 3 short before buying anything. Sell goods for water or shorten the trip.</li><li><strong>Set a spending limit.</strong> With 32 drams, you can spend 32 − 20 = 12. For another trip, subtract your own travel allowances and buffer from your current water. A negative result is a shortage.</li><li><strong>Check the difference.</strong> Suppose Tam asks $18 for equipment and offers $5 for your goods. You owe 13 drams, one over budget. If you can offer goods worth $8 in total, you owe 10 drams instead. Pay that and you leave with 22.</li></ol>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "When to turn back at Red Rock",
+          "body": "<p>At each stop, compare your remaining fresh water with <strong>the cost of getting home from here plus your buffer</strong>. Recheck both before going deeper. Getting lost can force you off the world map until you regain your bearings.</p><p>Suppose travel and exploration used 9 drams instead of 7. You have 22 − 9 = 13 left. If the way back still looks like 9 drams, the other 4 are your buffer. <strong>Turn back now.</strong> Spending even 1 more dram exploring would leave only 3 spare. If the return costs 9 as planned, you arrive with 4.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Estimate your next trip",
+          "body": "<p>Record your water count at departure, at the turn and back in town. For each leg, add water collected to the starting count, then subtract water paid out and the ending count. The result includes any other losses, so flag spills or leaks before using it to plan a similar journey.</p><p>Keep records for the same character and game build. Diaspora hotfix 213.21 addressed thirst failing to decrease on the world map. Patch 213.23 addressed occasional automatic sipping there. Recheck old measurements after changing builds.</p>"
         }
       ],
       "related": [
         {
-          "label": "Trade value",
-          "href": "/beginner-guide/"
+          "label": "Joppa",
+          "href": "/maps/joppa/"
         },
         {
-          "label": "Weight burden",
-          "href": "/beginner-guide/"
+          "label": "Salt Marshes",
+          "href": "/maps/salt-marshes/"
         },
         {
-          "label": "Desert travel",
-          "href": "/beginner-guide/"
+          "label": "Reputation Basics",
+          "href": "/beginner-guide/reputation-basics/"
+        },
+        {
+          "label": "Combat Basics",
+          "href": "/beginner-guide/combat-basics/"
+        },
+        {
+          "label": "Starting Builds",
+          "href": "/beginner-guide/starting-builds/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Unmodded Joppa start. The official wiki lists water data from 2.0.201.72 and waterskin data from 2.0.207.99. Trip allowances are examples, with no fixed rate per parasang.",
+      "references": [
+        {
+          "label": "Water — fresh and salty water, weight per dram",
+          "url": "https://wiki.cavesofqud.com/wiki/Water"
+        },
+        {
+          "label": "Waterskin — weight and capacity",
+          "url": "https://wiki.cavesofqud.com/wiki/Waterskin"
+        },
+        {
+          "label": "Trading — balancing an offer and receiving payment",
+          "url": "https://wiki.cavesofqud.com/wiki/Trading"
+        },
+        {
+          "label": "Joppa — Tam and other residents",
+          "url": "https://wiki.cavesofqud.com/wiki/Joppa"
+        },
+        {
+          "label": "Red Rock — location relative to Joppa",
+          "url": "https://wiki.cavesofqud.com/wiki/Red_Rock"
+        },
+        {
+          "label": "World map — getting lost",
+          "url": "https://wiki.cavesofqud.com/wiki/World_map"
+        },
+        {
+          "label": "Freehold Games — Diaspora 213.21 thirst fix",
+          "url": "https://steamcommunity.com/games/333640/announcements/detail/681895385810077014"
+        },
+        {
+          "label": "Freehold Games — 213.23 automatic sipping fix",
+          "url": "https://steamcommunity.com/games/333640/announcements/detail/681895385810077110"
+        }
       ]
     },
     {

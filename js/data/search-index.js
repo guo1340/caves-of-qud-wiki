@@ -98,7 +98,7 @@
       "title": "Water Economy",
       "sub": "Beginner Guide",
       "href": "/beginner-guide/water-economy/",
-      "tags": "Water is food, money, reputation pressure and route planning all at once. Trade value Weight burden Desert travel Merchant planning When to spend Trade value Weight burden Desert travel"
+      "tags": "Before trading, set aside fresh water for the trip out, the way home and a delay. Only the drams left over are available to spend. 1 dram of fresh water = $1 4 drams weigh 1 lb Waterskin capacity: 64 drams Empty waterskin: 1 lb Full of fresh water: 17 lb Count what you can carry A shopping decision in Joppa When to turn back at Red Rock Estimate your next trip"
     },
     {
       "title": "Combat Basics",

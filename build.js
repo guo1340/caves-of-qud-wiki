@@ -167,7 +167,13 @@ function headBlock(route) {
   );
 }
 function buildPage(template, route) {
-  let html = template;
+  let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
+  if (route === '/') {
+    html = html.replace('</head>', '  <script defer src="/js/hub-news.js"></script>\n  </head>');
+  }
+  if (M.routeInfo(route).kind === 'info') {
+    html = html.replace(/\s*<script\b[^>]*\bsrc="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, '');
+  }
   html = html.replace(
     /<!-- coq:head -->[\s\S]*?<!-- \/coq:head -->/,
     "<!-- coq:head -->\n" + headBlock(route) + "\n    <!-- /coq:head -->",
@@ -208,7 +214,7 @@ function writeSitemap(allRoutes) {
     .map((r) => {
       const loc = D.site.baseUrl + (r === "/" ? "/" : r + "/");
       const depth = r.split("/").filter(Boolean).length;
-      return `  <url><loc>${loc}</loc><lastmod>${D.site.lastUpdated}</lastmod><changefreq>${r === "/" ? "daily" : "weekly"}</changefreq><priority>${r === "/" ? "1.0" : depth === 1 ? "0.8" : "0.7"}</priority></url>`;
+      return `  <url><loc>${loc}</loc><lastmod>${M.routeInfo(r).page?.lastUpdated || D.site.lastUpdated}</lastmod><changefreq>${r === "/" ? "daily" : "weekly"}</changefreq><priority>${r === "/" ? "1.0" : depth === 1 ? "0.8" : "0.7"}</priority></url>`;
     })
     .join("\n");
   fs.writeFileSync(

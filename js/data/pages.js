@@ -4493,147 +4493,114 @@
     {
       "category": "updates",
       "id": "patch-notes",
-      "title": "Patch Notes",
-      "summary": "Patch notes matter because Qud systems, balance and mod compatibility can shift meaningfully.",
+      "title": "Patch Notes for Diaspora and Autoexplore",
+      "summary": "Check Diaspora claw and thirst fixes in 213.23, compare Standard and Performance autoexplore in 211.55 and learn when digging starts.",
       "stats": [
-        "Version changes",
-        "New content",
-        "Balance",
-        "Bug fixes",
-        "Mod impact"
+        "213.23",
+        "211.55",
+        "211.50",
+        "Autoexplore",
+        "Domination",
+        "Digging"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Patch notes matter because Qud systems, balance and mod compatibility can shift meaningfully.</p>"
+          "h": "December 13, 2026 · 213.23 hotfix",
+          "body": "<p>Burrowing crab claws could behave like short blades even after you selected another mode. If that happened in your run, verify that you have 213.23 or a later build containing the fix before reworking your skill choices.</p><p>The same patch corrected unintended drinking on the world map. If you are troubleshooting water use, note your build and compare the amount carried before and after a short trip. For the expansion setup and earlier hotfixes, see <a href=\"/updates/recent-updates/\">Diaspora on Steam</a>.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Version changes",
-            "New content",
-            "Balance",
-            "Bug fixes",
-            "Mod impact"
-          ]
+          "h": "September 23, 2026 · Two ways to autoexplore in 211.55",
+          "body": "<p><strong>Start with Standard</strong> if you like the older route choices. Freehold made it the default. Switch to Performance if calculating paths makes exploration sluggish on your machine. It reduces CPU demand but can send your character on a longer route.</p><p>A machine that responds faster can still spend more in-game turns getting across a room. When a short route matters, stop autoexplore and steer through the narrow passage yourself. To compare modes, watch both the delay between moves and how often your character retraces a corridor.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "When Domination breaks",
+          "body": "<p>The same patch stops autoexplore when Domination ends. If movement halts at that moment, check which body you are controlling and what is in view before pressing the key again. A new route can be a poor choice from a different starting position.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "July 4, 2026 · What triggers digging in 211.50?",
+          "body": "<p>Freehold restricted automatic digging to reaching an object of interest that you have already revealed. If you are trying to search behind an unexplored wall, choose the excavation yourself. If autoexplore unexpectedly starts digging, look for a known target on the far side.</p><p>The patch also made autoexplore more likely to keep its target after an interruption. If your character heads back toward the same distant item, walk manually to the area you meant to investigate instead of repeatedly restarting the command.</p>"
         }
       ],
       "related": [
         {
-          "label": "Version changes",
-          "href": "/updates/"
+          "label": "Beginner guide",
+          "href": "/beginner-guide/beginner-guide/"
         },
         {
-          "label": "New content",
-          "href": "/updates/"
-        },
-        {
-          "label": "Balance",
-          "href": "/updates/"
+          "label": "Mental mutations",
+          "href": "/mutations/mental-mutations/"
         }
       ],
-      "sources": [
-        "officialWiki",
-        "officialSite"
+      "lastUpdated": "2026-12-17",
+      "releaseSources": [
+        {
+          "label": "Caves of Qud · Build 213.23",
+          "url": "https://steamcommunity.com/games/333640/announcements/detail/681895385810077110"
+        },
+        {
+          "label": "Freehold Games · 211.55 autoexplore patch",
+          "url": "https://freeholdgames.itch.io/cavesofqud/devlog/1675043/autoexplore-patch-september-23-2026"
+        },
+        {
+          "label": "Freehold Games · 211.50 maintenance patch",
+          "url": "https://freeholdgames.itch.io/cavesofqud/devlog/1574536/maintenance-patch-july-4-2026"
+        }
       ]
     },
     {
       "category": "updates",
       "id": "recent-updates",
-      "title": "Recent Updates",
-      "summary": "Recent updates help returning players relearn what the archive has remembered.",
+      "title": "How to Start Diaspora on Steam",
+      "summary": "Find the new animal and plant choices, protect your original save and check which Diaspora hotfix covers a missing skill or a changed trait.",
       "stats": [
-        "Major changes",
-        "Compatibility",
-        "New mechanics",
-        "Community discoveries",
-        "Article refreshes"
+        "December 9, 2026",
+        "Early Access",
+        "Steam branch",
+        "213.20",
+        "213.21"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Recent updates help returning players relearn what the archive has remembered.</p>"
+          "h": "December 9, 2026 · Getting the expansion to appear",
+          "body": "<p>The Diaspora expansion launched in Early Access on a separate Steam branch. If you own the DLC but the character creator still looks familiar, check both the Steam branch and the content settings in Qud.</p><p><strong>On first launch</strong>, accept the prompt to switch to the <code>diaspora</code> branch. The game closes while Steam downloads the build. Once the download finishes, reopen Qud and check that Diaspora is enabled under Mods on the main menu.</p><p>Start a fresh character to see the full set of changes. Look for an animal or plant stock, such as a frog or vine, or the new True Kin choices from the Great Rondures. Freehold recommends backing up an existing save before trying to bring it across.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Major changes",
-            "Compatibility",
-            "New mechanics",
-            "Community discoveries",
-            "Article refreshes"
-          ]
+          "h": "December 11 · Skills and weapons in 213.20",
+          "body": "<p>If you can equip a cestus or maw but cannot use a weapon skill, check your build before abandoning the character. The 213.20 patch addressed this combination. It also corrected water ritual skill labels and a problem opening the Skills screen with the expansion disabled.</p><p>For a vine with burrowing claws, turn the claws off and try climbing again. This specific interaction changed in 213.20.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
-        },
-        {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "December 12 · Character creation in 213.21",
+          "body": "<p>Randomizing mutations now keeps species traits. Pick your species first, note its traits, then reroll the mutations. You should no longer have to choose between keeping the traits and trying a different random build.</p><p>The patch also fixed a problem where thirst failed to drop during world travel. A later patch addressed a separate issue with automatic drinking. If a report describes water use, ask which version the player was running.</p>"
         }
       ],
       "related": [
         {
-          "label": "Major changes",
-          "href": "/updates/"
+          "label": "Starting builds",
+          "href": "/beginner-guide/starting-builds/"
         },
         {
-          "label": "Compatibility",
-          "href": "/updates/"
-        },
-        {
-          "label": "New mechanics",
-          "href": "/updates/"
+          "label": "Mutation combos",
+          "href": "/mutations/mutation-combos/"
         }
       ],
-      "sources": [
-        "officialWiki",
-        "officialSite"
+      "lastUpdated": "2026-12-17",
+      "releaseSources": [
+        {
+          "label": "Caves of Qud · Diaspora launch and Steam setup",
+          "url": "https://steamcommunity.com/games/333640/announcements/detail/711168036880517657"
+        },
+        {
+          "label": "Caves of Qud · 213.20 fixes",
+          "url": "https://steamcommunity.com/games/333640/announcements/detail/681895385810076256"
+        },
+        {
+          "label": "Caves of Qud · 213.21 changes",
+          "url": "https://steamcommunity.com/games/333640/announcements/detail/681895385810077014"
+        },
+        {
+          "label": "Caves of Qud · 213.23 hotfix",
+          "url": "https://steamcommunity.com/games/333640/announcements/detail/681895385810077110"
+        }
       ]
     },
     {

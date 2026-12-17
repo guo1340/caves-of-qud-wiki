@@ -443,16 +443,16 @@
       "tags": "Modding Qud works best with version discipline and tested saves. Finding mods Install location Compatibility Backups Troubleshooting Finding mods Install location Compatibility"
     },
     {
-      "title": "Patch Notes",
+      "title": "Patch Notes for Diaspora and Autoexplore",
       "sub": "Updates",
       "href": "/updates/patch-notes/",
-      "tags": "Patch notes matter because Qud systems, balance and mod compatibility can shift meaningfully. Version changes New content Balance Bug fixes Mod impact Version changes New content Balance"
+      "tags": "Check Diaspora claw and thirst fixes in 213.23, compare Standard and Performance autoexplore in 211.55 and learn when digging starts. 213.23 211.55 211.50 Autoexplore Domination Digging"
     },
     {
-      "title": "Recent Updates",
+      "title": "How to Start Diaspora on Steam",
       "sub": "Updates",
       "href": "/updates/recent-updates/",
-      "tags": "Recent updates help returning players relearn what the archive has remembered. Major changes Compatibility New mechanics Community discoveries Article refreshes Major changes Compatibility New mechanics"
+      "tags": "Find the new animal and plant choices, protect your original save and check which Diaspora hotfix covers a missing skill or a changed trait. December 9, 2026 Early Access Steam branch 213.20 213.21"
     },
     {
       "title": "True Kin vs Mutant",

@@ -8,94 +8,40 @@
       "category": "beginner-guide",
       "id": "beginner-guide",
       "title": "Beginner Guide",
-      "summary": "A practical first-run plan for Caves of Qud: start safely, learn water and reputation, avoid unfair fights, and build a character with an actual escape plan.",
+      "summary": "Start in Joppa, find a merchant and choose a first errand. Practice looking at creatures and decide what you can spend before you head out.",
       "stats": [
-        "Start in Joppa while learning",
-        "Carry value, not endless water",
-        "Use Look before committing to fights",
-        "Retreat before the fight becomes dramatic",
-        "Choose Mutant or True Kin by survival plan"
+        "Roleplay has settlement checkpoints",
+        "Look at a villager first",
+        "Tam sells equipment",
+        "Mehmet offers optional work",
+        "Save fresh water for the return"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>The first lesson of Qud is that survival is a decision loop, not a stat check. You are not supposed to win every fight you see. You are supposed to identify which fights teach you something, which fights pay you, and which fights turn a promising character into another inscription in the salt.</p><p>For a first serious run, start in Joppa, talk to everyone, take the early village quests, and explore close to home before chasing strange map labels. Joppa gives you stable merchants, recognizable quest flow and a safer place to learn how water, reputation and combat tempo work.</p>"
+          "h": "Choose what happens when you die",
+          "body": "<p>Pick <strong>Roleplay</strong> if you want checkpoints at settlements. Classic has permadeath. For a first attempt, try a preset character and choose Joppa. The village has a fixed layout, so you can find your way around again with a different character.</p><p>Try your controls on a villager. Use <strong>Look</strong> from the interaction menu or press L with the default keyboard bindings. Find the attitude, equipment and rough difficulty compared with you. Try the same check on the first unfamiliar creature outside.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Most beginner deaths happen before the player understands what decision killed them. They fight one more enemy while wounded, walk into darkness without scouting, haul too much water instead of compact valuables, or assume a dangerous creature is just a tougher version of something familiar.</p><p>Good beginner play slows the game down. Qud is turn-based. You can stop, Look at enemies, check your inventory, retreat to the world map when possible, use an injector, or simply leave. The best beginner skill is not damage. It is noticing the moment a situation has stopped being profitable.</p>"
+          "h": "Find supplies and set a spending limit",
+          "body": "<p>Visit Tam for basic equipment. Check Nima Ruda for medical supplies such as bandages. Look at how much fresh water you have before agreeing to a trade. It pays for purchases and keeps you alive.</p><p>For example, with 23 drams and a personal reserve of 18, you can spend 5. If the trade would cost 7, you would leave with 16. Trim the purchase by at least 2 drams. Pick your own <a href=\"/beginner-guide/water-economy/\">return reserve</a> for the trip ahead.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Use this page as your early-game checklist. Before leaving Joppa, know how you will heal, how you will make money, how you will fight weak enemies, and how you will escape bad ones. A build with only offense feels strong until the first turret, slumberling, disease risk or psychic problem asks a question your damage cannot answer.</p><p>When exploring, stay near known landmarks until you understand zone transitions. Clear small, readable areas. Use Look on unfamiliar enemies. If something appears out of place, assume it is dangerous until proven otherwise. Qud rewards curiosity, but only when curiosity brings a return path.</p>"
+          "h": "Choose one errand",
+          "body": "<p><strong>Have a spare artifact?</strong> Talk to Argyve about a knickknack. An artifact that requires identification can qualify, including some starting items. See what he will accept before you leave town. Keep any item you need for your own escape.</p><p><strong>Want to practice travel?</strong> Ask Mehmet for work. His optional watervine quest points to Red Rock, two parasangs north. Your first outing can end as soon as you locate the place. When you do tackle the quest, bring a girshling corpse to Elder Irudad.</p>"
         },
         {
-          "h": "Strengths",
-          "list": [
-            "Joppa starts reduce early randomness while you learn core systems.",
-            "Water, trade goods and village anchors give you a stable recovery loop.",
-            "A cautious beginner route teaches combat, questing and navigation without heavy spoilers.",
-            "Learning to retreat early improves every future build.",
-            "Understanding reputation turns some threats into future allies."
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "list": [
-            "Playing too safely can delay learning how dangerous enemies actually behave.",
-            "Joppa is consistent, but it can make non-Joppa starts feel harsher later.",
-            "Beginner-friendly builds can hide bad habits if you never practice scouting.",
-            "Following quests blindly can still put you somewhere your character is not ready for.",
-            "No guide can remove Qud randomness; it can only teach better reactions."
-          ]
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Community beginner advice repeats a few themes: start in Joppa, do not be ashamed to run, use Look, respect water and do water rituals when available. Many players also recommend roleplay mode for learning because it lets you understand why a choice failed without losing the entire character every time.</p><p>Build advice varies, but the spirit is consistent: beginners need durability, a ranged or reach option, and a panic button. Players often recommend sturdy physical mutants or practical True Kin starts because they survive long enough to teach the map.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>Do not carry your entire wealth as water if compact valuables are available. Do not assume every enemy in the same area is equally safe. Do not skip early learning quests just because you found something shiny. And do not wait until you are nearly dead to retreat; by then, Qud may have already closed the door.</p><p>The quiet mistake is building for a fantasy instead of a failure point. Ask what kills this character. Darkness? Being surrounded? Armor-piercing ranged enemies? Disease? Bad reputation? Then pick skills, mutations, cybernetics and routes that answer those problems.</p>"
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>My beginner recommendation is simple: play a Joppa start, choose a build with one clear combat plan and one clear escape plan, and treat your first goal as reaching confidence rather than reaching the endgame. Learn water economy, get comfortable with Look, practice leaving fights early, and read the True Kin vs Mutant comparison before rerolling repeatedly.</p><p>Once you can reach early quest milestones reliably, branch out into stranger starts, Esper builds, cybernetics and dangerous regions. Qud opens up beautifully after the basics stop taking all of your attention.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "list": [
-            "Starting Builds: /beginner-guide/starting-builds",
-            "True Kin vs Mutant: /comparisons/true-kin-vs-mutant",
-            "Water Economy: /beginner-guide/water-economy",
-            "Best Mutations: /mutations/best-mutations",
-            "Best Builds: /builds/best-builds"
-          ]
+          "h": "Practice getting back",
+          "body": "<p>Before entering a fight, look back at the way you came. If a creature is hostile and you lack a clear route around it, turn back while you have room. Even on the surface, nearby hostiles can prevent you from going up to the world map.</p><p>Once back in town, compare your remaining water with the reserve you picked. If the trip used more than you expected, shorten the next outing. The <a href=\"/maps/joppa/\">Joppa guide</a> covers the rest of Argyve’s errands when you are ready.</p>"
         }
       ],
       "related": [
         {
-          "label": "Starting Builds",
-          "href": "/beginner-guide/starting-builds/"
+          "label": "Read a melee exchange",
+          "href": "/beginner-guide/combat-basics"
         },
         {
-          "label": "True Kin vs Mutant",
-          "href": "/comparisons/true-kin-vs-mutant/"
-        },
-        {
-          "label": "Water Economy",
-          "href": "/beginner-guide/water-economy/"
-        },
-        {
-          "label": "Best Mutations",
-          "href": "/mutations/best-mutations/"
-        },
-        {
-          "label": "Best Builds",
-          "href": "/builds/best-builds/"
-        },
-        {
-          "label": "Reputation Basics",
-          "href": "/beginner-guide/reputation-basics/"
+          "label": "Plan a water reserve",
+          "href": "/beginner-guide/water-economy"
         }
       ],
       "sources": [
@@ -103,6 +49,42 @@
         "officialSite",
         "community",
         "steam"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Unmodded PC game, Joppa start. The village reference covers 2.0.208.21. Includes a minor quest spoiler. The water reserve is an example.",
+      "references": [
+        {
+          "label": "Freehold Games · modes and presets",
+          "url": "https://store.steampowered.com/app/333640/Caves_of_Qud/"
+        },
+        {
+          "label": "Joppa · villagers and starting layout",
+          "url": "https://wiki.cavesofqud.com/wiki/Joppa"
+        },
+        {
+          "label": "Looking · controls and creature details",
+          "url": "https://wiki.cavesofqud.com/wiki/Looking"
+        },
+        {
+          "label": "Trading · paying in drams",
+          "url": "https://wiki.cavesofqud.com/wiki/Trading"
+        },
+        {
+          "label": "Water · drinking and trade",
+          "url": "https://wiki.cavesofqud.com/wiki/Water"
+        },
+        {
+          "label": "Argyve · eligible artifacts",
+          "url": "https://wiki.cavesofqud.com/wiki/Fetch_Argyve_a_Knickknack"
+        },
+        {
+          "label": "Watervine quest · route and return",
+          "url": "https://wiki.cavesofqud.com/wiki/What%27s_Eating_the_Watervine%3F"
+        },
+        {
+          "label": "World map · travel restrictions",
+          "url": "https://wiki.cavesofqud.com/wiki/World_map"
+        }
       ]
     },
     {
@@ -302,73 +284,73 @@
       "category": "beginner-guide",
       "id": "combat-basics",
       "title": "Combat Basics",
-      "summary": "Qud combat rewards positioning, patience and knowing when a monster is not your problem today.",
+      "summary": "Find out why a melee swing missed or failed to pierce armor. Compare DV, AV and penetration, then decide whether to keep fighting or sprint away.",
       "stats": [
-        "Line of sight",
-        "Kiting",
-        "Corners",
-        "Status effects",
-        "Escape consumables"
+        "DV governs evasion",
+        "AV resists penetration",
+        "PV helps pierce armor",
+        "Roll damage per penetration",
+        "Sprint before the path closes"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Qud combat rewards positioning, patience and knowing when a monster is not your problem today.</p>"
+          "h": "Read the last exchange",
+          "body": "<p>Use <strong>Look</strong> to check the creature’s equipment and approximate health. The difficulty rating compares it with you. For this example, assume an ordinary physical melee attack against a standing target in the same phase.</p><p>If you keep missing, check your accuracy against dodge value (DV). If the message log says the weapon failed to penetrate, the blow already landed. Compare penetration value (PV) with armor value (AV) before choosing another weapon.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Line of sight",
-            "Kiting",
-            "Corners",
-            "Status effects",
-            "Escape consumables"
-          ]
+          "h": "A tie against DV misses",
+          "body": "<p>For a normal swing, roll a twenty-sided die and add the Agility modifier and the weapon’s to-hit bonus. The total must <strong>exceed</strong> the defender’s DV. A natural 20 is a critical hit and connects even against higher DV.</p><p>Suppose the target has 10 DV and your only bonus is +2 from Agility. An 8 makes 10 and misses. A 9 makes 11 and hits. Rolls 9 through 20 give you 12 successful faces out of 20, a <strong>60% chance to hit</strong> under those assumptions.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "A hit can still deal no weapon damage",
+          "body": "<p>The arrow beside a weapon shows PV. The heart marks damage. Strength helps penetration on ordinary Strength-based weapons, up to the weapon’s cap. A bigger damage die helps only when the weapon gets through.</p><p>Take a weapon listed as <strong>1d4</strong>. With no penetration it deals zero direct physical damage. One penetration rolls one die for 1 to 4 damage. Two roll the damage twice for 2 to 8. Rolls of 4 and 2 would deal 6 before any other effects. Some effects can still trigger on contact even if the armor holds.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Sprint while you still have room",
+          "body": "<p>If your last attacks failed to penetrate and you have a clear path out, try Sprint. It doubles movement speed by default. It also costs 5 DV while active unless you have Hurdle. Starting from 9 DV without Hurdle, you drop to 4.</p><p>Keep moving. A melee swing while sprinting takes a penalty of 10 to hit and ends the sprint. Getting stuck can stop it too. If your escape fails, <a href=\"/beginner-guide/beginner-mistakes/\">check your load and wounds</a> before trying the same move again.</p>"
         }
       ],
       "related": [
         {
-          "label": "Line of sight",
-          "href": "/beginner-guide/"
+          "label": "Check wounds and travel problems",
+          "href": "/beginner-guide/beginner-mistakes"
         },
         {
-          "label": "Kiting",
-          "href": "/beginner-guide/"
-        },
-        {
-          "label": "Corners",
-          "href": "/beginner-guide/"
+          "label": "Choose a first errand in Joppa",
+          "href": "/beginner-guide/beginner-guide"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Base game, ordinary physical melee. The melee reference covers 2.0.201.49. Examples exclude special weapons, forced hits and additional modifiers.",
+      "references": [
+        {
+          "label": "Looking · controls and creature details",
+          "url": "https://wiki.cavesofqud.com/wiki/Looking"
+        },
+        {
+          "label": "Melee combat · hit roll and damage",
+          "url": "https://wiki.cavesofqud.com/wiki/Melee_combat"
+        },
+        {
+          "label": "Dodge Value · the strict hit threshold",
+          "url": "https://wiki.cavesofqud.com/wiki/Dodge_Value"
+        },
+        {
+          "label": "Damage · physical attacks and armor",
+          "url": "https://wiki.cavesofqud.com/wiki/Damage"
+        },
+        {
+          "label": "Sprint · movement and penalties",
+          "url": "https://wiki.cavesofqud.com/wiki/Sprint"
+        },
+        {
+          "label": "Sprinting · Hurdle and melee attacks",
+          "url": "https://wiki.cavesofqud.com/wiki/Sprinting"
+        }
       ]
     },
     {
@@ -436,73 +418,93 @@
       "category": "beginner-guide",
       "id": "beginner-mistakes",
       "title": "Beginner Mistakes",
-      "summary": "Most early deaths are information failures disguised as bad luck.",
+      "summary": "Check why you cannot move or reach the world map, what a bandage does and how long a salve takes. Know when to leave a sleeping slumberling alone.",
       "stats": [
-        "Exploring too deep",
-        "Ignoring disease",
-        "Fighting slumberlings",
-        "Carrying too much water",
-        "Forgetting escape tools"
+        "Drop excess weight locally",
+        "Lost blocks map travel",
+        "Bandages help bleeding saves",
+        "Salve heals over five rounds",
+        "Let slumberlings sleep"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Most early deaths are information failures disguised as bad luck.</p>"
+          "h": "You picked up loot and cannot move",
+          "body": "<p>Check for <strong>Overburdened</strong>. Compare your carried weight with the capacity on your character. On the local map, drop spare loot or trade it away if a trader is within reach. Keep enough fresh water to get home.</p><p>Suppose you are carrying 204 pounds against a limit of 200. Dropping a 3-pound item leaves 201, still too heavy. A 5-pound item instead leaves 199 and gives you one pound to spare. Try moving before picking anything else up.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Exploring too deep",
-            "Ignoring disease",
-            "Fighting slumberlings",
-            "Carrying too much water",
-            "Forgetting escape tools"
-          ]
+          "h": "You can walk but cannot open the world map",
+          "body": "<p>Check where you are. You need to be on the surface and clear of nearby hostiles to travel this way. If you are still in a fight, <a href=\"/beginner-guide/combat-basics/\">make space on the local map</a> first.</p><p>If you see <strong>Lost</strong>, try asking a creature that can give directions. Another option is to enter a screen you visited before becoming lost. Circling back to a screen you first saw while lost will not do the same job.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "You used a bandage and are still losing health",
+          "body": "<p>Bleeding can keep dealing damage until you pass a Toughness save. Applying a bandage takes a turn. Without Staunch Wounds it lowers the save difficulty by <strong>2d6</strong>, a reduction of 2 to 12. Check your status afterward. One bandage may leave you bleeding.</p><p>A salve injector restores health over five rounds. At level 10, a mutant gets 6 HP per round and a True Kin character gets 9. That is up to 30 or 45 HP respectively if all five rounds apply and there is enough missing health. Do not budget the full amount for the next enemy attack.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "The large shape near the route is asleep",
+          "body": "<p>Use Look before attacking. A slumberling can appear at Red Rock or the Rust Wells. It often starts asleep and can wake up and retaliate if attacked. If it lies between you and your objective, take another route or come back later.</p><p>When you turn back, write down the reason. An overloaded pack calls for a lighter trip. A blocked path calls for another approach. A wound that outlasted your supplies is a reason to visit <a href=\"/maps/joppa/\">Joppa’s apothecary</a> before the next trip.</p>"
         }
       ],
       "related": [
         {
-          "label": "Exploring too deep",
-          "href": "/beginner-guide/"
+          "label": "Choose a first errand in Joppa",
+          "href": "/beginner-guide/beginner-guide"
         },
         {
-          "label": "Ignoring disease",
-          "href": "/beginner-guide/"
-        },
-        {
-          "label": "Fighting slumberlings",
-          "href": "/beginner-guide/"
+          "label": "Read a melee exchange",
+          "href": "/beginner-guide/combat-basics"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Unmodded PC game. Salve and bandage item records cite 2.0.207.99. Examples assume ordinary effects, no healing modifiers and no other weight changes.",
+      "references": [
+        {
+          "label": "Overburdened · movement and dropping items",
+          "url": "https://wiki.cavesofqud.com/wiki/Overburdened"
+        },
+        {
+          "label": "Carry capacity · carried weight",
+          "url": "https://wiki.cavesofqud.com/wiki/Carry_capacity"
+        },
+        {
+          "label": "Water · fresh supplies",
+          "url": "https://wiki.cavesofqud.com/wiki/Water"
+        },
+        {
+          "label": "World map · travel restrictions",
+          "url": "https://wiki.cavesofqud.com/wiki/World_map"
+        },
+        {
+          "label": "Lost · recovering your bearings",
+          "url": "https://wiki.cavesofqud.com/wiki/Lost"
+        },
+        {
+          "label": "Bleeding · saves and using a bandage",
+          "url": "https://wiki.cavesofqud.com/wiki/Bleeding"
+        },
+        {
+          "label": "Bandage · ordinary effect",
+          "url": "https://wiki.cavesofqud.com/wiki/Bandage"
+        },
+        {
+          "label": "Salve injector · healing per round",
+          "url": "https://wiki.cavesofqud.com/wiki/Salve_injector"
+        },
+        {
+          "label": "Looking · controls and creature details",
+          "url": "https://wiki.cavesofqud.com/wiki/Looking"
+        },
+        {
+          "label": "Slumberling · encounters and waking",
+          "url": "https://wiki.cavesofqud.com/wiki/Slumberling"
+        },
+        {
+          "label": "Joppa · medical supplies",
+          "url": "https://wiki.cavesofqud.com/wiki/Joppa"
+        }
       ]
     },
     {

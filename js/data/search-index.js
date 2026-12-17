@@ -86,7 +86,7 @@
       "title": "Beginner Guide",
       "sub": "Beginner Guide",
       "href": "/beginner-guide/beginner-guide/",
-      "tags": "A practical first-run plan for Caves of Qud: start safely, learn water and reputation, avoid unfair fights, and build a character with an actual escape plan. Start in Joppa while learning Carry value, not endless water Use Look before committing to fights Retreat before the fight becomes dramatic Choose Mutant or True Kin by survival plan Starting Builds True Kin vs Mutant Water Economy Best Mutations Best Builds Reputation Basics"
+      "tags": "Start in Joppa, find a merchant and choose a first errand. Practice looking at creatures and decide what you can spend before you head out. Roleplay has settlement checkpoints Look at a villager first Tam sells equipment Mehmet offers optional work Save fresh water for the return Choose what happens when you die Find supplies and set a spending limit Choose one errand Practice getting back"
     },
     {
       "title": "Starting Builds",
@@ -104,7 +104,7 @@
       "title": "Combat Basics",
       "sub": "Beginner Guide",
       "href": "/beginner-guide/combat-basics/",
-      "tags": "Qud combat rewards positioning, patience and knowing when a monster is not your problem today. Line of sight Kiting Corners Status effects Escape consumables Line of sight Kiting Corners"
+      "tags": "Find out why a melee swing missed or failed to pierce armor. Compare DV, AV and penetration, then decide whether to keep fighting or sprint away. DV governs evasion AV resists penetration PV helps pierce armor Roll damage per penetration Sprint before the path closes Read the last exchange A tie against DV misses A hit can still deal no weapon damage Sprint while you still have room"
     },
     {
       "title": "Reputation Basics",
@@ -116,7 +116,7 @@
       "title": "Beginner Mistakes",
       "sub": "Beginner Guide",
       "href": "/beginner-guide/beginner-mistakes/",
-      "tags": "Most early deaths are information failures disguised as bad luck. Exploring too deep Ignoring disease Fighting slumberlings Carrying too much water Forgetting escape tools Exploring too deep Ignoring disease Fighting slumberlings"
+      "tags": "Check why you cannot move or reach the world map, what a bandage does and how long a salve takes. Know when to leave a sleeping slumberling alone. Drop excess weight locally Lost blocks map travel Bandages help bleeding saves Salve heals over five rounds Let slumberlings sleep You picked up loot and cannot move You can walk but cannot open the world map You used a bandage and are still losing health The large shape near the route is asleep"
     },
     {
       "title": "Best Mutations",

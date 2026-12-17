@@ -132,19 +132,68 @@
     });
   }
   function renderRightNav() {
-    const fact = D.facts[Math.floor(Math.random() * D.facts.length)];
-    rightNav.innerHTML = `<h3>Popular Queries</h3><ul><li><a href="/mutations/best-mutations/"><span>MU</span>Best Mutations</a></li><li><a href="/builds/best-builds/"><span>BU</span>Best Builds</a></li><li><a href="/comparisons/true-kin-vs-mutant/"><span>CO</span>True Kin vs Mutant</a></li><li><a href="/builds/true-kin-guide/"><span>TK</span>True Kin Guide</a></li><li><a href="/builds/esper-build/"><span>ES</span>Esper Build</a></li><li><a href="/cybernetics/best-cybernetics/"><span>CY</span>Best Cybernetics</a></li><li><a href="/factions/reputation-guide/"><span>FA</span>Reputation Guide</a></li><li><a href="/maps/golgotha/"><span>GO</span>Golgotha Guide</a></li></ul><h3>Daily Qud Fact</h3><p class="terminal-note">${esc(fact)}</p>`;
+    const fieldNote = {
+      '/': 'Check the drams left after a trade before you head out of Joppa.',
+      '/beginner-guide': 'Look at a creature before closing the distance. Check its attitude and difficulty.',
+      '/beginner-guide/starting-builds': 'Check your final Strength after the Marauder bonus. The bonus costs no attribute points.'
+    }[route()];
+    const fact = fieldNote || D.facts[Math.floor(Math.random() * D.facts.length)];
+    rightNav.innerHTML = `<h3>${fieldNote ? 'Explore guides' : 'Popular Queries'}</h3><ul><li><a href="/mutations/best-mutations/"><span>MU</span>Best Mutations</a></li><li><a href="/builds/best-builds/"><span>BU</span>Best Builds</a></li><li><a href="/comparisons/true-kin-vs-mutant/"><span>CO</span>True Kin vs Mutant</a></li><li><a href="/builds/true-kin-guide/"><span>TK</span>True Kin Guide</a></li><li><a href="/builds/esper-build/"><span>ES</span>Esper Build</a></li><li><a href="/cybernetics/best-cybernetics/"><span>CY</span>Best Cybernetics</a></li><li><a href="/factions/reputation-guide/"><span>FA</span>Reputation Guide</a></li><li><a href="/maps/golgotha/"><span>GO</span>Golgotha Guide</a></li></ul><h3>${fieldNote ? 'Field note' : 'Daily Qud Fact'}</h3><p class="terminal-note">${esc(fact)}</p>`;
   }
 
   function renderHome() {
-    const featured = ['beginner-guide', 'best-mutations', 'best-builds', 'true-kin-guide', 'esper-build', 'golgotha'].map((id) => D.pages.find((p) => p.id === id)).filter(Boolean);
-    main.innerHTML = `<section class="hero"><img src="/assets/images/hero/homepage-hero.svg" alt="Tile-map Caves of Qud archive scene with ruins, desert, plants and chrome machinery" /><div class="hero-content"><span class="hero-kicker">Live and drink // terminal awake</span><h1>Caves of Qud Wiki</h1><p>A chromed archive for salt dunes, sentient plants, mutations, cybernetics, factions, relics and the thousand-year civilizations under Qud.</p><div class="hero-buttons"><a class="btn" href="/beginner-guide/beginner-guide/">Beginner Guide</a><a class="btn" href="/mutations/">Mutations</a><a class="btn" href="/comparisons/">Comparisons</a><a class="btn" href="/builds/">Character Builds</a><a class="btn" href="/factions/">Factions</a><a class="btn" href="/maps/">Maps</a><a class="btn" href="/lore/">Lore</a></div></div></section><nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="caves-of-qud" href="https://gamewikihub.com/news/#caves-of-qud">Caves of Qud news on GameWikiHub</a><a href="/updates/patch-notes/">Patch guide</a></nav>${adSlot('banner')}<h2 class="section-head">Archive Categories</h2><div class="cards cat-cards">${D.categories.map((c) => `<a class="card cat-card" href="/${esc(c.id)}/"><span class="ico">${icon(c.icon)}</span><h4>${esc(c.title)}</h4><p>${esc(c.summary)}</p></a>`).join('')}</div><div class="home-grid"><section class="page"><h2>Core Traffic Records</h2><div class="breadcrumb">Pages travelers search for first.</div><ul class="link-list">${featured.map((p) => `<li><a href="/${esc(p.category)}/${esc(p.id)}/">${esc(p.title)}<span>${esc(p.summary)}</span></a></li>`).join('')}</ul></section><section class="page terminal-panel"><h2>Build Survival Loop</h2><div class="breadcrumb">A compact machine-prayer for not dying.</div><ol><li>Start with one damage plan and one escape plan.</li><li>Use villages and merchants as anchors.</li><li>Respect disease, reputation and terrain as real threats.</li><li>Upgrade through skills, artifacts, cybernetics or mutations deliberately.</li><li>Leave before curiosity becomes a tomb inscription.</li></ol></section></div>${adSlot('in-article')}`;
+    const choices = [
+      ['beginner-guide', 'Choose a first errand and practice getting back.'],
+      ['starting-builds', 'Spend your points on a Marauder with natural armor.'],
+      ['best-mutations', 'Compare physical and mental options.'],
+      ['best-builds', 'Compare the rifle and pistol starts.'],
+      ['true-kin-guide', 'Choose an implant for the Face slot.'],
+      ['esper-build', 'Plan a mental build around Sunder Mind.'],
+      ['golgotha', 'Pick a shaft and plan the return trip.']
+    ];
+    const guides = choices.map(([id, label]) => {
+      const p = D.pages.find((item) => item.id === id);
+      return `<li><a href="/${esc(p.category)}/${esc(p.id)}/">${esc(p.title)}<span>${esc(label)}</span></a></li>`;
+    });
+    const archive = D.categories.map((c) => {
+      const topics = pagesIn(c.id).slice(0, 3).map((p) => p.title);
+      return `<a class="card cat-card" href="/${esc(c.id)}/"><span class="ico">${icon(c.icon)}</span><h4>${esc(c.title)}</h4><p>${esc(topics.join(' · '))}</p></a>`;
+    });
+    main.innerHTML = `<section class="hero">
+      <img src="/assets/images/hero/homepage-hero.svg" alt="Tile map of desert ruins and machinery" />
+      <div class="hero-content">
+        <span class="hero-kicker">Live and drink</span>
+        <h1>Caves of Qud Wiki</h1>
+        <p>Planning your first trip from Joppa? Find the people who can give you work, set aside water for the return and check who might object to a new alliance.</p>
+        <nav class="hero-buttons" aria-label="First trip from Joppa">
+          <a class="btn" href="/maps/joppa/">1. Explore Joppa</a>
+          <a class="btn" href="/beginner-guide/water-economy/">2. Set a water budget</a>
+          <a class="btn" href="/factions/water-rituals/">3. Check water rituals</a>
+        </nav>
+      </div>
+    </section>
+    <nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="caves-of-qud" href="https://gamewikihub.com/news/#caves-of-qud">Caves of Qud news on GameWikiHub</a><a href="/updates/patch-notes/">Patch guide</a></nav>
+    ${adSlot('banner')}
+    <div class="home-grid">
+      <section class="page"><h2>Choose a guide</h2><ul class="link-list">${guides.join('')}</ul></section>
+      <section class="page terminal-panel">
+        <h2>Should you buy it at Tam’s shop?</h2>
+        <p>In a Joppa start, look for Tam in the southeast corner. Fresh water pays for goods and keeps you hydrated. Decide how much to save before you trade.</p>
+        <p>Suppose you have 24 drams and want 16 left for travel. You can spend 8. If the deal costs 9 drams, you will leave with 15. Take something off the shopping list or trade an item to bring the cost down by at least one dram.</p>
+        <p>Planning a water ritual too? If your partner wants a dram of fresh water, set that aside as well. Your shopping limit drops to 7 drams. Check their faction ties before you agree.</p>
+        ${sourceNotes(D.home)}
+      </section>
+    </div>
+    <h2 class="section-head">Browse by topic</h2><div class="cards cat-cards">${archive.join('')}</div>${adSlot('in-article')}`;
   }
   function renderCategory(id) {
     const c = category(id);
     if (!c) return render404(id);
     const pages = pagesIn(id);
-    main.innerHTML = `${adSlot('banner')}<section class="page"><h1>${esc(c.title)}</h1><div class="breadcrumb">Home / ${esc(c.title)}</div><p class="lead">${esc(c.summary)}</p><div class="cards">${pages.map((p) => `<a class="card" href="/${esc(p.category)}/${esc(p.id)}/"><h4>${esc(p.title)}</h4><p>${esc(p.summary)}</p></a>`).join('')}</div></section>${adSlot('in-article')}`;
+    const firstTrip = id === 'beginner-guide' ? `<h2>Who should you talk to first?</h2>
+      <p>In <a href="/maps/joppa/">Joppa</a>, ask Mehmet about the watervine for an optional quest. If you want to follow the main story, look for Argyve and ask about work.</p>
+      <p>Outside town, use Look before you approach a stranger. At zero faction reputation an aggressive creature can still attack. Even a normally neutral creature can turn hostile in a holy place. Check its attitude before trying a <a href="/factions/water-rituals/">water ritual</a>.</p>` : '';
+    main.innerHTML = `${adSlot('banner')}<section class="page"><h1>${esc(c.title)}</h1><div class="breadcrumb">Home / ${esc(c.title)}</div><p class="lead">${esc(c.summary)}</p>${firstTrip}<div class="cards">${pages.map((p) => `<a class="card" href="/${esc(p.category)}/${esc(p.id)}/"><h4>${esc(p.title)}</h4><p>${esc(p.summary)}</p></a>`).join('')}</div>${c.references ? sourceNotes(c) : ''}</section>${adSlot('in-article')}`;
   }
   function renderDetail(cat, id) {
     const c = category(cat);
@@ -195,6 +244,13 @@
     const matches = searchIndex.filter((x) => (x.title + ' ' + x.sub + ' ' + (x.tags || '')).toLowerCase().includes(low)).slice(0, 12);
     searchResults.innerHTML = matches.length ? matches.map((m) => `<a href="${esc(cleanHref(m.href))}">${esc(m.title)}<span>${esc(m.sub)}</span></a>`).join('') : '<div class="empty">No archive records match.</div>';
     searchResults.classList.add('open');
+  }
+  if (!window.__GW_PRERENDER__ && route() === '/') {
+    const query = new URLSearchParams(location.search).get('q')?.trim();
+    if (query) {
+      searchInput.value = query;
+      runSearch(query);
+    }
   }
   searchInput.addEventListener('input', () => runSearch(searchInput.value.trim()));
   searchInput.addEventListener('focus', () => runSearch(searchInput.value.trim()));

@@ -40,7 +40,31 @@
       "id": "beginner-guide",
       "title": "Beginner Guide",
       "icon": "compass",
-      "summary": "Starting choices, water economy, first village routes, combat basics and early mistakes."
+      "summary": "Choose a starting build and a first errand in Joppa. Learn how to budget water, check faction reactions and decide when to leave a fight.",
+      "lastUpdated": "2026-12-18",
+      "scope": "Base game on PC, Joppa start. The wiki covers Joppa in 2.0.208.21 and ordinary melee in 2.0.201.49. Check faction reactions in your run.",
+      "references": [
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Joppa",
+          "label": "Joppa · choosing a first quest"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Looking",
+          "label": "Looking · inspect a creature"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Reputation",
+          "label": "Reputation · demeanor and holy places"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Melee_combat",
+          "label": "Melee combat · hits and penetration"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Fresh_water",
+          "label": "Fresh water · trade and thirst"
+        }
+      ]
     },
     {
       "id": "mutations",
@@ -137,6 +161,28 @@
       "title": "Contact",
       "body": "<p>Use this page to report corrections, suggest articles, request removals or ask about the Caves of Qud Wiki project.</p><h3>Email</h3><p><a href=\"mailto:contact@gamewikihub.com\">contact@gamewikihub.com</a></p><h3>What to include</h3><ul><li>The page URL or title.</li><li>What information is wrong, missing or outdated.</li><li>A source, screenshot, patch note or clear explanation when available.</li></ul><h3>Official support</h3><p>For official support, purchases, bug reports or account issues, contact Freehold Games or the relevant platform support channel.</p>"
     }
+  },
+  "home": {
+    "lastUpdated": "2026-12-18",
+    "scope": "Base game, Joppa start. The wiki covers Joppa in 2.0.208.21 and ritual liquids in 2.0.201.59. The price and reserve are examples.",
+    "references": [
+      {
+        "url": "https://wiki.cavesofqud.com/wiki/Joppa",
+        "label": "Joppa · merchants and errands"
+      },
+      {
+        "url": "https://wiki.cavesofqud.com/wiki/Tam",
+        "label": "Tam · location and stock"
+      },
+      {
+        "url": "https://wiki.cavesofqud.com/wiki/Fresh_water",
+        "label": "Fresh water · drinking and trading"
+      },
+      {
+        "url": "https://wiki.cavesofqud.com/wiki/Water_ritual",
+        "label": "Water ritual · liquids and reputation"
+      }
+    ]
   }
 });
 })();

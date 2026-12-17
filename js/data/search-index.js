@@ -8,7 +8,7 @@
       "title": "Beginner Guide",
       "sub": "Category",
       "href": "/beginner-guide/",
-      "tags": "Starting choices, water economy, first village routes, combat basics and early mistakes."
+      "tags": "Choose a starting build and a first errand in Joppa. Learn how to budget water, check faction reactions and decide when to leave a fight."
     },
     {
       "title": "Mutations",
@@ -92,7 +92,7 @@
       "title": "Starting Builds",
       "sub": "Beginner Guide",
       "href": "/beginner-guide/starting-builds/",
-      "tags": "The safest starting builds are not the ones with the flashiest powers; they are the ones with a damage plan, an escape plan and a way to recover from mistakes. Physical Mutant is the friendliest learning shell True Kin is smoother if you like gear progression Ranged backups prevent bad melee trades Mobility beats greed Esper is powerful but knowledge-hungry Beginner Guide True Kin vs Mutant Best Builds True Kin Guide Esper Build Best Mutations"
+      "tags": "Build a Mutated Human Marauder with an axe, faster movement and natural armor. Spend all 44 attribute points and 12 mutation points without a defect. Marauder calling 22 starting Strength Multiple Legs costs 5 Regeneration costs 4 Carapace costs 3 Start with an axe and a way out Spend the 44 attribute points Use all 12 mutation points When should you skip Charge?"
     },
     {
       "title": "Water Economy",

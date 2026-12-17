@@ -91,100 +91,94 @@
       "category": "beginner-guide",
       "id": "starting-builds",
       "title": "Starting Builds",
-      "summary": "The safest starting builds are not the ones with the flashiest powers; they are the ones with a damage plan, an escape plan and a way to recover from mistakes.",
+      "summary": "Build a Mutated Human Marauder with an axe, faster movement and natural armor. Spend all 44 attribute points and 12 mutation points without a defect.",
       "stats": [
-        "Physical Mutant is the friendliest learning shell",
-        "True Kin is smoother if you like gear progression",
-        "Ranged backups prevent bad melee trades",
-        "Mobility beats greed",
-        "Esper is powerful but knowledge-hungry"
+        "Marauder calling",
+        "22 starting Strength",
+        "Multiple Legs costs 5",
+        "Regeneration costs 4",
+        "Carapace costs 3"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>A good starting build should answer three questions before the first screen loads: how do I kill weak enemies, how do I survive a bad surprise, and how do I leave when the answer is neither? If a build cannot answer those questions, it may still be fun, but it is not beginner-safe.</p><p>The safest first builds usually lean physical, durable and practical. That does not mean boring. It means you can survive long enough to learn why the weird builds are weird.</p>"
+          "h": "Start with an axe and a way out",
+          "body": "<p>Choose <strong>Mutated Human</strong> and the <strong>Marauder</strong> calling for a first melee character. The Marauder starts with a bronze battle axe, Dismember and Charge. This setup uses natural armor and extra movement speed so you can practice deciding when to pull back.</p><p>If you would rather start with an implant, use the <a href=\"/builds/true-kin-guide/\">True Kin guide</a>. The point totals below apply to a Mutated Human.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Qud has many deaths that feel unfair until you learn the warning signs. A beginner build should buy you time to see those signs. Toughness, armor, movement, ranged options and healing are teaching tools. Pure damage is useful, but it does not help if you are boxed in, lost, diseased or staring at a threat your weapon cannot safely reach.</p><p>Starting builds also shape what you notice. A sturdy melee mutant teaches spacing and armor. A ranged start teaches ammunition, distance and line of sight. A True Kin start teaches inventory discipline, injectors and upgrade planning. None of these lessons are wasted.</p>"
+          "h": "Spend the 44 attribute points",
+          "body": "<p>Each attribute starts at 10 before the calling bonus. Each increase through 18 costs one point. Each step above 18 costs two. Aim for these values before the bonus.</p><p><strong>Strength 20</strong> costs 12 points. The first eight get you to 18 and the last two increases cost four more. The Marauder adds 2 Strength for free, so look for 22 on the finished character.</p><p><strong>Agility 18 and Toughness 18</strong> cost eight points each. <strong>Intelligence 16 and Willpower 16</strong> cost six each. <strong>Ego 14</strong> costs four. The total is 12 + 8 + 8 + 6 + 6 + 4 = 44.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>For a first Mutant, build around reliable melee or ranged combat, then add a mobility or escape tool. Multiple Legs, Wings, Teleportation-style repositioning, protective force effects or other positioning answers can save a run more often than another damage button. For True Kin, choose a calling with useful starting gear and treat injectors as tools to use, not trophies to die beside.</p><p>Keep a missile weapon even on melee characters. It gives you a way to handle enemies you do not want to trade hits with. Keep your inventory light enough to move, and convert excess wealth into compact valuables when possible.</p>"
+          "h": "Use all 12 mutation points",
+          "body": "<p>Take <strong>Multiple Legs</strong> for 5 points to move faster and carry more. Add <strong>Regeneration</strong> for 4 to improve natural healing, including during combat. That leaves 3 for <strong>Carapace</strong>. Skip defects. Unspent creation points do not carry into play.</p><p>Carapace takes your body slot. At mutation level 1 it gives 3 armor value (AV) and costs 2 dodge value (DV). Tightening it doubles that armor bonus to 6 and costs another 2 DV, for a total penalty of 4. Those are changes from the shell alone. Most actions, including moving, loosen it.</p>"
         },
         {
-          "h": "Strengths",
-          "list": [
-            "Physical mutant starts are easy to understand and forgive early tactical mistakes.",
-            "True Kin starts often feel smoother in the first few screens because of gear and injectors.",
-            "Ranged backups let new players avoid unnecessary melee trades.",
-            "Mobility mutations teach retreat and positioning very quickly.",
-            "Focused builds make level-up choices less overwhelming."
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "list": [
-            "Overbuilt melee characters can become overconfident and die to non-melee problems.",
-            "True Kin can stall if you do not learn where cybernetic progression comes from.",
-            "Esper builds are strong but ask for more knowledge about threat management.",
-            "Too many unrelated mutations make the character exciting but strategically incoherent.",
-            "Glass cannon starts are poor teachers because they die before you understand the lesson."
-          ]
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Beginner-build discussions often recommend sturdy mutants, practical True Kin callings, and anything that gives a reliable escape. Some players swear by gunslinger-style starts because range makes early danger easier to control. Others prefer high-toughness melee because it keeps the game readable while you learn enemies.</p><p>There is less agreement on Esper starts. Many experienced players love them, but the usual beginner warning is fair: mental builds can become extremely strong, yet they also introduce extra complexity before you know the map.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>The common mistake is picking five interesting tools instead of one plan. Another is refusing to run because the build feels strong. Your build is not strong if the terrain, enemy type or reputation situation invalidates it.</p><p>Do not spend your first runs optimizing late-game theory. Optimize for reaching the midgame alive. A plain build that teaches you Joppa, water, artifacts, basic reputation and retreat timing is more valuable than a perfect build code you cannot pilot.</p>"
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>For most new players, I recommend either a durable physical Mutant with mobility or a straightforward True Kin with good gear and injector discipline. Add a ranged backup quickly. Prioritize skills and equipment that make fights safer rather than merely faster.</p><p>After a few successful early runs, try Esper, Tinker and more specialized roleplay builds. They are excellent once you understand what ordinary survival costs.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "list": [
-            "Beginner Guide: /beginner-guide/beginner-guide",
-            "True Kin vs Mutant: /comparisons/true-kin-vs-mutant",
-            "Best Builds: /builds/best-builds",
-            "True Kin Guide: /builds/true-kin-guide",
-            "Best Mutations: /mutations/best-mutations"
-          ]
+          "h": "When should you skip Charge?",
+          "body": "<p>Suppose an enemy stands three squares away and a second one is waiting beside it. Charge would move you into melee. Step back toward cleared ground instead and see whether one follows. Save Charge for an approach that still leaves you a way out.</p><p>If you land a hit but struggle to hurt the target, review <a href=\"/beginner-guide/combat-basics/\">how armor and penetration work</a>. Before leaving town again, check your <a href=\"/beginner-guide/water-economy/\">water budget</a>.</p>"
         }
       ],
       "related": [
         {
-          "label": "Beginner Guide",
-          "href": "/beginner-guide/beginner-guide/"
+          "label": "Choose your first errand",
+          "href": "/beginner-guide/beginner-guide"
         },
         {
-          "label": "True Kin vs Mutant",
-          "href": "/comparisons/true-kin-vs-mutant/"
+          "label": "Find a shop in Joppa",
+          "href": "/maps/joppa"
         },
         {
-          "label": "Best Builds",
-          "href": "/builds/best-builds/"
+          "label": "Read a melee result",
+          "href": "/beginner-guide/combat-basics"
         },
         {
-          "label": "True Kin Guide",
-          "href": "/builds/true-kin-guide/"
+          "label": "Handle an injury or overload",
+          "href": "/beginner-guide/beginner-mistakes"
         },
         {
-          "label": "Esper Build",
-          "href": "/builds/esper-build/"
-        },
-        {
-          "label": "Best Mutations",
-          "href": "/mutations/best-mutations/"
+          "label": "Choose a True Kin implant",
+          "href": "/builds/true-kin-guide"
         }
       ],
       "sources": [
         "officialWiki",
         "community",
         "steam"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Unmodded base game on PC, custom Mutated Human. The wiki lists callings for 2.0.203.33 and these mutations for 2.0.206.63. Check the creation screen on other branches.",
+      "references": [
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Mutated_Human",
+          "label": "Mutated Human · attribute pool and starting values"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Attributes",
+          "label": "Attributes · point costs before calling bonuses"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Callings",
+          "label": "Marauder · axe, skills and Strength bonus"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Mutations",
+          "label": "Mutations · creation budget and unspent points"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Multiple_Legs",
+          "label": "Multiple Legs · movement and carrying capacity"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Regeneration",
+          "label": "Regeneration · natural healing in combat"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Carapace",
+          "label": "Carapace · body slot, armor and dodge tradeoff"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Charge",
+          "label": "Charge · movement and melee attack"
+        }
       ]
     },
     {

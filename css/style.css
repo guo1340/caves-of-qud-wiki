@@ -465,6 +465,8 @@ footer.site {
     grid-template-columns: 1fr;
   }
   .hero { min-height: 540px; }
+  .hero img { opacity: .42; }
+  .hero-buttons .btn { flex: 1 1 100%; }
   .hero-content { padding: 34px 20px; }
   .hero h1 { font-size: 44px; }
   .page { padding: 18px; }

@@ -43,7 +43,7 @@
     let ogType = 'website';
     if (info.kind === 'category') {
       title = info.category.title + ' | ' + S.titleSuffix;
-      description = clip(info.category.summary + ' Caves of Qud archive pages with strategy, FAQ and related links.');
+      description = info.category.references ? info.category.summary : clip(info.category.summary + ' Caves of Qud archive pages with strategy, FAQ and related links.');
       keywords = ['Caves of Qud ' + info.category.title.toLowerCase(), 'Caves of Qud wiki', 'Caves of Qud guide'];
     } else if (info.kind === 'detail') {
       title = info.page.title + ' | ' + S.titleSuffix;

@@ -212,9 +212,11 @@ function outPath(route) {
 function writeSitemap(allRoutes) {
   const urls = allRoutes
     .map((r) => {
+      const info = M.routeInfo(r);
+      const modified = info.page?.lastUpdated || (info.kind === "home" ? D.home.lastUpdated : info.kind === "category" ? info.category.lastUpdated : null) || D.site.lastUpdated;
       const loc = D.site.baseUrl + (r === "/" ? "/" : r + "/");
       const depth = r.split("/").filter(Boolean).length;
-      return `  <url><loc>${loc}</loc><lastmod>${M.routeInfo(r).page?.lastUpdated || D.site.lastUpdated}</lastmod><changefreq>${r === "/" ? "daily" : "weekly"}</changefreq><priority>${r === "/" ? "1.0" : depth === 1 ? "0.8" : "0.7"}</priority></url>`;
+      return `  <url><loc>${loc}</loc><lastmod>${modified}</lastmod><changefreq>${r === "/" ? "daily" : "weekly"}</changefreq><priority>${r === "/" ? "1.0" : depth === 1 ? "0.8" : "0.7"}</priority></url>`;
     })
     .join("\n");
   fs.writeFileSync(

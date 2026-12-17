@@ -1155,74 +1155,90 @@
     {
       "category": "builds",
       "id": "esper-build",
-      "title": "Esper Build",
-      "summary": "Espers are brilliant, fragile and increasingly haunted by the power they gather.",
+      "title": "Esper Build for 12 Mutation Points",
+      "summary": "Start with Sunder Mind, Force Bubble, Clairvoyance and Kindle. Learn when to break a psychic attack and how Ego affects your glimmer.",
       "stats": [
-        "Ego scaling",
-        "Mental mutations",
-        "Psychic hunters",
-        "Defensive tools",
-        "Late-game control"
+        "Mutated Human",
+        "Esper costs 1 point",
+        "12 points without a defect",
+        "Sunder Mind lasts up to 10 rounds",
+        "Ego can raise glimmer"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Espers are brilliant, fragile and increasingly haunted by the power they gather.</p>"
+          "h": "Spend all 12 points at creation",
+          "body": "<p>Choose a Mutated Human and spend <strong>1 point on Esper</strong> if you want future mutation choices limited to mental powers. If you want physical mutations later, skip this restriction and compare the <a href=\"/builds/best-builds/\">other starting builds</a> first.</p><p>Take Sunder Mind for 4 points and Force Bubble for 4. That brings the total to 9. Put 2 into Clairvoyance to scout and the last 1 into Kindle to start a small fire. All 12 points are spent without taking a defect. Unused starting points do not carry over.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Ego scaling",
-            "Mental mutations",
-            "Psychic hunters",
-            "Defensive tools",
-            "Late-game control"
-          ]
+          "h": "Scout before committing to Sunder Mind",
+          "body": "<p>Use Clairvoyance to look into the next room. Check for a second approach to your position. If an enemy can reach you from the side, reposition before you start the attack.</p><p>Sunder Mind needs a target with a mind. It can run for up to 10 rounds, making mental attacks against the target’s mental armor. To keep it going, pass your turns. If another enemy closes in, moving to safety breaks the connection. Give up the remaining rounds when staying put would leave you trapped.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "When to use Force Bubble",
+          "body": "<p>The bubble puts a moving barrier around you. If you expect to need it during a psychic attack, activate it first. Casting it halfway through would interrupt Sunder Mind. Check its remaining duration before deciding how long to wait.</p><p>Normality can prevent Force Bubble and Clairvoyance from activating. If you cannot raise the barrier, keep an exit open.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Why glimmer rises when your Ego changes",
+          "body": "<p>The 12 points above are creation costs. Glimmer depends on mental mutation levels, including extra levels from your Ego bonus. A higher bonus can make you more noticeable to psychic hunters without spending another mutation point.</p><p>When comparing gear that changes your Ego, check your effective mutation levels before and after equipping it. Decide whether the stronger powers are worth the extra attention before you set off.</p>"
         }
       ],
       "related": [
         {
-          "label": "Ego scaling",
-          "href": "/builds/"
+          "href": "/builds/best-builds",
+          "label": "Compare starting equipment"
         },
         {
-          "label": "Mental mutations",
-          "href": "/builds/"
+          "href": "/maps/joppa",
+          "label": "Plan your first stops in Joppa"
         },
         {
-          "label": "Psychic hunters",
-          "href": "/builds/"
+          "href": "/builds/gunslinger-build",
+          "label": "Count your revolver shots"
+        },
+        {
+          "href": "/builds/melee-build",
+          "label": "Choose a Long Blade stance"
+        },
+        {
+          "href": "/beginner-guide/water-economy",
+          "label": "Budget water before trading"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Base game, Mutated Human without a defect. The individual power entries use 2.0.206.63 data. Check your creation screen if you play Diaspora or use mods.",
+      "references": [
+        {
+          "label": "Mutations · starting pool, costs and Ego",
+          "url": "https://wiki.cavesofqud.com/wiki/Mutations"
+        },
+        {
+          "label": "Esper · limits on mutation choices",
+          "url": "https://wiki.cavesofqud.com/wiki/Esper"
+        },
+        {
+          "label": "Sunder Mind · targets and interruptions",
+          "url": "https://wiki.cavesofqud.com/wiki/Sunder_Mind"
+        },
+        {
+          "label": "Clairvoyance · scouting a room",
+          "url": "https://wiki.cavesofqud.com/wiki/Clairvoyance"
+        },
+        {
+          "label": "Force Bubble · mobile field and normality",
+          "url": "https://wiki.cavesofqud.com/wiki/Force_Bubble"
+        },
+        {
+          "label": "Kindle · fire and point cost",
+          "url": "https://wiki.cavesofqud.com/wiki/Kindle"
+        },
+        {
+          "label": "Glimmer · effective levels and hunters",
+          "url": "https://wiki.cavesofqud.com/wiki/Glimmer"
+        }
       ]
     },
     {
@@ -1325,74 +1341,86 @@
     {
       "category": "builds",
       "id": "gunslinger-build",
-      "title": "Gunslinger Build",
-      "summary": "A gunslinger survives by controlling range before Qud controls the fight.",
+      "title": "Gunslinger Build and Akimbo Ammo Guide",
+      "summary": "Two full chrome revolvers give a Gunslinger six paired attacks. Check both cylinders, set a slug reserve and see what Akimbo costs on another build.",
       "stats": [
-        "Ammo economy",
-        "Pistols",
-        "Rifles",
-        "Mobility",
-        "Cover"
+        "Mutated Human calling",
+        "Two chrome revolvers",
+        "Six slugs per full cylinder",
+        "Two slugs per paired attack",
+        "Akimbo requires 17 Agility to buy"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>A gunslinger survives by controlling range before Qud controls the fight.</p>"
+          "h": "Start with two pistols",
+          "body": "<p>Pick the <strong>Gunslinger</strong> calling as a Mutated Human. It grants +2 Agility, Pistol, Steady Hand and Akimbo. You start with two chrome revolvers and a supply of lead slugs. Check the load in each weapon before leaving town.</p><p>Steady Hand treats your Agility as 4 points higher for pistol accuracy. That bonus helps you aim. It does not raise your underlying Agility for buying skills.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Ammo economy",
-            "Pistols",
-            "Rifles",
-            "Mobility",
-            "Cover"
-          ]
+          "h": "How many paired shots are left?",
+          "body": "<p>Akimbo fires each wielded gun on a ranged attack. An ordinary chrome revolver holds 6 lead slugs and spends 1 per shot. With both cylinders full, 12 loaded slugs give you <strong>6 paired attacks</strong> before a reload.</p><p>The smaller count sets your limit. With 5 slugs in one gun and 2 in the other, you have 2 paired attacks. Those use 4 slugs and leave 3 in the first gun and none in the second. If you need another paired shot, reload before advancing.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Keep enough ammunition to get back",
+          "body": "<p>Suppose both cylinders are empty and you have 30 loose slugs. Set aside 12 for a full refill on the way home. That leaves 18 for the outward trip, enough for 9 paired attacks across reloads. After the first 6 pairs, you must reload to use the last 3 pairs.</p><p>If you need to buy ammunition, <a href=\"/beginner-guide/water-economy/\">set a water budget</a> first. If the trip would use your reserve, turn back while you have ammunition left.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Adding Akimbo to another character",
+          "body": "<p>For a character buying both skills from scratch, Pistol costs 100 skill points and includes Steady Hand. Akimbo costs another 150 and requires 17 Agility. Budget 250 points in total, or just 150 if you have Pistol already.</p><p>If you have 16 Agility and the points ready, the accuracy benefit from Steady Hand still leaves you short of the requirement. Check your permanent attribute before saving for a second gun.</p>"
         }
       ],
       "related": [
         {
-          "label": "Ammo economy",
-          "href": "/builds/"
+          "href": "/beginner-guide/water-economy",
+          "label": "Budget water before trading"
         },
         {
-          "label": "Pistols",
-          "href": "/builds/"
+          "href": "/builds/best-builds",
+          "label": "Compare starting equipment"
         },
         {
-          "label": "Rifles",
-          "href": "/builds/"
+          "href": "/builds/melee-build",
+          "label": "Choose a Long Blade stance"
+        },
+        {
+          "href": "/builds/esper-build",
+          "label": "Try a mental mutation start"
+        },
+        {
+          "href": "/maps/joppa",
+          "label": "Plan your first stops in Joppa"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Base-game Gunslinger with two unmodified chrome revolvers and ordinary ranged attacks. The weapon table covers 2.0.207.72. The examples count ammunition, with no assumption about hits.",
+      "references": [
+        {
+          "label": "Callings · Gunslinger equipment and skills",
+          "url": "https://wiki.cavesofqud.com/wiki/Callings"
+        },
+        {
+          "label": "Chrome revolver · ammunition and capacity",
+          "url": "https://wiki.cavesofqud.com/wiki/Chrome_revolver"
+        },
+        {
+          "label": "Akimbo · firing multiple guns",
+          "url": "https://wiki.cavesofqud.com/wiki/Akimbo"
+        },
+        {
+          "label": "Pistol · skill tree and costs",
+          "url": "https://wiki.cavesofqud.com/wiki/Pistol"
+        },
+        {
+          "label": "Steady Hand · pistol accuracy",
+          "url": "https://wiki.cavesofqud.com/wiki/Steady_Hand"
+        },
+        {
+          "label": "Skills · attribute requirements",
+          "url": "https://wiki.cavesofqud.com/wiki/Skills"
+        }
       ]
     },
     {
@@ -1471,74 +1499,94 @@
     {
       "category": "builds",
       "id": "melee-build",
-      "title": "Melee Build",
-      "summary": "Melee builds must be honest about armor, positioning and what not to stand beside.",
+      "title": "Melee Build with Long Blade Stances",
+      "summary": "Start as a Praetorian and decide when to switch stances. Compare Lunge and Dueling Stance for your first 200 skill points in the Long Blade tree.",
       "stats": [
-        "Weapon tree",
-        "Toughness",
-        "Charge risk",
-        "Armor",
-        "Status counters"
+        "True Kin Praetorian",
+        "Long blade in primary hand",
+        "Defensive gives +2 DV",
+        "Lunge needs 17 Agility",
+        "Dueling Stance needs 17 Intelligence"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Melee builds must be honest about armor, positioning and what not to stand beside.</p>"
+          "h": "Start as a Praetorian",
+          "body": "<p>Choose the True Kin Praetorian caste for Long Blade, a steel long sword and a steel shield. Keep the sword in your <strong>primary hand</strong> so your stance applies. If changing stances seems to do nothing, check that hand first.</p><p>The starting kit also includes an Issachar rifle. If you intend to use it before closing with the sword, the <a href=\"/builds/true-kin-guide/\">True Kin guide</a> compares starting implants.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Weapon tree",
-            "Toughness",
-            "Charge risk",
-            "Armor",
-            "Status counters"
-          ]
+          "h": "Are you missing or failing to penetrate?",
+          "body": "<p>Start in <strong>Defensive Stance</strong> when you expect attacks. It adds 2 to dodge value (DV). A higher DV helps you avoid attacks.</p><p>If your sword connects but struggles to get through armor, try <strong>Aggressive Stance</strong>. It adds 1 to the penetration roll and costs 2 to hit with the blade. If you are already missing, that trade makes the accuracy problem worse.</p><p>Once learned, <strong>Dueling Stance</strong> adds 2 to hit with the blade. Moving from Aggressive to Dueling changes the hit modifier from −2 to +2, a swing of 4. You lose the Aggressive penetration bonus because only one stance can be active.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Where to spend the next 200 skill points",
+          "body": "<p>For a Praetorian who already has Long Blade, Lunge costs 200 points and requires 17 Agility. Dueling Stance also costs 200, but needs 17 Intelligence. With 17 Agility and 16 Intelligence, Lunge is the available choice of the two.</p><p>If you qualify for both, take Dueling first for repeated misses or Lunge first if you often need space to withdraw. Learning both costs 400 points.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Check the floor before using Lunge",
+          "body": "<p>In Defensive Stance, Lunge attacks and then moves you back two spaces. Look behind you before using it. Avoid relying on the retreat with a wall at your back.</p><p>In Aggressive Stance, look for one empty space between you and the opponent. Lunge moves you through it to attack. If stepping there would leave you surrounded, hold your position and let the opponent approach.</p>"
         }
       ],
       "related": [
         {
-          "label": "Weapon tree",
-          "href": "/builds/"
+          "href": "/builds/true-kin-guide",
+          "label": "Choose a Praetorian implant"
         },
         {
-          "label": "Toughness",
-          "href": "/builds/"
+          "href": "/builds/best-builds",
+          "label": "Compare starting equipment"
         },
         {
-          "label": "Charge risk",
-          "href": "/builds/"
+          "href": "/builds/gunslinger-build",
+          "label": "Count your revolver shots"
+        },
+        {
+          "href": "/builds/esper-build",
+          "label": "Try a mental mutation start"
+        },
+        {
+          "href": "/beginner-guide/water-economy",
+          "label": "Budget water before trading"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Base-game True Kin with an ordinary long sword. The stance and Lunge entries use 2.0.202.89 data. These comparisons assume unimproved stances and clear movement paths.",
+      "references": [
+        {
+          "label": "Castes · Praetorian gear and starting skills",
+          "url": "https://wiki.cavesofqud.com/wiki/Castes"
+        },
+        {
+          "label": "Steel long sword · weapon class",
+          "url": "https://wiki.cavesofqud.com/wiki/Steel_long_sword"
+        },
+        {
+          "label": "Long Blade Proficiency · primary hand and stances",
+          "url": "https://wiki.cavesofqud.com/wiki/Long_Blade_Proficiency"
+        },
+        {
+          "label": "Dueling Stance · accuracy and Intelligence",
+          "url": "https://wiki.cavesofqud.com/wiki/Dueling_Stance"
+        },
+        {
+          "label": "Lunge · movement and Agility",
+          "url": "https://wiki.cavesofqud.com/wiki/Lunge"
+        },
+        {
+          "label": "Skills · costs and purchase conditions",
+          "url": "https://wiki.cavesofqud.com/wiki/Skills"
+        },
+        {
+          "label": "Dodge value · avoiding attacks",
+          "url": "https://wiki.cavesofqud.com/wiki/Dodge_Value"
+        },
+        {
+          "label": "Penetration · how armor affects damage",
+          "url": "https://wiki.cavesofqud.com/wiki/Penetration"
+        }
       ]
     },
     {

@@ -167,10 +167,10 @@
       "tags": "Pick a Praetorian if you want a sword and shield when ammunition runs low. Choose a Gunslinger if you prefer two pistols and more ways to keep your distance. True Kin caste · Praetorian Mutated Human calling · Gunslinger Gunslinger starts with Akimbo Mutation budget · 12 points Check ammo before leaving cover A rifle with a melee fallback Two revolvers and a way out What six lead slugs buy you When to switch plans"
     },
     {
-      "title": "Esper Build",
+      "title": "Esper Build for 12 Mutation Points",
       "sub": "Character Builds",
       "href": "/builds/esper-build/",
-      "tags": "Espers are brilliant, fragile and increasingly haunted by the power they gather. Ego scaling Mental mutations Psychic hunters Defensive tools Late-game control Ego scaling Mental mutations Psychic hunters"
+      "tags": "Start with Sunder Mind, Force Bubble, Clairvoyance and Kindle. Learn when to break a psychic attack and how Ego affects your glimmer. Mutated Human Esper costs 1 point 12 points without a defect Sunder Mind lasts up to 10 rounds Ego can raise glimmer Spend all 12 points at creation Scout before committing to Sunder Mind When to use Force Bubble Why glimmer rises when your Ego changes"
     },
     {
       "title": "True Kin Guide",
@@ -179,10 +179,10 @@
       "tags": "Choose a caste, then decide what you need from your first implant. A 1-point implant leaves one license point free. Skipping the implant leaves none. Start with an implant · tier 2 Skip it · tier 0 and +1 Toughness Night vision · Face, 2 points Optical bioscanner · Face, 1 point Cherubic visage · Face, 1 point Start with the job you want Three ways to spend the Face slot A spare point and nowhere to install What skipping the implant costs"
     },
     {
-      "title": "Gunslinger Build",
+      "title": "Gunslinger Build and Akimbo Ammo Guide",
       "sub": "Character Builds",
       "href": "/builds/gunslinger-build/",
-      "tags": "A gunslinger survives by controlling range before Qud controls the fight. Ammo economy Pistols Rifles Mobility Cover Ammo economy Pistols Rifles"
+      "tags": "Two full chrome revolvers give a Gunslinger six paired attacks. Check both cylinders, set a slug reserve and see what Akimbo costs on another build. Mutated Human calling Two chrome revolvers Six slugs per full cylinder Two slugs per paired attack Akimbo requires 17 Agility to buy Start with two pistols How many paired shots are left? Keep enough ammunition to get back Adding Akimbo to another character"
     },
     {
       "title": "Tinker Build",
@@ -191,10 +191,10 @@
       "tags": "Tinkers turn scrap, bits and recipes into tactical inevitability. Tinkering skills Disassembly Grenades Artifacts Bit economy Tinkering skills Disassembly Grenades"
     },
     {
-      "title": "Melee Build",
+      "title": "Melee Build with Long Blade Stances",
       "sub": "Character Builds",
       "href": "/builds/melee-build/",
-      "tags": "Melee builds must be honest about armor, positioning and what not to stand beside. Weapon tree Toughness Charge risk Armor Status counters Weapon tree Toughness Charge risk"
+      "tags": "Start as a Praetorian and decide when to switch stances. Compare Lunge and Dueling Stance for your first 200 skill points in the Long Blade tree. True Kin Praetorian Long blade in primary hand Defensive gives +2 DV Lunge needs 17 Agility Dueling Stance needs 17 Intelligence Start as a Praetorian Are you missing or failing to penetrate? Where to spend the next 200 skill points Check the floor before using Lunge"
     },
     {
       "title": "Best Skills",

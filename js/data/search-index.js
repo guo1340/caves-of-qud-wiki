@@ -110,7 +110,7 @@
       "title": "Reputation Basics",
       "sub": "Beginner Guide",
       "href": "/beginner-guide/reputation-basics/",
-      "tags": "Reputation quietly decides who sells to you, who tolerates you and who turns a region hostile. Faction attitudes Water rituals Schrodinger pages Quest changes Hostility risk Faction attitudes Water rituals Schrodinger pages"
+      "tags": "At zero reputation, a creature can still attack. Check its usual behavior and whether you just entered a holy place before you try to talk. Check the creature’s faction Demeanor changes the response −250 is a danger threshold Holy access starts at +250 Hostile creatures refuse rituals Why two creatures react differently Where a single point matters What to do before approaching"
     },
     {
       "title": "Beginner Mistakes",
@@ -266,13 +266,13 @@
       "title": "Reputation Guide",
       "sub": "Factions",
       "href": "/factions/reputation-guide/",
-      "tags": "Reputation is Qud remembering what you did and who you honored. Water rituals Faction enemies Reputation gains Pages Quest effects Water rituals Faction enemies Reputation gains"
+      "tags": "Before spending reputation, decide which faction you need to stay friendly with. Set aside +250 for holy access and count only the points left over. Reputation is faction specific Holy access · +250 Revered · +600 Asking for a secret · 50 Check gear before spending Price the visit before you trade A 50-point decision Find another way to pay"
     },
     {
       "title": "Water Rituals",
       "sub": "Factions",
       "href": "/factions/water-rituals/",
-      "tags": "Water rituals are the social technology of Qud. Eligible NPCs Secrets Reputation exchange Skill learning Faction planning Eligible NPCs Secrets Reputation exchange"
+      "tags": "Look at who admires and who hates a potential water-sib before offering a drink. A ritual that earns you one welcome can cost you another. Usually one dram of fresh water Check the requested liquid Check allies and enemies One opening gain per partner Protect your water-sib Choose a partner and liquid Check both sides of the bond After sharing"
     },
     {
       "title": "Mechanimists",

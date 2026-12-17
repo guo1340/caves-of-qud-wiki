@@ -375,73 +375,61 @@
       "category": "beginner-guide",
       "id": "reputation-basics",
       "title": "Reputation Basics",
-      "summary": "Reputation quietly decides who sells to you, who tolerates you and who turns a region hostile.",
+      "summary": "At zero reputation, a creature can still attack. Check its usual behavior and whether you just entered a holy place before you try to talk.",
       "stats": [
-        "Faction attitudes",
-        "Water rituals",
-        "Schrodinger pages",
-        "Quest changes",
-        "Hostility risk"
+        "Check the creature’s faction",
+        "Demeanor changes the response",
+        "−250 is a danger threshold",
+        "Holy access starts at +250",
+        "Hostile creatures refuse rituals"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Reputation quietly decides who sells to you, who tolerates you and who turns a region hostile.</p>"
+          "h": "Why two creatures react differently",
+          "body": "<p>Suppose your reputation with a faction is 0. Outside its holy places, an ordinarily neutral member will leave you alone, while an aggressive member can attack. You can see both reactions without losing a single point.</p><p>If a fight starts as you cross into a new area, look for the holiness message in the log. Below +250, even ordinarily neutral members of the local holy faction can turn hostile there. A friendly encounter outside gives you little information about the room ahead.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Faction attitudes",
-            "Water rituals",
-            "Schrodinger pages",
-            "Quest changes",
-            "Hostility risk"
-          ]
+          "h": "Where a single point matters",
+          "body": "<ul><li><strong>−600 or below.</strong> Even docile members are hostile.</li><li><strong>−599 through −250.</strong> Docile members are neutral. Neutral and aggressive members are hostile.</li><li><strong>−249 through +249.</strong> Outside holy places, only the aggressive group starts hostile.</li><li><strong>+250 and above.</strong> All three temperaments start friendly under the ordinary reputation rules. The faction welcomes you into its holy places.</li></ul><p>The change from −250 to −249 matters for a neutral guard outside a holy place. The same one-point improvement does nothing for an aggressive guard there.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
-        },
-        {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "What to do before approaching",
+          "body": "<p>Check the particular faction involved. Villages can have their own factions, so a welcome in one village says little about another. If a creature is already hostile, a water ritual is unavailable. Retreat if you have a clear route and check your standing before returning.</p><p>When the score is close to a threshold, compare it in the gear you intend to wear. Some equipment changes reputation while worn. A deliberately struck neutral creature can also turn on you regardless of your original plan.</p>"
         }
       ],
       "related": [
         {
-          "label": "Faction attitudes",
-          "href": "/beginner-guide/"
+          "label": "Plan a reputation budget",
+          "href": "/factions/reputation-guide/"
         },
         {
-          "label": "Water rituals",
-          "href": "/beginner-guide/"
-        },
-        {
-          "label": "Schrodinger pages",
-          "href": "/beginner-guide/"
+          "label": "Check a water ritual",
+          "href": "/factions/water-rituals/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Ordinary faction reactions in the base game. Reputation table checked against wiki revision 102873. Individual hostility and special encounters may differ.",
+      "references": [
+        {
+          "label": "Reputation · demeanor table, thresholds and equipment",
+          "url": "https://wiki.cavesofqud.com/wiki/Reputation"
+        },
+        {
+          "label": "Holy places · location rules and exceptions",
+          "url": "https://wiki.cavesofqud.com/wiki/Holy_places"
+        },
+        {
+          "label": "Factions · persistent groups and generated villages",
+          "url": "https://wiki.cavesofqud.com/wiki/Factions"
+        },
+        {
+          "label": "Water ritual · who can talk, exchanges and the oath",
+          "url": "https://wiki.cavesofqud.com/wiki/Water_ritual"
+        }
       ]
     },
     {
@@ -2384,146 +2372,126 @@
       "category": "factions",
       "id": "reputation-guide",
       "title": "Reputation Guide",
-      "summary": "Reputation is Qud remembering what you did and who you honored.",
+      "summary": "Before spending reputation, decide which faction you need to stay friendly with. Set aside +250 for holy access and count only the points left over.",
       "stats": [
-        "Water rituals",
-        "Faction enemies",
-        "Reputation gains",
-        "Pages",
-        "Quest effects"
+        "Reputation is faction specific",
+        "Holy access · +250",
+        "Revered · +600",
+        "Asking for a secret · 50",
+        "Check gear before spending"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Reputation is Qud remembering what you did and who you honored.</p>"
+          "h": "Price the visit before you trade",
+          "body": "<p>The Temple of the Rock in Bethesda Susa is holy to the Mechanimists. If you want a welcome there, use +250 as your spending floor. The Six Day Stilt welcomes outsiders and does not use that holy-place rule. A safe visit to the Stilt cannot tell you how the temple will go.</p><p>Take the current score with the relevant faction, subtract the cost shown in the ritual, then compare the result with your floor. Recheck the score after changing gear. Temporary bonuses disappear when you remove the item.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Water rituals",
-            "Faction enemies",
-            "Reputation gains",
-            "Pages",
-            "Quest effects"
-          ]
+          "h": "A 50-point decision",
+          "body": "<p>Imagine a water-sib offers to tell you a secret for 50 reputation and you plan to enter that faction’s holy place. These are three possible starting balances <em>after</em> the opening exchange.</p><ul><li><strong>+299.</strong> Paying leaves +249. Decline if you need the welcome.</li><li><strong>+300.</strong> Paying leaves +250, exactly enough. A second purchase at that price would drop you below the threshold.</li><li><strong>+350.</strong> One purchase leaves +300. Two would leave +250 if both are offered.</li></ul><p>At +600 a faction reveres you. If you want to keep that rank, set a higher floor. Spending 50 at +600 leaves +550, still friendly but below revered.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
-        },
-        {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Find another way to pay",
+          "body": "<p>Try offering information first. When the faction wants it, a secret can add 50 and gossip can add 100. Check who wants each entry before selling it. You can still read a traded secret in your journal, but you cannot trade that same entry a second time.</p><p>If you are short on Mechanimist reputation, donating an artifact to the sacred well is another option. Its value affects the reward, so use the new score after donating before you budget for a purchase.</p>"
         }
       ],
       "related": [
         {
-          "label": "Water rituals",
-          "href": "/factions/"
+          "label": "Read a faction's reaction",
+          "href": "/beginner-guide/reputation-basics/"
         },
         {
-          "label": "Faction enemies",
-          "href": "/factions/"
-        },
-        {
-          "label": "Reputation gains",
-          "href": "/factions/"
+          "label": "Check a water ritual",
+          "href": "/factions/water-rituals/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Unmodified base-game examples. Exchanges use the documented 2.0.201.59 ritual prices when offered. Check the live dialogue before spending.",
+      "references": [
+        {
+          "label": "Reputation · demeanor table, thresholds and equipment",
+          "url": "https://wiki.cavesofqud.com/wiki/Reputation"
+        },
+        {
+          "label": "Holy places · location rules and exceptions",
+          "url": "https://wiki.cavesofqud.com/wiki/Holy_places"
+        },
+        {
+          "label": "Water ritual · who can talk, exchanges and the oath",
+          "url": "https://wiki.cavesofqud.com/wiki/Water_ritual"
+        },
+        {
+          "label": "Secrets · journal and one-time trade",
+          "url": "https://wiki.cavesofqud.com/wiki/Secret"
+        }
       ]
     },
     {
       "category": "factions",
       "id": "water-rituals",
       "title": "Water Rituals",
-      "summary": "Water rituals are the social technology of Qud.",
+      "summary": "Look at who admires and who hates a potential water-sib before offering a drink. A ritual that earns you one welcome can cost you another.",
       "stats": [
-        "Eligible NPCs",
-        "Secrets",
-        "Reputation exchange",
-        "Skill learning",
-        "Faction planning"
+        "Usually one dram of fresh water",
+        "Check the requested liquid",
+        "Check allies and enemies",
+        "One opening gain per partner",
+        "Protect your water-sib"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Water rituals are the social technology of Qud.</p>"
+          "h": "Choose a partner and liquid",
+          "body": "<p>Speak with a non-hostile legendary creature and look for a ritual option in dialogue. Most offer one. The usual cost is one dram of fresh water, but some partners require a different liquid. Check the request before using your last drink. If they are hostile, you cannot open a ritual with them.</p><p>Once bonded, the creature’s description identifies you as water-bonded. Reopening the ritual lets you revisit available trades. It does not repeat the ordinary opening gain. The Tactful skill has a separate bonus, including a catch-up bonus if you learn it later.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Eligible NPCs",
-            "Secrets",
-            "Reputation exchange",
-            "Skill learning",
-            "Faction planning"
-          ]
+          "h": "Check both sides of the bond",
+          "body": "<p>For an ordinary first ritual without Tactful, the documented changes are +100 for a faction that loves or admires your partner and +50 for one that likes them. Dislike costs 50. Hatred or contempt costs 100.</p><p>Suppose one faction loves the creature and another dislikes them. At +170 with the first and +280 with the second, the exchange puts you at +270 and +230. You gain access to the first faction’s holy places and lose the second welcome. If your next stop belongs to the second faction, delay the ritual or raise that score by at least 20 first.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
-        },
-        {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "After sharing",
+          "body": "<p>Check the new balance with your partner’s main faction before asking for information. The conversation can also offer skills or recruitment. Review the price on your screen and end the conversation if you need to keep those points.</p><p>Protect the bond. Killing your water-sib breaks the oath and can cost reputation with every faction. If you expect to fight this creature later, walk away before making the bond.</p>"
         }
       ],
       "related": [
         {
-          "label": "Eligible NPCs",
-          "href": "/factions/"
+          "label": "Read a faction's reaction",
+          "href": "/beginner-guide/reputation-basics/"
         },
         {
-          "label": "Secrets",
-          "href": "/factions/"
+          "label": "Plan a reputation budget",
+          "href": "/factions/reputation-guide/"
         },
         {
-          "label": "Reputation exchange",
-          "href": "/factions/"
+          "label": "Budget fresh water",
+          "href": "/beginner-guide/water-economy/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Standard base-game ritual example without Tactful or other modifiers. The ritual reference labels its mechanics 2.0.201.59. Check live offers on later builds.",
+      "references": [
+        {
+          "label": "Water ritual · who can talk, exchanges and the oath",
+          "url": "https://wiki.cavesofqud.com/wiki/Water_ritual"
+        },
+        {
+          "label": "Reputation · demeanor table, thresholds and equipment",
+          "url": "https://wiki.cavesofqud.com/wiki/Reputation"
+        },
+        {
+          "label": "Tactful · timing of the separate skill bonus",
+          "url": "https://wiki.cavesofqud.com/wiki/Tactful"
+        },
+        {
+          "label": "Fresh water · drinking and currency",
+          "url": "https://wiki.cavesofqud.com/wiki/Water"
+        }
       ]
     },
     {

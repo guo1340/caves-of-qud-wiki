@@ -164,7 +164,7 @@
       "title": "Best Builds",
       "sub": "Character Builds",
       "href": "/builds/best-builds/",
-      "tags": "The best builds have a plan for early survival, midgame growth and late-game nonsense. Beginner safety Damage plan Escape plan Economy Endgame scaling Starting Builds True Kin vs Mutant True Kin Guide Esper Build Best Mutations Best Cybernetics"
+      "tags": "Pick a Praetorian if you want a sword and shield when ammunition runs low. Choose a Gunslinger if you prefer two pistols and more ways to keep your distance. True Kin caste · Praetorian Mutated Human calling · Gunslinger Gunslinger starts with Akimbo Mutation budget · 12 points Check ammo before leaving cover A rifle with a melee fallback Two revolvers and a way out What six lead slugs buy you When to switch plans"
     },
     {
       "title": "Esper Build",
@@ -176,7 +176,7 @@
       "title": "True Kin Guide",
       "sub": "Character Builds",
       "href": "/builds/true-kin-guide/",
-      "tags": "True Kin trade mutation chaos for cybernetic certainty and resource discipline. Calling choice Cybernetic credit wedges Implant slots Tinkering Equipment priority True Kin vs Mutant Best Cybernetics Implant Slots Starting Builds Best Builds Water Economy"
+      "tags": "Choose a caste, then decide what you need from your first implant. A 1-point implant leaves one license point free. Skipping the implant leaves none. Start with an implant · tier 2 Skip it · tier 0 and +1 Toughness Night vision · Face, 2 points Optical bioscanner · Face, 1 point Cherubic visage · Face, 1 point Start with the job you want Three ways to spend the Face slot A spare point and nowhere to install What skipping the implant costs"
     },
     {
       "title": "Gunslinger Build",
@@ -236,7 +236,7 @@
       "title": "Best Cybernetics",
       "sub": "Cybernetics",
       "href": "/cybernetics/best-cybernetics/",
-      "tags": "The best cybernetics give True Kin characters reliable answers to Qud problems. Night vision Motorized treads Giant hands Force lathe Matter recompositor Night vision Motorized treads Giant hands"
+      "tags": "At license tier 8, choose a gun rack plus night vision for ranged combat, or spend all eight points on a precise teleport. Check your back slot first. Gun rack · Back, 6 points Night vision · Face, 2 points Giant hands · Hands, 3 points High-fidelity matter recompositer · Body, 8 points Akimbo enables simultaneous fire If extra guns are the goal If the exit is the problem When giant hands is enough Count credits before the trip"
     },
     {
       "title": "Implant Slots",

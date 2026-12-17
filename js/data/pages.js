@@ -1059,85 +1059,109 @@
       "category": "builds",
       "id": "best-builds",
       "title": "Best Builds",
-      "summary": "The best builds have a plan for early survival, midgame growth and late-game nonsense.",
+      "summary": "Pick a Praetorian if you want a sword and shield when ammunition runs low. Choose a Gunslinger if you prefer two pistols and more ways to keep your distance.",
       "stats": [
-        "Beginner safety",
-        "Damage plan",
-        "Escape plan",
-        "Economy",
-        "Endgame scaling"
+        "True Kin caste · Praetorian",
+        "Mutated Human calling · Gunslinger",
+        "Gunslinger starts with Akimbo",
+        "Mutation budget · 12 points",
+        "Check ammo before leaving cover"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>The best builds have a plan for early survival, midgame growth and late-game nonsense.</p>"
+          "h": "A rifle with a melee fallback",
+          "body": "<p>For a first run, my pick is a <strong>True Kin Praetorian</strong>. The base-game starting kit includes an Issachar rifle, a steel long sword, a steel shield and chain mail. You start with Bow and Rifle, Long Blade and Shield skills. For dark places, select the <a href=\"/builds/true-kin-guide/\">night vision implant</a>.</p><p>Use the rifle on a threat you want to stop at range. When lead slugs get scarce, decide which fights you can avoid or finish with the sword. Skip this start if your main goal is to experiment with mutations at character creation.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Beginner safety",
-            "Damage plan",
-            "Escape plan",
-            "Economy",
-            "Endgame scaling"
-          ]
+          "h": "Two revolvers and a way out",
+          "body": "<p>For an outdoor shooter, take a <strong>Mutated Human Gunslinger</strong>. The calling starts with two chrome revolvers and Akimbo. A full paired shot fires both guns. Use the following physical mutations for a mobile start without taking a defect.</p><ul><li><strong>Multiple Legs, 5 points.</strong> Gain movement speed and carry capacity.</li><li><strong>Wings, 4 points.</strong> Take flight outside to avoid grounded melee attackers. You can fall, and ranged attacks can still hit you.</li><li><strong>Heightened Quickness, 3 points.</strong> Increase how quickly you act.</li></ul><p>That spends 5 + 4 + 3 = 12 points. Leftover starting points are lost. Before going underground, pick a retreat route you can use on foot. You cannot start flying there.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "What six lead slugs buy you",
+          "body": "<p>Suppose you have six usable slugs total, including loaded rounds. The standard Issachar rifle and the chrome revolver each consume one per shot. With no modifiers, that buys six single rifle shots or three paired volleys with two working revolvers and Akimbo. This counts shots, regardless of whether they hit.</p><p>If you want to save one full attack for the way out, spend at most five rifle shots or two paired volleys on the way in. Check both magazines before committing to the pair.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "When to switch plans",
+          "body": "<p>If you keep running dry, try the Praetorian and reserve the rifle for targets you cannot approach safely. If you keep getting surrounded outside, try the Gunslinger and plan your path before firing. These recommendations use the base game. Diaspora adds playable animals, plants and a new True Kin arcology on its separate early access branch.</p>"
         }
       ],
       "related": [
         {
-          "label": "Starting Builds",
-          "href": "/beginner-guide/starting-builds/"
+          "label": "True Kin Guide",
+          "href": "/builds/true-kin-guide/"
+        },
+        {
+          "label": "Best Cybernetics",
+          "href": "/cybernetics/best-cybernetics/"
         },
         {
           "label": "True Kin vs Mutant",
           "href": "/comparisons/true-kin-vs-mutant/"
         },
         {
-          "label": "True Kin Guide",
-          "href": "/builds/true-kin-guide/"
+          "label": "Combat Basics",
+          "href": "/beginner-guide/combat-basics/"
         },
         {
-          "label": "Esper Build",
-          "href": "/builds/esper-build/"
-        },
-        {
-          "label": "Best Mutations",
-          "href": "/mutations/best-mutations/"
-        },
-        {
-          "label": "Best Cybernetics",
-          "href": "/cybernetics/best-cybernetics/"
+          "label": "Water Economy",
+          "href": "/beginner-guide/water-economy/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Unmodded base game. The wiki lists callings for 2.0.203.33, physical mutations for 2.0.206.63, and caste and weapon data for 2.0.207.72. Check your starting kit on later builds.",
+      "references": [
+        {
+          "label": "Praetorian skills, equipment and Ibul options",
+          "url": "https://wiki.cavesofqud.com/wiki/Castes"
+        },
+        {
+          "label": "Gunslinger skills and starting equipment",
+          "url": "https://wiki.cavesofqud.com/wiki/Callings"
+        },
+        {
+          "label": "Character creation choices for True Kin",
+          "url": "https://wiki.cavesofqud.com/wiki/True_Kin"
+        },
+        {
+          "label": "Night vision implant, slot and cost",
+          "url": "https://wiki.cavesofqud.com/wiki/Night_vision_(implant)"
+        },
+        {
+          "label": "Firing multiple ranged weapons together",
+          "url": "https://wiki.cavesofqud.com/wiki/Akimbo"
+        },
+        {
+          "label": "Issachar rifle ammunition and capacity",
+          "url": "https://wiki.cavesofqud.com/wiki/Issachar_rifle"
+        },
+        {
+          "label": "Chrome revolver ammunition and capacity",
+          "url": "https://wiki.cavesofqud.com/wiki/Chrome_revolver"
+        },
+        {
+          "label": "Starting points and mutation costs",
+          "url": "https://wiki.cavesofqud.com/wiki/Mutations"
+        },
+        {
+          "label": "Movement and carrying capacity",
+          "url": "https://wiki.cavesofqud.com/wiki/Multiple_Legs"
+        },
+        {
+          "label": "Flight restrictions and fall risk",
+          "url": "https://wiki.cavesofqud.com/wiki/Wings"
+        },
+        {
+          "label": "Quickness and action speed",
+          "url": "https://wiki.cavesofqud.com/wiki/Heightened_Quickness"
+        },
+        {
+          "label": "Freehold Games on the separate Diaspora early access branch",
+          "url": "https://steamcommunity.com/games/333640/announcements/detail/711168036880517657"
+        }
       ]
     },
     {
@@ -1217,85 +1241,97 @@
       "category": "builds",
       "id": "true-kin-guide",
       "title": "True Kin Guide",
-      "summary": "True Kin trade mutation chaos for cybernetic certainty and resource discipline.",
+      "summary": "Choose a caste, then decide what you need from your first implant. A 1-point implant leaves one license point free. Skipping the implant leaves none.",
       "stats": [
-        "Calling choice",
-        "Cybernetic credit wedges",
-        "Implant slots",
-        "Tinkering",
-        "Equipment priority"
+        "Start with an implant · tier 2",
+        "Skip it · tier 0 and +1 Toughness",
+        "Night vision · Face, 2 points",
+        "Optical bioscanner · Face, 1 point",
+        "Cherubic visage · Face, 1 point"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>True Kin trade mutation chaos for cybernetic certainty and resource discipline.</p>"
+          "h": "Start with the job you want",
+          "body": "<p>True Kin choose a caste and can take one starting implant. For the rifle and shield setup in <a href=\"/builds/best-builds/\">Best Builds</a>, choose a Praetorian from Ibul. It has two general Face options worth comparing with an Ibul-specific starting option.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Calling choice",
-            "Cybernetic credit wedges",
-            "Implant slots",
-            "Tinkering",
-            "Equipment priority"
-          ]
+          "h": "Three ways to spend the Face slot",
+          "body": "<ul><li><strong>Night vision.</strong> Choose this if you want to see in darkness without holding a torch. Toggle it as needed. It uses both starting license points.</li><li><strong>Optical bioscanner.</strong> Choose this if you can already manage lighting. You can read precise hit points, armor and dodge values for biological creatures. It uses one point.</li><li><strong>Cherubic visage.</strong> Among these three it is the Ibul-specific starting choice. It adds 1 Ego and costs one point. Take it if that point gets you to an Ego requirement you care about.</li></ul><p>Even if you have points left, you cannot put another Face implant in the same occupied slot. All three above can be removed intact. Check other implants individually before removal because some are destroyed.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "A spare point and nowhere to install",
+          "body": "<p>Imagine starting with the bioscanner, then finding night vision. At tier 2 the scanner uses 1 point, so you have 1 free. Night vision needs 2 and the same Face slot. Buying one more tier would solve the point shortage alone.</p><ol><li>Bring night vision to a becoming nook.</li><li>Confirm the scanner can be removed intact and remove it. This frees the Face slot and restores both points of available capacity.</li><li>Install night vision. You finish with 2 points used, 0 free and the scanner available for a future swap. This exchange needs no tier purchase.</li></ol>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "What skipping the implant costs",
+          "body": "<p>Taking no starting implant gives +1 Toughness but starts you at license tier 0. To install night vision later from that position, you need to find the implant and raise your tier twice. With no equipment bonuses, that costs two credits at a becoming nook. A single 2-credit wedge covers both increases.</p><p>For a larger upgrade, use the <a href=\"/cybernetics/best-cybernetics/\">license budget examples</a>. The new Diaspora arcology and castes have their own starting options outside this base-game comparison.</p>"
         }
       ],
       "related": [
         {
-          "label": "True Kin vs Mutant",
-          "href": "/comparisons/true-kin-vs-mutant/"
+          "label": "Best Builds",
+          "href": "/builds/best-builds/"
         },
         {
           "label": "Best Cybernetics",
           "href": "/cybernetics/best-cybernetics/"
         },
         {
-          "label": "Implant Slots",
-          "href": "/cybernetics/implant-slots/"
-        },
-        {
-          "label": "Starting Builds",
-          "href": "/beginner-guide/starting-builds/"
-        },
-        {
-          "label": "Best Builds",
-          "href": "/builds/best-builds/"
-        },
-        {
           "label": "Water Economy",
           "href": "/beginner-guide/water-economy/"
+        },
+        {
+          "label": "True Kin vs Mutant",
+          "href": "/comparisons/true-kin-vs-mutant/"
+        },
+        {
+          "label": "Combat Basics",
+          "href": "/beginner-guide/combat-basics/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Base-game True Kin with one Face implant slot. Caste and implant data from 2.0.207.72. Becoming nook access documented for 2.0.210.24. No equipment bonuses or Diaspora castes assumed.",
+      "references": [
+        {
+          "label": "Character creation choices for True Kin",
+          "url": "https://wiki.cavesofqud.com/wiki/True_Kin"
+        },
+        {
+          "label": "Praetorian skills, equipment and Ibul options",
+          "url": "https://wiki.cavesofqud.com/wiki/Castes"
+        },
+        {
+          "label": "Starting implants, removal and license cost table",
+          "url": "https://wiki.cavesofqud.com/wiki/Cybernetics"
+        },
+        {
+          "label": "Night vision implant, slot and cost",
+          "url": "https://wiki.cavesofqud.com/wiki/Night_vision_(implant)"
+        },
+        {
+          "label": "Biological scanning, slot and cost",
+          "url": "https://wiki.cavesofqud.com/wiki/Optical_bioscanner"
+        },
+        {
+          "label": "Ego bonus and Face requirement",
+          "url": "https://wiki.cavesofqud.com/wiki/Cherubic_visage"
+        },
+        {
+          "label": "Who can install and exchange implants",
+          "url": "https://wiki.cavesofqud.com/wiki/Becoming_nook"
+        },
+        {
+          "label": "Credit wedge denominations",
+          "url": "https://wiki.cavesofqud.com/wiki/Cybernetics_credit_wedge"
+        },
+        {
+          "label": "Freehold Games on the separate Diaspora early access branch",
+          "url": "https://steamcommunity.com/games/333640/announcements/detail/711168036880517657"
+        }
       ]
     },
     {
@@ -1959,73 +1995,97 @@
       "category": "cybernetics",
       "id": "best-cybernetics",
       "title": "Best Cybernetics",
-      "summary": "The best cybernetics give True Kin characters reliable answers to Qud problems.",
+      "summary": "At license tier 8, choose a gun rack plus night vision for ranged combat, or spend all eight points on a precise teleport. Check your back slot first.",
       "stats": [
-        "Night vision",
-        "Motorized treads",
-        "Giant hands",
-        "Force lathe",
-        "Matter recompositor"
+        "Gun rack · Back, 6 points",
+        "Night vision · Face, 2 points",
+        "Giant hands · Hands, 3 points",
+        "High-fidelity matter recompositer · Body, 8 points",
+        "Akimbo enables simultaneous fire"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>The best cybernetics give True Kin characters reliable answers to Qud problems.</p>"
+          "h": "If extra guns are the goal",
+          "body": "<p><strong>Gun rack</strong> adds two missile weapon slots and prevents wearing equipment on your back. That trade is easier to justify if you have spare guns, ammunition and the Akimbo skill. Akimbo lets you fire your equipped missile weapons together. Without it, you cycle through them one at a time.</p><p>Pair the rack with <a href=\"/builds/true-kin-guide/\">night vision</a> if darkness is also a problem. The rack uses 6 points and night vision uses 2, so the pair fits exactly at tier 8. If a piece of back equipment is essential, skip the rack.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Night vision",
-            "Motorized treads",
-            "Giant hands",
-            "Force lathe",
-            "Matter recompositor"
-          ]
+          "h": "If the exit is the problem",
+          "body": "<p>The <strong>high-fidelity matter recompositer</strong> uses the Body slot and 8 license points. It lets you teleport to a chosen explored space on the map. Pick a fallback square you have already explored. Normality can interfere and the ability has a cooldown, so keep another way out.</p><p>At tier 8, even a 1-point implant left installed would put this option over budget. Check the removal warning at a becoming nook before you dismantle a useful setup.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "When giant hands is enough",
+          "body": "<p><strong>Giant hands</strong> costs 3 points and lets you wield a normally two-handed rifle in one missile slot. If you only need to fit two rifles, try this before giving up your back equipment. You still need Akimbo to fire both together.</p><p>Adding giant hands to a gun rack costs 6 + 3 = 9 points in total. Keeping night vision as well raises that to 11.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Count credits before the trip",
+          "body": "<p>Assume you started at tier 2, have no tier bonuses and can use a becoming nook. Each upgrade through tier 8 costs one credit. Each upgrade from tier 8 through tier 16 costs two. Count the credits printed on your wedges because a wedge can hold 1, 2 or 3.</p><ul><li><strong>Tier 8.</strong> Six upgrades cost six credits. Two 3-credit wedges cover it.</li><li><strong>Tier 9.</strong> The next upgrade costs two more credits, bringing the total to eight. If you brought seven, you are one short.</li><li><strong>Tier 11.</strong> Six early upgrades plus three at two credits each cost 12 credits from tier 2.</li></ul><p>These totals buy license capacity only. Bring the implants themselves and check their slots. If you started at tier 0, add two credits to each total.</p>"
         }
       ],
       "related": [
         {
-          "label": "Night vision",
-          "href": "/cybernetics/"
+          "label": "True Kin Guide",
+          "href": "/builds/true-kin-guide/"
         },
         {
-          "label": "Motorized treads",
-          "href": "/cybernetics/"
+          "label": "Best Builds",
+          "href": "/builds/best-builds/"
         },
         {
-          "label": "Giant hands",
-          "href": "/cybernetics/"
+          "label": "Water Economy",
+          "href": "/beginner-guide/water-economy/"
+        },
+        {
+          "label": "True Kin vs Mutant",
+          "href": "/comparisons/true-kin-vs-mutant/"
+        },
+        {
+          "label": "Combat Basics",
+          "href": "/beginner-guide/combat-basics/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Base-game True Kin examples, excluding Diaspora builds. Implant infoboxes use 2.0.207.72. Akimbo interactions are documented for 2.0.209.44. Check your nook before spending credits.",
+      "references": [
+        {
+          "label": "Starting implants, removal and license cost table",
+          "url": "https://wiki.cavesofqud.com/wiki/Cybernetics"
+        },
+        {
+          "label": "Who can install and exchange implants",
+          "url": "https://wiki.cavesofqud.com/wiki/Becoming_nook"
+        },
+        {
+          "label": "Extra missile slots and lost back equipment",
+          "url": "https://wiki.cavesofqud.com/wiki/Gun_rack"
+        },
+        {
+          "label": "Firing multiple ranged weapons together",
+          "url": "https://wiki.cavesofqud.com/wiki/Akimbo"
+        },
+        {
+          "label": "One-handed use of rifles and other weapons",
+          "url": "https://wiki.cavesofqud.com/wiki/Giant_hands"
+        },
+        {
+          "label": "Night vision implant, slot and cost",
+          "url": "https://wiki.cavesofqud.com/wiki/Night_vision_(implant)"
+        },
+        {
+          "label": "Targeted teleportation and normality",
+          "url": "https://wiki.cavesofqud.com/wiki/High-fidelity_matter_recompositer"
+        },
+        {
+          "label": "Credit wedge denominations",
+          "url": "https://wiki.cavesofqud.com/wiki/Cybernetics_credit_wedge"
+        },
+        {
+          "label": "Freehold Games on the separate Diaspora early access branch",
+          "url": "https://steamcommunity.com/games/333640/announcements/detail/711168036880517657"
+        }
       ]
     },
     {

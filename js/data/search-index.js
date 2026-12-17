@@ -302,7 +302,7 @@
       "title": "Joppa",
       "sub": "Maps & Regions",
       "href": "/maps/joppa/",
-      "tags": "Joppa is the classic first anchor: humble, useful and close to early lessons. Starting quests Vendors Nearby danger Water Progression route Starting quests Vendors Nearby danger"
+      "tags": "Talk to Argyve for the main quest or Mehmet for the Red Rock trip. If you already have two spare artifacts, check them with Argyve before leaving town. Fixed Joppa start Argyve · two artifacts Rust Wells · 200 feet of wire Mehmet · Red Rock Elder Irudad · corpse hand-in Choose a first errand Check your starting gear for knickknacks Count the wire before heading back Know who takes the Red Rock proof"
     },
     {
       "title": "Six Day Stilt",
@@ -314,13 +314,13 @@
       "title": "Golgotha Guide",
       "sub": "Maps & Regions",
       "href": "/maps/golgotha/",
-      "tags": "Golgotha is among the first true tests of survival in Qud. Recommended level Disease risk Conveyors Verticality Escape plan Recommended level Disease risk Conveyors"
+      "tags": "Find one scrapped waydroid in the Cloaca and use the elevator to get back out. Before jumping down a shaft, check which building you are in. Jungle · center zone Slimy shafts in outbuildings Conveyors on strata 1–4 Cloaca on stratum 5 One waydroid required Choose a shaft on the surface Treat the descent as a one-way trip Stop searching after the first find Leave with the quest item"
     },
     {
       "title": "Bethesda Susa",
       "sub": "Maps & Regions",
       "href": "/maps/bethesda-susa/",
-      "tags": "Bethesda Susa tests cold, combat readiness and long-form dungeon planning. Cold danger Faction context Threats Supplies Quest relevance Cold danger Faction context Threats"
+      "tags": "Take the elevator on level 5 for a direct trip to level 11. If you came to visit the alchemist, take the stairs instead. The workshop is on level 8. Three trolls · levels 2–4 Alchemist · level 8 Elevator · 5 to 11 Cold risk · levels 14–15 Temple · level 16 Check the disk before leaving Grit Gate Match the key to the pool Decide whether to visit the alchemist Check the welcome at the last platform"
     },
     {
       "title": "Salt Marshes",

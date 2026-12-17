@@ -2790,73 +2790,85 @@
       "category": "maps",
       "id": "joppa",
       "title": "Joppa",
-      "summary": "Joppa is the classic first anchor: humble, useful and close to early lessons.",
+      "summary": "Talk to Argyve for the main quest or Mehmet for the Red Rock trip. If you already have two spare artifacts, check them with Argyve before leaving town.",
       "stats": [
-        "Starting quests",
-        "Vendors",
-        "Nearby danger",
-        "Water",
-        "Progression route"
+        "Fixed Joppa start",
+        "Argyve · two artifacts",
+        "Rust Wells · 200 feet of wire",
+        "Mehmet · Red Rock",
+        "Elder Irudad · corpse hand-in"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Joppa is the classic first anchor: humble, useful and close to early lessons.</p>"
+          "h": "Choose a first errand",
+          "body": "<p>Joppa has a fixed location when you select it as your starting village. Argyve is the village tinker. His requests lead into the main story. Mehmet is the watervine farmer who offers a separate investigation at Red Rock. You can begin Argyve’s work without finishing Mehmet’s errand.</p><p>For supplies, check Tam for equipment and Nima Ruda for medicine. Keep enough fresh water for the road when trading. The same water pays the merchant and keeps you hydrated.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Starting quests",
-            "Vendors",
-            "Nearby danger",
-            "Water",
-            "Progression route"
-          ]
+          "h": "Check your starting gear for knickknacks",
+          "body": "<p>Argyve’s first two requests each require one artifact of a kind that needs identification. Some starting items qualify. Check what he will accept and keep anything you rely on. If you have only one spare, turn it in and leave the second request open.</p><p>After the second hand-in, Argyve allows you to take items from the two chests in his workshop. Check those before buying more gear.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Count the wire before heading back",
+          "body": "<p>For the next job, Weirdwire Conduit, gather at least <strong>200 feet of copper wire</strong> in the Rust Wells east of Joppa. Add the lengths on the strands. The item count alone can mislead you.</p><p>For example, look for a 50-foot strand in the center surface zone of each of the three wells. That gives you 150 feet. A fourth 50-foot strand from one level below finishes the total. If you already have several shorter pieces adding up to the missing 50 feet, you can go home.</p><p>Return the wire to Argyve for a Joppa recoiler and the next quest, A Canticle for Barathrum.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Know who takes the Red Rock proof",
+          "body": "<p>If you chose <strong>What’s Eating the Watervine?</strong>, Red Rock is two parasangs north of Joppa. Descend there and bring back a girshling corpse. Mehmet starts the quest, but <strong>Elder Irudad</strong> is the person who takes the proof.</p>"
         }
       ],
       "related": [
         {
-          "label": "Starting quests",
-          "href": "/maps/"
+          "label": "Plan your fresh water budget",
+          "href": "/beginner-guide/water-economy"
         },
         {
-          "label": "Vendors",
-          "href": "/maps/"
-        },
-        {
-          "label": "Nearby danger",
-          "href": "/maps/"
+          "label": "Review water rituals",
+          "href": "/factions/water-rituals"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Base game with Joppa selected as the starting village. The wiki marks Joppa for 2.0.208.21, the wire quest for 2.0.200.81 and its route guide for 2.0.209.43. Verify the objective in your journal.",
+      "references": [
+        {
+          "label": "Joppa · starting village, merchants and quest givers",
+          "url": "https://wiki.cavesofqud.com/wiki/Joppa"
+        },
+        {
+          "label": "First knickknack · eligible artifacts",
+          "url": "https://wiki.cavesofqud.com/wiki/Fetch_Argyve_a_Knickknack"
+        },
+        {
+          "label": "Second knickknack · chest access and next job",
+          "url": "https://wiki.cavesofqud.com/wiki/Fetch_Argyve_Another_Knickknack"
+        },
+        {
+          "label": "Weirdwire Conduit · wire target and rewards",
+          "url": "https://wiki.cavesofqud.com/wiki/Weirdwire_Conduit.._Eureka!"
+        },
+        {
+          "label": "Weirdwire guide · strand lengths and example route",
+          "url": "https://wiki.cavesofqud.com/wiki/Weirdwire_Conduit.._Eureka!/Guide"
+        },
+        {
+          "label": "Rust Wells · center zones and wire locations",
+          "url": "https://wiki.cavesofqud.com/wiki/Rust_Wells"
+        },
+        {
+          "label": "What’s Eating the Watervine? · corpse and hand-in",
+          "url": "https://wiki.cavesofqud.com/wiki/What%27s_Eating_the_Watervine%3F"
+        },
+        {
+          "label": "Mehmet · who gives the quest",
+          "url": "https://wiki.cavesofqud.com/wiki/Mehmet"
+        },
+        {
+          "label": "Water · thirst and trading",
+          "url": "https://wiki.cavesofqud.com/wiki/Water"
+        }
       ]
     },
     {
@@ -2936,146 +2948,158 @@
       "category": "maps",
       "id": "golgotha",
       "title": "Golgotha Guide",
-      "summary": "Golgotha is among the first true tests of survival in Qud.",
+      "summary": "Find one scrapped waydroid in the Cloaca and use the elevator to get back out. Before jumping down a shaft, check which building you are in.",
       "stats": [
-        "Recommended level",
-        "Disease risk",
-        "Conveyors",
-        "Verticality",
-        "Escape plan"
+        "Jungle · center zone",
+        "Slimy shafts in outbuildings",
+        "Conveyors on strata 1–4",
+        "Cloaca on stratum 5",
+        "One waydroid required"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Golgotha is among the first true tests of survival in Qud.</p>"
+          "h": "Choose a shaft on the surface",
+          "body": "<p>For More Than a Willing Spirit, head north from Grit Gate to Golgotha. The dungeon occupies the center zone of its jungle map tile. If all you see is ordinary jungle, check whether you are still on the outskirts.</p><p>Look for four outbuildings with three slimy shafts apiece. Any one of those rows offers a route into the trash chutes. The sealed central building contains a different shaft that drops all the way to the bottom. An unprotected jump there can kill you.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Recommended level",
-            "Disease risk",
-            "Conveyors",
-            "Verticality",
-            "Escape plan"
-          ]
+          "h": "Treat the descent as a one-way trip",
+          "body": "<p>The first four underground levels have conveyor belts. A belt carries creatures, items and liquids toward the next shafts. Before stepping onto one, look at where it ends. You cannot count on climbing back up the way you came.</p><p>On an odd level, falling prone into black ooze can expose you to glotrot. That includes the Cloaca at depth 5. Watch for a sore throat afterward. It can be an early symptom, so check your status before setting off on another long trip.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Stop searching after the first find",
+          "body": "<p>The Cloaca contains three scrapped waydroids in the documented spawn table. Only one is needed. If you find one beside a clear path back to the elevator, searching the rest of the floor for the other two adds risk without advancing this objective.</p><p>Interact with the scrapped waydroid and look for the repair option. A repaired unit is called a <strong>dormant waydroid</strong>. If your inventory still says scrapped, the repair step remains open.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Leave with the quest item",
+          "body": "<p>Return to the elevator shaft on the bottom level and activate its control switch to go back to the surface. Check your inventory and journal. Once the waydroid is repaired, bring it to Grit Gate and speak to the Barathrumites.</p>"
         }
       ],
       "related": [
         {
-          "label": "Recommended level",
-          "href": "/maps/"
+          "label": "Continue to Bethesda Susa",
+          "href": "/maps/bethesda-susa"
         },
         {
-          "label": "Disease risk",
-          "href": "/maps/"
-        },
-        {
-          "label": "Conveyors",
-          "href": "/maps/"
+          "label": "Set aside water for the return",
+          "href": "/beginner-guide/water-economy"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Base game, ordinary chute route. Contains quest spoilers. The wiki cites the 2.0.210.10 population table for the waydroid count. Check your journal on later builds.",
+      "references": [
+        {
+          "label": "Golgotha · shafts, belts and Cloaca layout",
+          "url": "https://wiki.cavesofqud.com/wiki/Golgotha"
+        },
+        {
+          "label": "More Than a Willing Spirit · journal and exit",
+          "url": "https://wiki.cavesofqud.com/wiki/More_Than_a_Willing_Spirit"
+        },
+        {
+          "label": "Scrapped waydroid · spawn table and repair option",
+          "url": "https://wiki.cavesofqud.com/wiki/Scrapped_waydroid"
+        },
+        {
+          "label": "Dormant waydroid · identifying a repaired unit",
+          "url": "https://wiki.cavesofqud.com/wiki/Dormant_waydroid"
+        },
+        {
+          "label": "Glotrot · black ooze exposure and sore throat",
+          "url": "https://wiki.cavesofqud.com/wiki/Glotrot"
+        },
+        {
+          "label": "Disease · onset and progression",
+          "url": "https://wiki.cavesofqud.com/wiki/Disease"
+        }
       ]
     },
     {
       "category": "maps",
       "id": "bethesda-susa",
       "title": "Bethesda Susa",
-      "summary": "Bethesda Susa tests cold, combat readiness and long-form dungeon planning.",
+      "summary": "Take the elevator on level 5 for a direct trip to level 11. If you came to visit the alchemist, take the stairs instead. The workshop is on level 8.",
       "stats": [
-        "Cold danger",
-        "Faction context",
-        "Threats",
-        "Supplies",
-        "Quest relevance"
+        "Three trolls · levels 2–4",
+        "Alchemist · level 8",
+        "Elevator · 5 to 11",
+        "Cold risk · levels 14–15",
+        "Temple · level 16"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Bethesda Susa tests cold, combat readiness and long-form dungeon planning.</p>"
+          "h": "Check the disk before leaving Grit Gate",
+          "body": "<p>For <strong>Decoding the Signal</strong>, speak with Q Girl in the workshop and ask her to encode the instructions for the baetyl on your disk. Check that objective in the journal before committing to the descent.</p><p>Also check your cold resistance and your reputation with the Mechanimists. The last two levels before the temple are cold enough to freeze a character with no cold resistance.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Cold danger",
-            "Faction context",
-            "Threats",
-            "Supplies",
-            "Quest relevance"
-          ]
+          "h": "Match the key to the pool",
+          "body": "<p>Count the surface as level 0. The Ruined Wharf is level 1. The next three levels each have a troll and a door on the usual route down.</p><ul><li>Level 2. Jotun carries the bronze key.</li><li>Level 3. Fjorn-Kosef carries the silver key.</li><li>Level 4. Haggabah is invisible and carries the gold key.</li></ul><p>If Jotun is willing to trade, check his inventory for the key before deciding to fight. A bronze key gets you through his door. The next pool has its own lock.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Decide whether to visit the alchemist",
+          "body": "<p>In the Abandoned Ward on level 5, stand on the chrome platform and activate the switch to reach level 11. The trip covers six levels of depth but skips five floors, 6 through 10. Those are the Ruined Ward.</p><p>The alchemist’s workshop is on the third of those floors, level 8. If you already rode down to 11, use the platform to go back up. The switch can recall it if it is missing.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Check the welcome at the last platform",
+          "body": "<p>The cryobarrios occupy levels 14 and 15. On 15, look west for the platform down to the Temple of the Rock. The temple is holy to the Mechanimists. Check your reputation in the equipment you intend to wear.</p><p>At <strong>+249</strong>, normally neutral Mechanimists can turn hostile there. At <strong>+250</strong>, the faction welcomes you. Other creatures can still threaten you.</p><p>On 16, interact with the baetyl slightly east of center to decode the signal. The switch behind it restores the elevator to the previous floor. Return to Grit Gate and speak with Otho.</p>"
         }
       ],
       "related": [
         {
-          "label": "Cold danger",
-          "href": "/maps/"
+          "label": "Check faction thresholds",
+          "href": "/factions/reputation-guide"
         },
         {
-          "label": "Faction context",
-          "href": "/maps/"
-        },
-        {
-          "label": "Threats",
-          "href": "/maps/"
+          "label": "Find the waydroid in Golgotha",
+          "href": "/maps/golgotha"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-17",
+      "scope": "Base game, standard dungeon route. Quest spoilers. The floor map uses wiki revision 92520, which flags incomplete encounter coverage. Check local conditions before continuing.",
+      "references": [
+        {
+          "label": "Decoding the Signal · disk and quest objectives",
+          "url": "https://wiki.cavesofqud.com/wiki/Decoding_the_Signal"
+        },
+        {
+          "label": "Bethesda Susa · floors, elevator and Temple of the Rock",
+          "url": "https://wiki.cavesofqud.com/wiki/Bethesda_Susa"
+        },
+        {
+          "label": "Bronze key · Jotun’s door",
+          "url": "https://wiki.cavesofqud.com/wiki/Bronze_key"
+        },
+        {
+          "label": "Silver key · Fjorn-Kosef’s door",
+          "url": "https://wiki.cavesofqud.com/wiki/Silver_key"
+        },
+        {
+          "label": "Gold key · Haggabah’s door",
+          "url": "https://wiki.cavesofqud.com/wiki/Gold_key"
+        },
+        {
+          "label": "The alchemist · workshop location",
+          "url": "https://wiki.cavesofqud.com/wiki/Alchemist"
+        },
+        {
+          "label": "Bethesda Susa guide · cold and resistance",
+          "url": "https://wiki.cavesofqud.com/wiki/Bethesda_Susa/Guide"
+        },
+        {
+          "label": "Holy places · Mechanimist welcome threshold",
+          "url": "https://wiki.cavesofqud.com/wiki/Holy_places"
+        },
+        {
+          "label": "Reputation · faction reactions and worn gear",
+          "url": "https://wiki.cavesofqud.com/wiki/Reputation"
+        }
       ]
     },
     {

@@ -361,13 +361,133 @@
       "id": "factions",
       "title": "Factions",
       "icon": "sigil",
-      "summary": "Reputation, water rituals, alliances, hostility and faction-specific rewards."
+      "summary": "Check the faction that controls your destination before you share water. One ritual can raise your standing with one group and lower it with another.",
+      "decisions": [
+        {
+          "heading": "Did the Stilt give you a false sense of security?",
+          "body": "A quiet visit to the Six Day Stilt tells you little about entering the Temple of the Rock in Bethesda Susa. The Stilt welcomes outsiders. The temple counts as a Mechanimist holy place, so check for at least +250 Mechanimist reputation before entering."
+        },
+        {
+          "heading": "Would you share water at +325?",
+          "body": "Suppose the Mechanimists hate a potential water-sib. A first ritual with that creature would cost you 100 Mechanimist reputation, dropping you to +225. If the temple is your next stop, wait until you have at least +350 before taking that loss."
+        },
+        {
+          "heading": "What if they only dislike the creature?",
+          "body": "A disliked partner costs 50 with that faction. From the same +325 you would land at +275. That leaves only 25 points to spend before you fall below the welcome threshold. Check each relationship separately."
+        }
+      ],
+      "cardNotes": {
+        "reputation-guide": "Work out how much standing you can spend before the next visit.",
+        "water-rituals": "Check the prospective partner’s relationships and the liquid needed for the ritual.",
+        "mechanimists": "Distinguish the welcome at the Stilt from the rules inside Bethesda Susa.",
+        "barathrumites": "Trace the faction connection of Argyve, the tinker in Joppa.",
+        "putus-templar": "Check your standing before approaching the Templar as a mutant.",
+        "goatfolk": "Check faction relations before approaching a jungle village."
+      },
+      "lastUpdated": "2026-12-18",
+      "scope": "First ritual with a new partner, without Tactful, other reputation modifiers or existing hostility.",
+      "references": [
+        {
+          "label": "Reputation",
+          "url": "https://wiki.cavesofqud.com/wiki/Reputation"
+        },
+        {
+          "label": "Water ritual",
+          "url": "https://wiki.cavesofqud.com/wiki/Water_ritual"
+        },
+        {
+          "label": "Holy places",
+          "url": "https://wiki.cavesofqud.com/wiki/Holy_places"
+        },
+        {
+          "label": "Mechanimists",
+          "url": "https://wiki.cavesofqud.com/wiki/Mechanimists"
+        },
+        {
+          "label": "Argyve",
+          "url": "https://wiki.cavesofqud.com/wiki/Argyve"
+        },
+        {
+          "label": "Putus Templar",
+          "url": "https://wiki.cavesofqud.com/wiki/Putus_Templar"
+        },
+        {
+          "label": "Goatfolk",
+          "url": "https://wiki.cavesofqud.com/wiki/Goatfolk"
+        },
+        {
+          "label": "Tactful",
+          "url": "https://wiki.cavesofqud.com/wiki/Tactful"
+        }
+      ]
     },
     {
       "id": "maps",
       "title": "Maps & Regions",
       "icon": "map",
-      "summary": "Joppa, Six Day Stilt, Golgotha, Bethesda Susa, jungles, marshes and ruins."
+      "summary": "Pick a destination by the errand in your journal. In Joppa, a trip to Red Rock and the start of the main quest come from different people.",
+      "decisions": [
+        {
+          "heading": "Do you need to leave Joppa yet?",
+          "body": "If you want the main quest, ask Argyve for work. If Mehmet asked you to investigate the watervine, plan a trip to Red Rock. You can leave the investigation for later while you work through the requests from Argyve."
+        },
+        {
+          "heading": "How do you reach the girshlings?",
+          "body": "On the surface, travel two parasangs north of Joppa to Red Rock and descend four strata. If you are already below Joppa in the waterlogged tunnel, you can follow it north to the same underground river. Choose the surface route if you want the dungeon entrance as a landmark."
+        },
+        {
+          "heading": "What should you carry back?",
+          "body": "Before leaving the bottom of Red Rock, check your inventory for a girshling corpse. Killing the creature alone leaves you without proof. Bring the corpse to Elder Irudad in Joppa, even though Mehmet gave you the errand."
+        }
+      ],
+      "cardNotes": {
+        "joppa": "Find the right person for the main quest or the watervine investigation.",
+        "salt-marshes": "Get your bearings in the terrain around Joppa.",
+        "six-day-stilt": "Look for merchant tents in the Stiltgrounds.",
+        "golgotha": "Locate the Cloaca when searching for a scrapped waydroid.",
+        "bethesda-susa": "Plan a stop eight strata down if you want to visit the alchemist.",
+        "rainbow-wood": "Watch where other liquids meet primordial soup. Mixing them can produce sludges."
+      },
+      "lastUpdated": "2026-12-18",
+      "scope": "Joppa village start. Includes spoilers for the watervine errand and named destinations.",
+      "references": [
+        {
+          "label": "Joppa",
+          "url": "https://wiki.cavesofqud.com/wiki/Joppa"
+        },
+        {
+          "label": "Mehmet",
+          "url": "https://wiki.cavesofqud.com/wiki/Mehmet"
+        },
+        {
+          "label": "Red Rock",
+          "url": "https://wiki.cavesofqud.com/wiki/Red_Rock"
+        },
+        {
+          "label": "What's Eating the Watervine?",
+          "url": "https://wiki.cavesofqud.com/wiki/What%27s_Eating_the_Watervine%3F"
+        },
+        {
+          "label": "Stiltgrounds",
+          "url": "https://wiki.cavesofqud.com/wiki/Stiltgrounds"
+        },
+        {
+          "label": "Golgotha",
+          "url": "https://wiki.cavesofqud.com/wiki/Golgotha"
+        },
+        {
+          "label": "Bethesda Susa",
+          "url": "https://wiki.cavesofqud.com/wiki/Bethesda_Susa"
+        },
+        {
+          "label": "Salt marsh",
+          "url": "https://wiki.cavesofqud.com/wiki/Salt_marsh"
+        },
+        {
+          "label": "Rainbow Wood",
+          "url": "https://wiki.cavesofqud.com/wiki/Rainbow_Wood"
+        }
+      ]
     },
     {
       "id": "items",
@@ -424,7 +544,52 @@
       "id": "creatures",
       "title": "Creatures",
       "icon": "eye",
-      "summary": "Threat levels, biomes, resistances, weaknesses, loot and special attacks."
+      "summary": "Choose a route by checking which creatures can reach you, which can attack from a distance and what else might join the fight.",
+      "decisions": [
+        {
+          "heading": "Sleeping beast or river crossing?",
+          "body": "Suppose a sleeping slumberling lies beside the dry path and a madpole is in the river. If the sleeper is alone and you can pass without attacking it, take the dry path. A madpole can bite off a limb. Swimming around one danger puts you in reach of another."
+        },
+        {
+          "heading": "What if snapjaws are nearby?",
+          "body": "An attack can wake the slumberling, even if another creature starts the fight. Check where the snapjaws are moving before you pass. If fighting has started beside the sleeper, backtrack and look for another dry route."
+        },
+        {
+          "heading": "When distance stops helping",
+          "body": "A goatfolk sower can throw explosive seeds while you are still outside melee range. A chrome pyramid can fire a spread of missiles. If either is hostile, check where you can break sight before stepping into open ground."
+        }
+      ],
+      "cardNotes": {
+        "slumberlings": "Check what might wake the sleeper before deciding to walk past.",
+        "madpoles": "Consider the risk of dismemberment before entering an occupied river.",
+        "snapjaws": "Look for other creatures nearby before chasing a scavenger.",
+        "goatfolk": "Identify the sower in a group before choosing where to fight.",
+        "chrome-pyramids": "Plan for a volley of explosive missiles on the approach."
+      },
+      "lastUpdated": "2026-12-18",
+      "scope": "Standard creatures. Check the current attitude and nearby threats before moving.",
+      "references": [
+        {
+          "label": "Slumberling",
+          "url": "https://wiki.cavesofqud.com/wiki/Slumberling"
+        },
+        {
+          "label": "Snapjaw",
+          "url": "https://wiki.cavesofqud.com/wiki/Snapjaw"
+        },
+        {
+          "label": "Madpole",
+          "url": "https://wiki.cavesofqud.com/wiki/Madpole"
+        },
+        {
+          "label": "Goatfolk sower",
+          "url": "https://wiki.cavesofqud.com/wiki/Goatfolk_sower"
+        },
+        {
+          "label": "Chrome pyramid",
+          "url": "https://wiki.cavesofqud.com/wiki/Chrome_pyramid"
+        }
+      ]
     },
     {
       "id": "lore",

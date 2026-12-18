@@ -44,13 +44,13 @@
       "title": "Factions",
       "sub": "Category",
       "href": "/factions/",
-      "tags": "Reputation, water rituals, alliances, hostility and faction-specific rewards."
+      "tags": "Check the faction that controls your destination before you share water. One ritual can raise your standing with one group and lower it with another."
     },
     {
       "title": "Maps & Regions",
       "sub": "Category",
       "href": "/maps/",
-      "tags": "Joppa, Six Day Stilt, Golgotha, Bethesda Susa, jungles, marshes and ruins."
+      "tags": "Pick a destination by the errand in your journal. In Joppa, a trip to Red Rock and the start of the main quest come from different people."
     },
     {
       "title": "Items",
@@ -62,7 +62,7 @@
       "title": "Creatures",
       "sub": "Category",
       "href": "/creatures/",
-      "tags": "Threat levels, biomes, resistances, weaknesses, loot and special attacks."
+      "tags": "Choose a route by checking which creatures can reach you, which can attack from a distance and what else might join the fight."
     },
     {
       "title": "Lore",

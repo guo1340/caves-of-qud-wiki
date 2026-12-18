@@ -199,6 +199,10 @@
           "body": "<p>Check the liquid in each container. Fresh water quenches thirst and settles trades. Salt water does neither. If you have 32 drams of fresh water in one ordinary waterskin, the water weighs 8 lb and the skin weighs 1 lb, for 9 lb total.</p><p>That skin can take another 32 drams. If a trader owes you 36 and you have no other suitable container, 4 drams won’t fit. Add a container or sell fewer goods before accepting the offer.</p>"
         },
         {
+          "h": "Why a merchant can refuse to pay you",
+          "body": "<p>If the trade fails when the merchant owes you water, check which containers can receive it. Payment fills containers of fresh water first, then suitable empty containers. A second skin that still holds salt water adds no room for the payment. If the full amount won’t fit, the trade is rejected.</p><p>Try balancing the offer with something you already need. Suppose the merchant owes you 36 drams and your only usable skin has room for 32. Adding a $4 purchase to the same deal brings the payment down to 32 drams, exactly enough to fill the skin. A $3 purchase leaves a payment of 33, still one dram too many. Check the final water amount on the trade screen. If the merchant has nothing you want, keep some of your goods for another visit.</p>"
+        },
+        {
           "h": "A shopping decision in Joppa",
           "body": "<p>Suppose you’re at Tam’s shop in <a href=\"/maps/joppa/\">Joppa</a> before an expedition to Red Rock, two parasangs north. These are sample prices and allowances. Use the offers and water count in your own game.</p><ol><li><strong>Plan the trip.</strong> Allow 7 drams for getting there and exploring, 9 to get back and 4 for delays. You need 7 + 9 + 4 = 20 drams at departure. If you have only 17, you’re 3 short before buying anything. Sell goods for water or shorten the trip.</li><li><strong>Set a spending limit.</strong> With 32 drams, you can spend 32 − 20 = 12. For another trip, subtract your own travel allowances and buffer from your current water. A negative result is a shortage.</li><li><strong>Check the difference.</strong> Suppose Tam asks $18 for equipment and offers $5 for your goods. You owe 13 drams, one over budget. If you can offer goods worth $8 in total, you owe 10 drams instead. Pay that and you leave with 22.</li></ol>"
         },
@@ -207,8 +211,8 @@
           "body": "<p>At each stop, compare your remaining fresh water with <strong>the cost of getting home from here plus your buffer</strong>. Recheck both before going deeper. Getting lost can force you off the world map until you regain your bearings.</p><p>Suppose travel and exploration used 9 drams instead of 7. You have 22 − 9 = 13 left. If the way back still looks like 9 drams, the other 4 are your buffer. <strong>Turn back now.</strong> Spending even 1 more dram exploring would leave only 3 spare. If the return costs 9 as planned, you arrive with 4.</p>"
         },
         {
-          "h": "Estimate your next trip",
-          "body": "<p>Record your water count at departure, at the turn and back in town. For each leg, add water collected to the starting count, then subtract water paid out and the ending count. The result includes any other losses, so flag spills or leaks before using it to plan a similar journey.</p><p>Keep records for the same character and game build. Diaspora hotfix 213.21 addressed thirst failing to decrease on the world map. Patch 213.23 addressed occasional automatic sipping there. Recheck old measurements after changing builds.</p>"
+          "h": "Did you drink the water or spend it?",
+          "body": "<p>Write down the fresh water you carry at departure, at the turn and back in town. Keep a separate tally of any drams you receive or pay along the way. Otherwise a profitable trade can make a thirsty journey look cheap.</p><p><strong>Try a different outward leg.</strong> You leave with 22 drams, receive 5 in trade, pay 3 and reach the turn with 15. Your pack is only 7 drams lighter, but you gained 2 from trading. That leaves <strong>22 + 5 − 3 − 15 = 9 drams</strong> used or lost. Check for spills or a leaking waterskin before attributing all 9 to thirst.</p><p><strong>Revise the shopping limit.</strong> Suppose you allow 9 drams for the next outward leg, 9 for the return and 4 for delays. With 32 in town, you can now spend 10. The $18 purchase with $8 in goods still fits, but it uses the entire shopping budget. Don’t count on finding another buyer along the way.</p><p>Keep records for the same character and game build. Diaspora hotfix 213.21 addressed thirst failing to decrease on the world map. Patch 213.23 addressed occasional automatic sipping there. Recheck old measurements after changing builds.</p>"
         }
       ],
       "related": [
@@ -237,7 +241,7 @@
         "officialWiki",
         "officialSite"
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-18",
       "scope": "Unmodded Joppa start. The official wiki lists water data from 2.0.201.72 and waterskin data from 2.0.207.99. Trip allowances are examples, with no fixed rate per parasang.",
       "references": [
         {

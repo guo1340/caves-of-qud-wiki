@@ -32,13 +32,13 @@
       "title": "Skills",
       "sub": "Category",
       "href": "/skills/",
-      "tags": "Skill trees, costs, progression paths, combat skills, merchanting and tinkering."
+      "tags": "Choose your next Long Blade skill by looking at the squares around you. Then check which attribute unlocks the move."
     },
     {
       "title": "Cybernetics",
       "sub": "Category",
       "href": "/cybernetics/",
-      "tags": "Implants, slots, True Kin economy, farming routes and cybernetic tier advice."
+      "tags": "At a becoming nook, compare the equipment you would lose with the license points each implant needs."
     },
     {
       "title": "Factions",
@@ -56,7 +56,7 @@
       "title": "Items",
       "sub": "Category",
       "href": "/items/",
-      "tags": "Weapons, armor, artifacts, relics, injectors, grenades, tonics and trade goods."
+      "tags": "Decide what to use now and what to save. Start with the time you have to heal, then check unfamiliar equipment before you rely on it."
     },
     {
       "title": "Creatures",

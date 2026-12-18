@@ -242,13 +242,120 @@
       "id": "skills",
       "title": "Skills",
       "icon": "nodes",
-      "summary": "Skill trees, costs, progression paths, combat skills, merchanting and tinkering."
+      "summary": "Choose your next Long Blade skill by looking at the squares around you. Then check which attribute unlocks the move.",
+      "decisions": [
+        {
+          "heading": "Are you surrounded or backing down a hall?",
+          "body": "Suppose you already have Long Blade and 200 skill points. With 17 Strength and 17 Agility you can afford either Swipe or Lunge. Buying both would cost 400. Keep a long blade in your primary hand for these stance choices."
+        },
+        {
+          "heading": "Several enemies are beside you",
+          "body": "Choose Swipe. In Aggressive Stance it attacks every adjacent opponent. In Defensive Stance it pushes adjacent creatures back one space and attempts to trip opponents. Check for friends beside you before using the push."
+        },
+        {
+          "heading": "One enemy is blocking your retreat",
+          "body": "If the enemy is beside you and you have two clear squares behind you, choose Lunge in Defensive Stance. You attack and then move back two spaces. In Aggressive Stance the same skill takes you forward through an empty square, so check your stance first."
+        }
+      ],
+      "cardNotes": {
+        "best-skills": "Pick a problem to solve before spending points on another skill tree.",
+        "skill-progression": "Plan which attribute to raise for a skill you cannot buy yet.",
+        "tinkering": "Check for 15 Intelligence and 100 points before buying the base skill.",
+        "persuasion": "Budget 100 points and 17 Ego for the Persuasion tree entry.",
+        "long-blades": "Match the stance to where you want to end your attack.",
+        "rifles": "Check for 19 Agility and 100 points before buying Bow and Rifle."
+      },
+      "lastUpdated": "2026-12-18",
+      "scope": "Standard skill purchases without training or starting grants. Movement examples assume clear destination tiles.",
+      "references": [
+        {
+          "label": "Long Blade",
+          "url": "https://wiki.cavesofqud.com/wiki/Long_Blade"
+        },
+        {
+          "label": "Long Blade Proficiency",
+          "url": "https://wiki.cavesofqud.com/wiki/Long_Blade_Proficiency"
+        },
+        {
+          "label": "Swipe",
+          "url": "https://wiki.cavesofqud.com/wiki/Swipe"
+        },
+        {
+          "label": "Lunge",
+          "url": "https://wiki.cavesofqud.com/wiki/Lunge"
+        },
+        {
+          "label": "Dueling Stance",
+          "url": "https://wiki.cavesofqud.com/wiki/Dueling_Stance"
+        },
+        {
+          "label": "Tinkering",
+          "url": "https://wiki.cavesofqud.com/wiki/Tinkering"
+        },
+        {
+          "label": "Persuasion",
+          "url": "https://wiki.cavesofqud.com/wiki/Persuasion"
+        },
+        {
+          "label": "Bow and Rifle",
+          "url": "https://wiki.cavesofqud.com/wiki/Bow_and_Rifle"
+        }
+      ]
     },
     {
       "id": "cybernetics",
       "title": "Cybernetics",
       "icon": "chip",
-      "summary": "Implants, slots, True Kin economy, farming routes and cybernetic tier advice."
+      "summary": "At a becoming nook, compare the equipment you would lose with the license points each implant needs.",
+      "decisions": [
+        {
+          "heading": "Can you keep night vision at tier six?",
+          "body": "Suppose your only implant is night vision. It costs two points on your face, so four of your six license points remain. A gun rack needs six on your back. Even with the back slot free, you are two points short."
+        },
+        {
+          "heading": "If you want two more missile weapon slots",
+          "body": "Remove night vision at the nook to free its two points, or keep it and raise your license to tier eight with credits from wedges. A gun rack rules out wearing equipment on your back either way. Check what you would have to take off before spending credits."
+        },
+        {
+          "heading": "If you want to move faster instead",
+          "body": "Motorized treads fit the four points you have left and add 150 move speed. They occupy your feet and prevent you from wearing shoes. You cannot uninstall them at a nook. If you are still comparing footwear, keep the points free."
+        }
+      ],
+      "cardNotes": {
+        "best-cybernetics": "Compare a gun rack with other uses for a larger license budget.",
+        "implant-slots": "Check the target body part before planning the next installation.",
+        "true-kin-cybernetics": "Start with the difference between finding an implant and having room to install it.",
+        "implant-farming": "Check the racks near becoming nooks when looking for implants.",
+        "motorized-treads": "Decide whether extra movement is worth giving up shoes."
+      },
+      "lastUpdated": "2026-12-18",
+      "scope": "True Kin with standard anatomy and no other implants.",
+      "references": [
+        {
+          "label": "Cybernetics",
+          "url": "https://wiki.cavesofqud.com/wiki/Cybernetics"
+        },
+        {
+          "label": "Becoming nook",
+          "url": "https://wiki.cavesofqud.com/wiki/Becoming_nook"
+        },
+        {
+          "label": "Cybernetics credit wedge",
+          "url": "https://wiki.cavesofqud.com/wiki/Cybernetics_credit_wedge"
+        },
+        {
+          "label": "Night vision",
+          "url": "https://wiki.cavesofqud.com/wiki/Night_vision"
+        },
+        {
+          "label": "Gun rack",
+          "url": "https://wiki.cavesofqud.com/wiki/Gun_rack"
+        },
+        {
+          "label": "Motorized treads",
+          "url": "https://wiki.cavesofqud.com/wiki/Motorized_treads"
+        }
+      ]
     },
     {
       "id": "factions",
@@ -266,7 +373,52 @@
       "id": "items",
       "title": "Items",
       "icon": "cube",
-      "summary": "Weapons, armor, artifacts, relics, injectors, grenades, tonics and trade goods."
+      "summary": "Decide what to use now and what to save. Start with the time you have to heal, then check unfamiliar equipment before you rely on it.",
+      "decisions": [
+        {
+          "heading": "Can a salve cover 54 missing HP?",
+          "body": "Take a level 10 True Kin with no other tonic active. Count only healing from the injector and assume no further damage. Salve and ubernostrum both restore 0.9 HP per level each round, or nine HP here. Neither gives you the whole amount immediately."
+        },
+        {
+          "heading": "If you need the full 54 HP",
+          "body": "Salve lasts five rounds. That gives you 45 HP and leaves a gap of nine. Ubernostrum lasts ten rounds, so its sixth round can close the gap. If you need 45 HP or less and can wait, use salve and keep the longer treatment for later."
+        },
+        {
+          "heading": "If you also lost a limb",
+          "body": "Ubernostrum can regrow up to one severed appendage at the end of round ten. In this example the HP bar fills four rounds before that check. Wait for the effect to finish before deciding whether you still need help."
+        }
+      ],
+      "cardNotes": {
+        "best-weapons": "Choose a weapon that fits your skills and the distance you want to fight from.",
+        "armor-guide": "Compare protection, dodging and weight before changing armor.",
+        "artifacts": "Start here when you need to identify unfamiliar technology.",
+        "injectors": "Compare healing for mutants and True Kin before using a tonic.",
+        "relics": "Look up items tied to the generated history of your world."
+      },
+      "lastUpdated": "2026-12-18",
+      "scope": "Standard True Kin effects without duration modifiers or other healing.",
+      "references": [
+        {
+          "label": "Salve injector",
+          "url": "https://wiki.cavesofqud.com/wiki/Salve_injector"
+        },
+        {
+          "label": "Ubernostrum injector",
+          "url": "https://wiki.cavesofqud.com/wiki/Ubernostrum_injector"
+        },
+        {
+          "label": "Tonics",
+          "url": "https://wiki.cavesofqud.com/wiki/Tonics"
+        },
+        {
+          "label": "Artifact",
+          "url": "https://wiki.cavesofqud.com/wiki/Artifact"
+        },
+        {
+          "label": "Relic",
+          "url": "https://wiki.cavesofqud.com/wiki/Relic"
+        }
+      ]
     },
     {
       "id": "creatures",

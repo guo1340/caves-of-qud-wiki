@@ -1476,74 +1476,70 @@
     {
       "category": "builds",
       "id": "tinker-build",
-      "title": "Tinker Build",
-      "summary": "Tinkers turn scrap, bits and recipes into tactical inevitability.",
+      "title": "Tinker Build and Skill Point Costs",
+      "summary": "At 19 Intelligence, budget 200 skill points from scratch for Tinkering and Tinker I. Spend another 100 on Disassemble if scrap is your source of bits.",
       "stats": [
-        "Tinkering skills",
-        "Disassembly",
-        "Grenades",
-        "Artifacts",
-        "Bit economy"
+        "Tinkering requires 15 Intelligence",
+        "Tinker I requires 19 Intelligence",
+        "Tinker II requires 23 Intelligence",
+        "Tinker III requires 29 Intelligence",
+        "Disassemble costs 100 skill points"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Tinkers turn scrap, bits and recipes into tactical inevitability.</p>"
+          "h": "Choose the first two skills",
+          "body": "<p>Buying Tinkering lets you see the bits in an item. With another 100 skill points (SP), decide what you want to do with them.</p><ul><li><strong>Build or recharge.</strong> Take Tinker I at 19 Intelligence. You can recharge energy cells and get one free schematic. Lead slugs and salve injectors are examples of low-tier recipes. Check which recipe you actually learned.</li><li><strong>Recover bits.</strong> Take Disassemble at 15 Intelligence if you have spare artifacts or scrap. You get the most significant bit from the schematic. Other bits can fail to drop, so check your supply after each item.</li></ul>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Tinkering skills",
-            "Disassembly",
-            "Grenades",
-            "Artifacts",
-            "Bit economy"
-          ]
+          "h": "When to save for Tinker II",
+          "body": "<p>Assume you pay the listed price for every skill, starting with an empty Tinkering tree. These totals exclude Disassemble.</p><table><thead><tr><th>Goal</th><th>Intelligence</th><th>Total SP</th></tr></thead><tbody><tr><td>Low tier</td><td>19</td><td>100 + 100 = 200</td></tr><tr><td>Medium tier</td><td>23</td><td>200 + 200 = 400</td></tr><tr><td>High tier</td><td>29</td><td>400 + 300 = 700</td></tr></tbody></table><p>Suppose you have 23 Intelligence and 400 SP. If the item you want requires Tinker II and you already have its bits, buy Tinkering, Tinker I and Tinker II. Taking Disassemble first leaves 300 SP for that chain, putting you 100 SP short. If your goal is just to make lead slugs from scrap, stop at Tinker I with Disassemble and keep 100 SP.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
-        },
-        {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Check the recipe before dismantling gear",
+          "body": "<p>Open your known schematics and compare the required bits with what you have. Using a data disk consumes the disk and teaches the recipe permanently. Each build still costs bits. If the missing bit is only a possible salvage result, keep your working equipment intact and try spare scrap first.</p>"
         }
       ],
       "related": [
         {
-          "label": "Tinkering skills",
-          "href": "/builds/"
+          "label": "Tinkering skill overview",
+          "href": "/skills/tinkering"
         },
         {
-          "label": "Disassembly",
-          "href": "/builds/"
-        },
-        {
-          "label": "Grenades",
-          "href": "/builds/"
+          "label": "Skill progression",
+          "href": "/skills/skill-progression"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Unmodded skill purchases using the official wiki tables checked December 18, 2026. These tables lack a build number. Check your Skills screen for different costs or skills already learned.",
+      "references": [
+        {
+          "label": "Tinkering tree and base cost",
+          "url": "https://wiki.cavesofqud.com/wiki/Tinkering"
+        },
+        {
+          "label": "Tinker I recipes and recharging",
+          "url": "https://wiki.cavesofqud.com/wiki/Tinker_I"
+        },
+        {
+          "label": "Tinker II prerequisites",
+          "url": "https://wiki.cavesofqud.com/wiki/Tinker_II"
+        },
+        {
+          "label": "Tinker III prerequisites",
+          "url": "https://wiki.cavesofqud.com/wiki/Tinker_III"
+        },
+        {
+          "label": "Disassemble and bit recovery",
+          "url": "https://wiki.cavesofqud.com/wiki/Disassemble"
+        },
+        {
+          "label": "Data disks and recipe costs",
+          "url": "https://wiki.cavesofqud.com/wiki/Schematic"
+        }
       ]
     },
     {

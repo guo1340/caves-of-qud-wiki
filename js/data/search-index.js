@@ -185,10 +185,10 @@
       "tags": "Two full chrome revolvers give a Gunslinger six paired attacks. Check both cylinders, set a slug reserve and see what Akimbo costs on another build. Mutated Human calling Two chrome revolvers Six slugs per full cylinder Two slugs per paired attack Akimbo requires 17 Agility to buy Start with two pistols How many paired shots are left? Keep enough ammunition to get back Adding Akimbo to another character"
     },
     {
-      "title": "Tinker Build",
+      "title": "Tinker Build and Skill Point Costs",
       "sub": "Character Builds",
       "href": "/builds/tinker-build/",
-      "tags": "Tinkers turn scrap, bits and recipes into tactical inevitability. Tinkering skills Disassembly Grenades Artifacts Bit economy Tinkering skills Disassembly Grenades"
+      "tags": "At 19 Intelligence, budget 200 skill points from scratch for Tinkering and Tinker I. Spend another 100 on Disassemble if scrap is your source of bits. Tinkering requires 15 Intelligence Tinker I requires 19 Intelligence Tinker II requires 23 Intelligence Tinker III requires 29 Intelligence Disassemble costs 100 skill points Choose the first two skills When to save for Tinker II Check the recipe before dismantling gear"
     },
     {
       "title": "Melee Build with Long Blade Stances",

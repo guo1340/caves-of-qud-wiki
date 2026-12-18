@@ -278,7 +278,7 @@
       "title": "Mechanimists",
       "sub": "Factions",
       "href": "/factions/mechanimists/",
-      "tags": "The Mechanimists turn devotion, chrome and pilgrimage into power. Six Day Stilt Temples Reputation NPCs Rewards Six Day Stilt Temples Reputation"
+      "tags": "For Mechanimist reputation, take spare artifacts to the sacred well in the center of the Six Day Stilt. Keep the equipment you need for the journey home. Sacred well Artifact donations Commerce ÷ 10 200 reputation in one donation"
     },
     {
       "title": "Barathrumites",
@@ -308,7 +308,7 @@
       "title": "Six Day Stilt",
       "sub": "Maps & Regions",
       "href": "/maps/six-day-stilt/",
-      "tags": "The Six Day Stilt is pilgrimage, market, temple and survival opportunity. Merchants Mechanimists Water rituals Supplies Travel danger Merchants Mechanimists Water rituals"
+      "tags": "Start at the south entrance for quests, check the southeast market for specialist merchants and visit the central temple for books or artifact donations. Eight outer zones South entrance Southeast merchants Central temple"
     },
     {
       "title": "Golgotha Guide",
@@ -326,7 +326,7 @@
       "title": "Salt Marshes",
       "sub": "Maps & Regions",
       "href": "/maps/salt-marshes/",
-      "tags": "The Salt Marshes teach early travel, snapjaw pressure and water discipline. Early enemies Terrain Loot Routes Risk Early enemies Terrain Loot"
+      "tags": "For a first trip out of Joppa, use the marsh to practice getting back with fresh water left. A nearby pool can be useless for drinking. Joppa start Salt water Fresh water reserve Snapjaw hunters"
     },
     {
       "title": "Rainbow Wood",

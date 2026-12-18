@@ -2592,73 +2592,52 @@
       "category": "factions",
       "id": "mechanimists",
       "title": "Mechanimists",
-      "summary": "The Mechanimists turn devotion, chrome and pilgrimage into power.",
+      "summary": "For Mechanimist reputation, take spare artifacts to the sacred well in the center of the Six Day Stilt. Keep the equipment you need for the journey home.",
       "stats": [
-        "Six Day Stilt",
-        "Temples",
-        "Reputation",
-        "NPCs",
-        "Rewards"
+        "Sacred well",
+        "Artifact donations",
+        "Commerce ÷ 10",
+        "200 reputation in one donation"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>The Mechanimists turn devotion, chrome and pilgrimage into power.</p>"
+          "h": "What belongs in the well?",
+          "body": "<p>Sort your inventory before you offer anything. Put travel equipment aside, then compare expendable artifacts by commerce value. Books have a different use nearby. Sheba Hagadias accepts them for experience west of the temple entrance.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Six Day Stilt",
-            "Temples",
-            "Reputation",
-            "NPCs",
-            "Rewards"
-          ]
+          "h": "One big donation or two smaller ones?",
+          "body": "<p>Suppose you have two spare artifacts worth 1,200 and 800 commerce. At the documented rate they yield 120 and 80 reputation. Together they add 200, but neither meets the single-item requirement for Donation Level: Kasaphescence. For that achievement, look for one artifact worth at least 2,000 commerce.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
-        },
-        {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "When the simple estimate fails",
+          "body": "<p>The documented minimum is one reputation. An object without a specified value defaults to ten reputation. Item modifications can change commerce, so check the actual item before comparing it with an unmodified example.</p>"
         }
       ],
       "related": [
         {
           "label": "Six Day Stilt",
-          "href": "/factions/"
+          "href": "/maps/six-day-stilt/"
         },
         {
-          "label": "Temples",
-          "href": "/factions/"
-        },
-        {
-          "label": "Reputation",
-          "href": "/factions/"
+          "label": "Water Economy",
+          "href": "/beginner-guide/water-economy/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Standard Six Day Stilt. The well entry lists infobox data from 2.0.207.72. Examples use hypothetical commerce values divisible by ten.",
+      "references": [
+        {
+          "label": "Sacred well donation formula and achievement threshold",
+          "url": "https://wiki.cavesofqud.com/wiki/Sacred_well"
+        },
+        {
+          "label": "Six Day Stilt temple and book exchange",
+          "url": "https://wiki.cavesofqud.com/wiki/Six_Day_Stilt"
+        }
       ]
     },
     {
@@ -2969,73 +2948,56 @@
       "category": "maps",
       "id": "six-day-stilt",
       "title": "Six Day Stilt",
-      "summary": "The Six Day Stilt is pilgrimage, market, temple and survival opportunity.",
+      "summary": "Start at the south entrance for quests, check the southeast market for specialist merchants and visit the central temple for books or artifact donations.",
       "stats": [
-        "Merchants",
-        "Mechanimists",
-        "Water rituals",
-        "Supplies",
-        "Travel danger"
+        "Eight outer zones",
+        "South entrance",
+        "Southeast merchants",
+        "Central temple"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>The Six Day Stilt is pilgrimage, market, temple and survival opportunity.</p>"
+          "h": "Pick the right destination",
+          "body": "<p>The Stiltgrounds form a ring of eight zones around the temple. At the middle south entrance, speak to Lulihart about Petals on the Wind. If you carry secrets about Resheph, look for Tszappur there to exchange them for experience.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Merchants",
-            "Mechanimists",
-            "Water rituals",
-            "Supplies",
-            "Travel danger"
-          ]
+          "h": "A shopping route for an injured traveler",
+          "body": "<p>If you came looking for an apothecary and an ichor merchant, start one zone east of the south entrance. Both merchant types are listed for that southeast corner, along with a kipper and a gutsmonger. Check actual stock before you spend your travel water. Finding the right merchant does not guarantee a particular purchase.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
-        },
-        {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Separate books from artifacts",
+          "body": "<p>Return to the center for the temple. Sheba Hagadias is immediately west of its entrance and accepts books for experience. For Mechanimist reputation, take expendable artifacts to the well in the middle. Keep a note of which vendors still need a return visit.</p>"
         }
       ],
       "related": [
         {
-          "label": "Merchants",
-          "href": "/maps/"
-        },
-        {
           "label": "Mechanimists",
-          "href": "/maps/"
+          "href": "/factions/mechanimists/"
         },
         {
-          "label": "Water rituals",
-          "href": "/maps/"
+          "label": "Water Economy",
+          "href": "/beginner-guide/water-economy/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Standard Stilt layout. Directions start in the southern middle zone. Merchant stock is not predicted.",
+      "references": [
+        {
+          "label": "Stiltgrounds zones, entrance and southeast merchants",
+          "url": "https://wiki.cavesofqud.com/wiki/Stiltgrounds"
+        },
+        {
+          "label": "Six Day Stilt temple and book exchange",
+          "url": "https://wiki.cavesofqud.com/wiki/Six_Day_Stilt"
+        },
+        {
+          "label": "Sacred well donation formula and achievement threshold",
+          "url": "https://wiki.cavesofqud.com/wiki/Sacred_well"
+        }
       ]
     },
     {
@@ -3200,73 +3162,52 @@
       "category": "maps",
       "id": "salt-marshes",
       "title": "Salt Marshes",
-      "summary": "The Salt Marshes teach early travel, snapjaw pressure and water discipline.",
+      "summary": "For a first trip out of Joppa, use the marsh to practice getting back with fresh water left. A nearby pool can be useless for drinking.",
       "stats": [
-        "Early enemies",
-        "Terrain",
-        "Loot",
-        "Routes",
-        "Risk"
+        "Joppa start",
+        "Salt water",
+        "Fresh water reserve",
+        "Snapjaw hunters"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>The Salt Marshes teach early travel, snapjaw pressure and water discipline.</p>"
+          "h": "Choose a short scouting loop",
+          "body": "<p>The salt marsh around Joppa is low-tier terrain. Its creature list still includes crocs, snapjaw hunters and snapjaw shotgunners. On a first outing, note your entry edge and a landmark. If a ranged enemy covers the way back, pause the search for loot and find a safer return path.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Early enemies",
-            "Terrain",
-            "Loot",
-            "Routes",
-            "Risk"
-          ]
+          "h": "Do the water check before trading",
+          "body": "<p>Imagine you carry 20 drams of fresh water. You set aside eight for returning and four for delays. That leaves eight for everything else. If you spend six on a purchase, only two remain above your reserve. Decide whether you want to keep exploring on that margin.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
-        },
-        {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Check the liquid name",
+          "body": "<p>Salt water cannot satisfy thirst or pay for goods. Count only fresh water in the budget. At a quarter pound per dram, the original 20 drams weigh five pounds before containers. If you need to shed weight, review other cargo before discarding your return supply.</p>"
         }
       ],
       "related": [
         {
-          "label": "Early enemies",
-          "href": "/maps/"
+          "label": "Joppa",
+          "href": "/maps/joppa/"
         },
         {
-          "label": "Terrain",
-          "href": "/maps/"
-        },
-        {
-          "label": "Loot",
-          "href": "/maps/"
+          "label": "Water Economy",
+          "href": "/beginner-guide/water-economy/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Joppa start. The reserve is a player-selected example, not a fixed drinking rate or route cost.",
+      "references": [
+        {
+          "label": "Salt marsh terrain around Joppa and local creatures",
+          "url": "https://wiki.cavesofqud.com/wiki/Salt_Marsh"
+        },
+        {
+          "label": "Fresh and salt water uses and weight",
+          "url": "https://wiki.cavesofqud.com/wiki/Water"
+        }
       ]
     },
     {

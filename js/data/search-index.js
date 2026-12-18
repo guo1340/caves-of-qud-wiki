@@ -14,19 +14,19 @@
       "title": "Mutations",
       "sub": "Category",
       "href": "/mutations/",
-      "tags": "Physical mutations, mental mutations, best picks, combos, tier lists and leveling."
+      "tags": "Plan your starting mutations, decide how to spend points earned from leveling and check the risks of powers that move or copy you."
     },
     {
       "title": "Comparisons",
       "sub": "Category",
       "href": "/comparisons/",
-      "tags": "Decision guides for choosing between genotypes, weapons, mutation paths and long-term playstyles."
+      "tags": "Choose between a mutant and a True Kin by deciding which part of your character you want to customize first."
     },
     {
       "title": "Character Builds",
       "sub": "Category",
       "href": "/builds/",
-      "tags": "Beginner builds, Esper builds, True Kin builds, gunslingers, tinkers and hybrids."
+      "tags": "Choose a first weapon, count the shots you can take before reloading, or check the Intelligence you need to start crafting."
     },
     {
       "title": "Skills",

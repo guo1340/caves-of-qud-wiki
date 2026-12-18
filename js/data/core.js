@@ -70,19 +70,173 @@
       "id": "mutations",
       "title": "Mutations",
       "icon": "dna",
-      "summary": "Physical mutations, mental mutations, best picks, combos, tier lists and leveling."
+      "summary": "Plan your starting mutations, decide how to spend points earned from leveling and check the risks of powers that move or copy you.",
+      "decisions": [
+        {
+          "heading": "What should you buy with four points left?",
+          "body": "Try Multiple Legs for movement and carrying capacity and Heightened Quickness for faster actions. They cost five and three points, leaving four of your starting 12. For a mixed build, add Force Bubble so you can shoot through your own field. For a Chimera, which can take only physical mutations, pick Regeneration to keep your full natural healing rate in combat. Both choices use all four points."
+        },
+        {
+          "heading": "Can you save those points for later?",
+          "body": "Only after character creation. Leftover starting points vanish. During play, a mutant earns one point per level. Spend one to raise an eligible mutation by a rank or save four for a choice of three random mutations. If your escape plan requires Teleportation, buy it at creation instead of counting on a lucky draw."
+        }
+      ],
+      "cardNotes": {
+        "best-mutations": "Start here if you know what went wrong in your last fight and want a power that addresses it.",
+        "physical-mutations": "Compare the movement bonus from Multiple Legs with the broader speed bonus from Heightened Quickness.",
+        "mental-mutations": "Check how Ego affects the levels of your mental mutations.",
+        "mutation-combos": "Compare a scout with Teleportation and a shooter with Force Bubble.",
+        "mutation-tier-list": "Use the rankings to break a tie after checking which choices fit your build.",
+        "temporal-fugue": "Check your grenades before creating copies. They get copies of your items and can use them.",
+        "teleportation": "Inspect the whole landing area. Your destination is random within it."
+      },
+      "lastUpdated": "2026-12-18",
+      "scope": "Standard custom characters without mods.",
+      "references": [
+        {
+          "label": "Mutations",
+          "url": "https://wiki.cavesofqud.com/wiki/Mutations"
+        },
+        {
+          "label": "Multiple Legs",
+          "url": "https://wiki.cavesofqud.com/wiki/Multiple_Legs"
+        },
+        {
+          "label": "Heightened Quickness",
+          "url": "https://wiki.cavesofqud.com/wiki/Heightened_Quickness"
+        },
+        {
+          "label": "Force Bubble",
+          "url": "https://wiki.cavesofqud.com/wiki/Force_Bubble"
+        },
+        {
+          "label": "Regeneration",
+          "url": "https://wiki.cavesofqud.com/wiki/Regeneration"
+        },
+        {
+          "label": "Temporal Fugue",
+          "url": "https://wiki.cavesofqud.com/wiki/Temporal_Fugue"
+        },
+        {
+          "label": "Teleportation",
+          "url": "https://wiki.cavesofqud.com/wiki/Teleportation"
+        }
+      ]
     },
     {
       "id": "comparisons",
       "title": "Comparisons",
       "icon": "signal",
-      "summary": "Decision guides for choosing between genotypes, weapons, mutation paths and long-term playstyles."
+      "summary": "Choose between a mutant and a True Kin by deciding which part of your character you want to customize first.",
+      "decisions": [
+        {
+          "heading": "Do you already know which mutations you want?",
+          "body": "If you want both natural armor and extra legs, choose a mutant and buy Carapace for three points and Multiple Legs for five. That leaves four of your starting 12. Spend them before you finish creation. Unused points disappear, and buying a new mutation later normally gives you three random choices."
+        },
+        {
+          "heading": "Would you prefer to change hardware later?",
+          "body": "True Kin can swap cybernetics at a becoming nook. Selecting a one-point starting implant uses one of two license points. Declining the implant gives you one extra point of Toughness but costs both license points. If you plan to install more hardware soon, take the implant."
+        },
+        {
+          "heading": "What changes when you level up?",
+          "body": "Mutants earn one mutation point per level. True Kin earn more skill points per level than mutants with the same Intelligence. If your plan depends on several expensive skills, consider True Kin even if none of the starting implants is your first choice."
+        }
+      ],
+      "cardNotes": {
+        "true-kin-vs-mutant": "Compare a full 12-point mutation package with the implant choices available to a new True Kin."
+      },
+      "lastUpdated": "2026-12-18",
+      "scope": "Standard custom characters without mods.",
+      "references": [
+        {
+          "label": "True Kin",
+          "url": "https://wiki.cavesofqud.com/wiki/True_Kin"
+        },
+        {
+          "label": "Becoming nook",
+          "url": "https://wiki.cavesofqud.com/wiki/Becoming_nook"
+        },
+        {
+          "label": "Mutations",
+          "url": "https://wiki.cavesofqud.com/wiki/Mutations"
+        },
+        {
+          "label": "Carapace",
+          "url": "https://wiki.cavesofqud.com/wiki/Carapace"
+        },
+        {
+          "label": "Multiple Legs",
+          "url": "https://wiki.cavesofqud.com/wiki/Multiple_Legs"
+        }
+      ]
     },
     {
       "id": "builds",
       "title": "Character Builds",
       "icon": "profile",
-      "summary": "Beginner builds, Esper builds, True Kin builds, gunslingers, tinkers and hybrids."
+      "summary": "Choose a first weapon, count the shots you can take before reloading, or check the Intelligence you need to start crafting.",
+      "decisions": [
+        {
+          "heading": "Will you have to reload mid-fight?",
+          "body": "A Gunslinger starts with Akimbo and two chrome revolvers. Check both cylinders. If one holds six slugs and the other holds four, you have four attacks with both guns before the shorter load runs out. That spends eight slugs and leaves two in the first gun. Reload before engaging if you need a fifth volley."
+        },
+        {
+          "heading": "What if you would rather keep moving?",
+          "body": "A Praetorian starts with a steel long sword and a steel shield as well as a rifle. Start with the melee guide if you want a weapon you can keep using when the rifle runs dry."
+        },
+        {
+          "heading": "Can you afford the workshop skills?",
+          "body": "Starting from scratch with 19 Intelligence and 200 skill points, you can buy Tinkering and Tinker I for 100 each. Buying Disassemble first after Tinkering spends that same budget on breaking down scrap. Pick the route that fits what you have in your pack."
+        }
+      ],
+      "cardNotes": {
+        "best-builds": "Compare the starting equipment of a Praetorian and a Gunslinger.",
+        "esper-build": "Plan how to divide 12 starting points among mental mutations.",
+        "true-kin-guide": "Choose a caste and check what declining the first implant costs.",
+        "gunslinger-build": "Work out how long your spare lead slugs will last with Akimbo.",
+        "tinker-build": "Check prerequisites before spending points on schematics or scrap handling.",
+        "melee-build": "Compare the Long Blade options for a Praetorian and decide when to change stances."
+      },
+      "lastUpdated": "2026-12-18",
+      "scope": "Standard custom characters without mods.",
+      "references": [
+        {
+          "label": "Castes",
+          "url": "https://wiki.cavesofqud.com/wiki/Castes"
+        },
+        {
+          "label": "Callings",
+          "url": "https://wiki.cavesofqud.com/wiki/Callings"
+        },
+        {
+          "label": "Chrome revolver",
+          "url": "https://wiki.cavesofqud.com/wiki/Chrome_revolver"
+        },
+        {
+          "label": "Akimbo",
+          "url": "https://wiki.cavesofqud.com/wiki/Akimbo"
+        },
+        {
+          "label": "Tinkering",
+          "url": "https://wiki.cavesofqud.com/wiki/Tinkering"
+        },
+        {
+          "label": "Tinker I",
+          "url": "https://wiki.cavesofqud.com/wiki/Tinker_I"
+        },
+        {
+          "label": "Disassemble",
+          "url": "https://wiki.cavesofqud.com/wiki/Disassemble"
+        },
+        {
+          "label": "Mutations",
+          "url": "https://wiki.cavesofqud.com/wiki/Mutations"
+        },
+        {
+          "label": "True Kin",
+          "url": "https://wiki.cavesofqud.com/wiki/True_Kin"
+        }
+      ]
     },
     {
       "id": "skills",

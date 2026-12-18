@@ -193,10 +193,11 @@
     const c = category(id);
     if (!c) return render404(id);
     const pages = pagesIn(id);
+    const routeAdvice = (c.decisions || []).map(x => `<h2>${esc(x.heading)}</h2><p>${esc(x.body)}</p>`).join('');
     const firstTrip = id === 'beginner-guide' ? `<h2>Who should you talk to first?</h2>
       <p>In <a href="/maps/joppa/">Joppa</a>, ask Mehmet about the watervine for an optional quest. If you want to follow the main story, look for Argyve and ask about work.</p>
       <p>Outside town, use Look before you approach a stranger. At zero faction reputation an aggressive creature can still attack. Even a normally neutral creature can turn hostile in a holy place. Check its attitude before trying a <a href="/factions/water-rituals/">water ritual</a>.</p>` : '';
-    main.innerHTML = `${adSlot('banner')}<section class="page"><h1>${esc(c.title)}</h1><div class="breadcrumb">Home / ${esc(c.title)}</div><p class="lead">${esc(c.summary)}</p>${firstTrip}<div class="cards">${pages.map((p) => `<a class="card" href="/${esc(p.category)}/${esc(p.id)}/"><h4>${esc(p.title)}</h4><p>${esc(p.summary)}</p></a>`).join('')}</div>${c.references ? sourceNotes(c) : ''}</section>${adSlot('in-article')}`;
+    main.innerHTML = `${adSlot('banner')}<section class="page"><h1>${esc(c.title)}</h1><div class="breadcrumb">Home / ${esc(c.title)}</div><p class="lead">${esc(c.summary)}</p>${firstTrip}${routeAdvice}<div class="cards">${pages.map((p) => `<a class="card" href="/${esc(p.category)}/${esc(p.id)}/"><h4>${esc(p.title)}</h4><p>${esc(c.cardNotes?.[p.id] || p.summary)}</p></a>`).join('')}</div>${c.references ? sourceNotes(c) : ''}</section>${adSlot('in-article')}`;
   }
   function renderDetail(cat, id) {
     const c = category(cat);

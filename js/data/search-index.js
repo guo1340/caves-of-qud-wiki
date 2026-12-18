@@ -458,7 +458,7 @@
       "title": "True Kin vs Mutant",
       "sub": "Comparisons",
       "href": "/comparisons/true-kin-vs-mutant/",
-      "tags": "Choose Mutant if you want early tools and build-defining powers; choose True Kin if you want reliable stats, stronger starting gear and cybernetic scaling. Mutants are usually easier to learn because mutations give obvious tools early True Kin start steadier but depend more on equipment, injectors and cybernetics Mutant power spikes are flexible but can become chaotic True Kin scaling is planned around cybernetic slots and credit wedges Beginners should choose the side whose escape plan they understand Beginner Guide Starting Builds True Kin Guide Best Mutations Best Cybernetics Best Builds"
+      "tags": "Pick a mutant if you want to start with extra legs, natural armor and a moving barrier together. Pick True Kin if you prefer a starting implant you can swap later and more skill points at equal Intelligence. Mutant budget of 12 points True Kin can start with one implant Implant swaps need a becoming nook Build a mutant for a narrow escape Build a True Kin explorer for dark rooms What changes after the first level?"
     },
     {
       "title": "About Caves of Qud Wiki",

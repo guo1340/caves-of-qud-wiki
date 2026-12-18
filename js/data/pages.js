@@ -4757,94 +4757,38 @@
       "category": "comparisons",
       "id": "true-kin-vs-mutant",
       "title": "True Kin vs Mutant",
-      "summary": "Choose Mutant if you want early tools and build-defining powers; choose True Kin if you want reliable stats, stronger starting gear and cybernetic scaling.",
+      "summary": "Pick a mutant if you want to start with extra legs, natural armor and a moving barrier together. Pick True Kin if you prefer a starting implant you can swap later and more skill points at equal Intelligence.",
       "stats": [
-        "Mutants are usually easier to learn because mutations give obvious tools early",
-        "True Kin start steadier but depend more on equipment, injectors and cybernetics",
-        "Mutant power spikes are flexible but can become chaotic",
-        "True Kin scaling is planned around cybernetic slots and credit wedges",
-        "Beginners should choose the side whose escape plan they understand"
+        "Mutant budget of 12 points",
+        "True Kin can start with one implant",
+        "Implant swaps need a becoming nook"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>This is the first major character decision that changes how a Caves of Qud run feels. Mutants get build-defining powers immediately: movement, crowd control, ranged damage, utility and panic buttons can all come from character creation. True Kin get a cleaner baseline: better starting equipment, higher attribute floors, stronger tonic reliability and access to cybernetics instead of mutation-point chaos.</p><p>For a first serious run, I usually recommend Mutant unless the player specifically wants a more gear-driven roguelike experience. Mutations make the early game easier to read because your answer to danger is visible on your ability bar. True Kin are excellent, but they ask you to understand merchants, implants, credit wedges, recoilers and equipment progression sooner.</p>"
+          "h": "Build a mutant for a narrow escape",
+          "body": "<p>Suppose you want to carry loot out of a ruin and get away from a pursuer. On a custom base-game mutant, skip the Esper and Chimera restrictions so you can mix mental and physical mutations. You can buy these three without taking a defect.</p><ol><li><strong>Multiple Legs, 5 points.</strong> Gain movement speed and carrying capacity. You have 7 points left.</li><li><strong>Force Bubble, 4 points.</strong> Put a moving barrier around yourself while you retreat. You have 3 points left.</li><li><strong>Carapace, 3 points.</strong> Spend the balance on natural armor. You give up the body armor slot and lose dodge value.</li></ol><p>Keep a second route open. Force Bubble cannot activate under normality. If wearing body armor matters more than the shell, change the last pick before confirming. Unspent creation points disappear.</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Qud kills new characters when their build has no answer to a specific kind of problem. Snapjaws are one problem. Turrets are another. Disease, bad reputation, getting lost, darkness and being surrounded are all different problems. Mutant and True Kin solve those problems in different languages.</p><p>A Mutant can start with an escape mutation and learn the map with a safety net. A True Kin can start with sturdy gear and injectors, but must convert that stability into better equipment and cybernetics before the world starts throwing stranger threats at them. Neither choice is strictly stronger in every context. The better choice is the one whose failure points you know how to manage.</p>"
+          "h": "Build a True Kin explorer for dark rooms",
+          "body": "<p>If darkness is the problem you want to solve first, look for night vision in the starting implant choices. The face implant lets you toggle sight in the dark. Its two license points use the full starting allowance. You can change implants later at a becoming nook.</p><p>Declining the starting implant gives you one extra Toughness but costs those two starting license points. If you plan to install something else soon, taking a one-point option instead leaves one point of capacity free. Check the new implant’s required body part as well as the available points.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Pick Mutant when you want a build that teaches active decision-making. A beginner physical mutant with mobility, toughness and one strong combat plan can handle early mistakes better than a fragile experiment. Pick True Kin when you want to learn equipment discipline, trading, tinkering and cybernetic progression without juggling mutation levels.</p><p>For roleplay mode or a first Joppa run, Mutant is forgiving because you can build in redundant escape tools. For players coming from more traditional RPGs, True Kin feels cleaner: attributes, armor, weapons, tonics and implants are easier to reason about than a pile of psychic powers.</p>"
-        },
-        {
-          "h": "Strengths",
-          "list": [
-            "Mutants can start with immediate answers such as mobility, light, crowd control or ranged damage.",
-            "Mutants are better for learning how one strong power changes an entire route through Qud.",
-            "True Kin begin with strong fundamentals: attributes, gear, injectors and reliable tonic use.",
-            "True Kin scale well for players who enjoy planning around implants, slots and route knowledge.",
-            "Both choices can reach absurd power; they simply ask for different kinds of preparation."
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "list": [
-            "Mutants can become messy if you pick powers that do not solve the same survival plan.",
-            "Esper-style mutants can snowball hard but punish beginners who do not understand threat escalation and positioning.",
-            "True Kin can feel plain if you do not know where to find cybernetics or how to fund upgrades.",
-            "True Kin have fewer obvious panic buttons at character creation unless you choose your starting cybernetic carefully.",
-            "Both genotypes die quickly if you treat armor, retreat routes and reputation as optional."
-          ]
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Community advice tends to split along experience lines. Many veteran players like True Kin because the stronger start, injectors and cybernetic planning reward map knowledge. Newer-player discussions often lean Mutant because mutations create obvious early tools and memorable builds. Physical mutant starts with mobility or durability come up repeatedly as beginner-friendly because they help you survive mistakes without needing perfect item knowledge.</p><p>There is also a recurring warning around mental-only or pure Esper starts: they can become extremely powerful, but they are not the easiest way to learn Qud. The community generally treats Esper as strong but knowledge-hungry, while sturdy physical mutants and practical True Kin callings are safer teaching tools.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>The biggest mistake is choosing based on fantasy alone and ignoring the first ten levels. If your Mutant has three cool powers but no way to leave a bad fight, the run is fragile. If your True Kin has good starting gear but no plan for future implants or ranged threats, the run quietly stalls.</p><p>Another common mistake is assuming True Kin means simple. The character sheet is simpler, but the progression path is not. You need to care about merchants, cybernetics, recoilers and high-value trade goods. Mutants, meanwhile, should not buy every shiny mutation. A focused kit beats a grab bag.</p>"
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>For most beginners: start Mutant, take one durable combat plan and one escape or positioning tool, then learn Joppa, water, reputation and when to retreat. For players who prefer equipment-driven progression: start True Kin, pick a calling with practical gear, use injectors aggressively, and read the cybernetics pages before committing to long-term implant plans.</p><p>If you are undecided, ask one question: do you want your power to come from your body immediately, or from your route through the world? Mutant is body-first. True Kin is route-first. Both are good. The wrong choice is the one you do not build a survival plan around.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "list": [
-            "Beginner Guide: /beginner-guide/beginner-guide",
-            "Starting Builds: /beginner-guide/starting-builds",
-            "True Kin Guide: /builds/true-kin-guide",
-            "Best Mutations: /mutations/best-mutations",
-            "Best Cybernetics: /cybernetics/best-cybernetics"
-          ]
+          "h": "What changes after the first level?",
+          "body": "<p>At equal Intelligence, True Kin earn more skill points per level. Mutants gain a mutation point each level. True Kin do not get that regular mutation income. If you want to keep improving the escape tools you chose at creation, the mutant path gives you that option without having to locate a surgery terminal.</p>"
         }
       ],
       "related": [
         {
-          "label": "Beginner Guide",
-          "href": "/beginner-guide/beginner-guide/"
+          "label": "True Kin guide",
+          "href": "/builds/true-kin-guide"
         },
         {
-          "label": "Starting Builds",
-          "href": "/beginner-guide/starting-builds/"
+          "label": "Implant slots",
+          "href": "/cybernetics/implant-slots"
         },
         {
-          "label": "True Kin Guide",
-          "href": "/builds/true-kin-guide/"
-        },
-        {
-          "label": "Best Mutations",
-          "href": "/mutations/best-mutations/"
-        },
-        {
-          "label": "Best Cybernetics",
-          "href": "/cybernetics/best-cybernetics/"
-        },
-        {
-          "label": "Best Builds",
-          "href": "/builds/best-builds/"
+          "label": "Mutation choices",
+          "href": "/mutations/best-mutations"
         }
       ],
       "sources": [
@@ -4852,6 +4796,38 @@
         "officialSite",
         "community",
         "steam"
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Custom base-game characters without DLC or mods. Examples use the wiki’s 2.0.206.63 mutation and 2.0.207.72 implant records. Follow your creation screen if the costs differ.",
+      "references": [
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Mutations",
+          "label": "Creation points and mutation restrictions"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Multiple_Legs",
+          "label": "Multiple Legs cost and movement"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Force_Bubble",
+          "label": "Force Bubble cost and limitations"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Carapace",
+          "label": "Carapace and armor restrictions"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/True_Kin",
+          "label": "True Kin starting choices and skills"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Night_vision_(implant)",
+          "label": "Night vision implant slot and cost"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Becoming_nook",
+          "label": "Changing implants at a becoming nook"
+        }
       ]
     }
   ]

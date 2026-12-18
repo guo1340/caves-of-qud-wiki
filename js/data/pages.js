@@ -3565,73 +3565,57 @@
       "category": "items",
       "id": "injectors",
       "title": "Injectors",
-      "summary": "Injectors are panic buttons, preparation tools and occasional liabilities.",
+      "summary": "In Caves of Qud, salve and ubernostrum restore the same HP per round. Save ubernostrum for a missing limb or a fight where five rounds of recovery will fall short.",
       "stats": [
-        "Salve",
-        "Ubernostrum",
-        "Phase",
-        "Tonics",
-        "Side effects"
+        "Salve · 5 rounds",
+        "Ubernostrum · 10 rounds",
+        "Up to one limb",
+        "Check active tonics"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Injectors are panic buttons, preparation tools and occasional liabilities.</p>"
+          "h": "Which item should I spend?",
+          "body": "<p>Suppose your level 10 mutant is missing 24 HP after a fight. A full salve effect offers six HP each round. Four rounds cover the gap if you take no more damage. Keep your ubernostrum for later.</p><p>Now suppose the same character has lost an arm. Even if your HP bar is nearly full, ubernostrum has a separate benefit. At the end of round ten it can regrow <strong>up to one</strong> severed appendage. If two are missing, plan for at least one to remain missing.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Salve",
-            "Ubernostrum",
-            "Phase",
-            "Tonics",
-            "Side effects"
-          ]
+          "h": "Compare the two effects at level 10",
+          "body": "<p>These are potential gains if the whole effect runs and your character has enough missing HP. At level 10 the listed rates of 0.6 HP per level for mutants and 0.9 for True Kin give whole numbers.</p><ul><li><strong>Mutant:</strong> six HP per round. Salve offers 30 HP over five rounds. Ubernostrum offers 60 over ten.</li><li><strong>True Kin:</strong> nine HP per round. Salve offers 45 HP over five rounds. Ubernostrum offers 90 over ten.</li></ul><p>At level one, the minimums matter. A mutant gets three HP per round and True Kin get five. Check the in-game description for your character. The larger ten-round total does not give your character more HP in the first round.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
-        },
-        {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Check the active effects before the next turn",
+          "body": "<p>Look at the tonics already running on your character. The usual limit is one active tonic, or two with Juicer. Adding another at the limit can trigger an adverse reaction. If you can wait, let the current effect finish first.</p><p>Mutants also face a separate reaction check. If your character has the <strong>Tonic Allergy</strong> defect, even salve and ubernostrum can produce a random adverse effect while still healing. Give yourself room to respond in the game instead of relying on the full HP total to survive the next hit.</p>"
         }
       ],
       "related": [
         {
-          "label": "Salve",
-          "href": "/items/"
-        },
-        {
-          "label": "Ubernostrum",
-          "href": "/items/"
-        },
-        {
-          "label": "Phase",
-          "href": "/items/"
+          "label": "Identify artifacts",
+          "href": "/items/artifacts/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-18",
+      "datePublished": "2026-05-24",
+      "scope": "Caves of Qud game items. Official wiki item panels cite 2.0.207.99. The general tonic rules cite 2.0.199.7 and the defect panel cites 2.0.206.63. Examples assume unmodified effects without adverse reactions. Check the tooltip in your build.",
+      "references": [
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Salve_injector",
+          "label": "Official Caves of Qud Wiki · Salve rates and duration"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Ubernostrum_injector",
+          "label": "Official Caves of Qud Wiki · Ubernostrum and limb regrowth"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Tonics",
+          "label": "Official Caves of Qud Wiki · Active effects and Juicer"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Tonic_Allergy",
+          "label": "Official Caves of Qud Wiki · Mutant defect and reaction exception"
+        }
       ]
     },
     {

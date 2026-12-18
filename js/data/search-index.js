@@ -356,7 +356,7 @@
       "title": "Injectors",
       "sub": "Items",
       "href": "/items/injectors/",
-      "tags": "Injectors are panic buttons, preparation tools and occasional liabilities. Salve Ubernostrum Phase Tonics Side effects Salve Ubernostrum Phase"
+      "tags": "In Caves of Qud, salve and ubernostrum restore the same HP per round. Save ubernostrum for a missing limb or a fight where five rounds of recovery will fall short. HP tonic allergy Juicer True Kin mutant"
     },
     {
       "title": "Relics",

@@ -124,13 +124,99 @@ function cleanInternalLinks(html) {
     return `href="${href}/"`;
   });
 }
+// Keep the existing prerendered note for each route. Browser rotation stays independent.
+// Future routes use the first fact until an editor selects a different one.
+const staticFact = new Map(Object.entries({
+  "/about": 4,
+  "/beginner-guide/beginner-guide": 0,
+  "/beginner-guide/beginner-mistakes": 6,
+  "/beginner-guide/combat-basics": 1,
+  "/beginner-guide/reputation-basics": 3,
+  "/beginner-guide/water-economy": 0,
+  "/builds": 0,
+  "/builds/best-builds": 5,
+  "/builds/esper-build": 4,
+  "/builds/gunslinger-build": 1,
+  "/builds/melee-build": 6,
+  "/builds/tinker-build": 1,
+  "/builds/true-kin-guide": 2,
+  "/comparisons": 2,
+  "/comparisons/true-kin-vs-mutant": 6,
+  "/contact": 6,
+  "/creatures": 4,
+  "/creatures/chrome-pyramids": 5,
+  "/creatures/goatfolk": 5,
+  "/creatures/madpoles": 3,
+  "/creatures/slumberlings": 6,
+  "/creatures/snapjaws": 2,
+  "/cybernetics": 2,
+  "/cybernetics/best-cybernetics": 4,
+  "/cybernetics/implant-farming": 5,
+  "/cybernetics/implant-slots": 4,
+  "/cybernetics/motorized-treads": 6,
+  "/cybernetics/true-kin-cybernetics": 1,
+  "/factions": 3,
+  "/factions/barathrumites": 4,
+  "/factions/goatfolk": 5,
+  "/factions/mechanimists": 6,
+  "/factions/putus-templar": 5,
+  "/factions/reputation-guide": 3,
+  "/factions/water-rituals": 3,
+  "/items": 1,
+  "/items/armor-guide": 0,
+  "/items/artifacts": 3,
+  "/items/best-weapons": 4,
+  "/items/injectors": 0,
+  "/items/relics": 1,
+  "/lore": 5,
+  "/lore/history-of-qud": 5,
+  "/lore/important-npcs": 3,
+  "/lore/religious-groups": 6,
+  "/lore/sultan-history": 1,
+  "/maps": 4,
+  "/maps/bethesda-susa": 3,
+  "/maps/golgotha": 2,
+  "/maps/joppa": 0,
+  "/maps/rainbow-wood": 3,
+  "/maps/salt-marshes": 0,
+  "/maps/six-day-stilt": 0,
+  "/mods": 0,
+  "/mods/best-mods": 5,
+  "/mods/installation-guide": 0,
+  "/mods/qol-mods": 3,
+  "/mods/ui-mods": 3,
+  "/mutations": 3,
+  "/mutations/best-mutations": 3,
+  "/mutations/mutation-tier-list": 1,
+  "/mutations/teleportation": 4,
+  "/mutations/temporal-fugue": 0,
+  "/privacy-policy": 3,
+  "/skills": 2,
+  "/skills/best-skills": 4,
+  "/skills/long-blades": 1,
+  "/skills/persuasion": 5,
+  "/skills/rifles": 4,
+  "/skills/skill-progression": 6,
+  "/skills/tinkering": 4,
+  "/updates": 3,
+  "/updates/patch-notes": 2,
+  "/updates/recent-updates": 5
+}));
 function renderMain(route) {
   CURRENT = route;
   delete require.cache[APP];
   els.main._html = "";
   els.leftNav._html = "";
   els.rightNav._html = "";
-  require("./js/app.js");
+  const facts = D.facts;
+  const selected = facts[staticFact.get(route) ?? 0];
+  if (!selected) throw new Error("Missing static note for " + route);
+  try {
+    D.facts = [selected];
+    require("./js/app.js");
+  } finally {
+    D.facts = facts;
+  }
   return els.main._html;
 }
 function partial(name) {

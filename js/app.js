@@ -208,7 +208,7 @@
   function renderInfo(slug) {
     const p = D.infoPages[slug];
     if (!p) return render404(slug);
-    main.innerHTML = `${adSlot('banner')}<section class="page legal-page"><h1>${esc(p.title)}</h1><div class="breadcrumb">Home / ${esc(p.title)}</div>${p.body}${sourceNotes(null)}</section>`;
+    main.innerHTML = `${adSlot('banner')}<section class="page legal-page"><h1>${esc(p.title)}</h1><div class="breadcrumb">Home / ${esc(p.title)}</div>${p.body}</section>`;
   }
   function render404(slug) {
     main.innerHTML = `<section class="page"><h1>Archive Record Missing</h1><p>No terminal record found for <code>${esc(slug)}</code>.</p><p><a href="/">Return to the archive root</a></p></section>`;

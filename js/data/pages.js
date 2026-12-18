@@ -3695,74 +3695,54 @@
       "category": "creatures",
       "id": "chrome-pyramids",
       "title": "Chrome Pyramids",
-      "summary": "Chrome pyramids are less enemies than weather events made of weapons.",
+      "summary": "A chrome pyramid can replace spent missiles. Check its attitude and your exit before you cross open ground, even after several volleys.",
       "stats": [
-        "Threat level",
-        "Missiles",
-        "Armor",
-        "Avoidance",
-        "Late-game answers"
+        "Robot",
+        "Force Bubble",
+        "Swarm rack",
+        "10 HE missiles per volley",
+        "Distortion field in melee"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Chrome pyramids are less enemies than weather events made of weapons.</p>"
+          "h": "What do the ripples mean?",
+          "body": "<p>The waves around a chrome pyramid are a visual cue. They do no damage themselves. Stop and check whether the robot is hostile. If all you need is a route through the area, look for a way around it before spending a turn closing the distance.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Threat level",
-            "Missiles",
-            "Armor",
-            "Avoidance",
-            "Late-game answers"
-          ]
+          "h": "Can you count down the missiles?",
+          "body": "<p>A fresh pyramid carries 100 HE missiles. At ten per full shot that is ten volleys before replenishment. If you saw six full volleys from a fresh rack, 40 missiles would remain before any new ammunition. That still allows four full shots.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Why waiting can fail",
+          "body": "<p>The pyramid can spend 100 of its own hit points to make 20 more missiles. That batch covers two full volleys. A quiet turn cannot tell you how much ammunition is left. The missiles scatter and explode, so stepping away from one expected impact point still leaves a risk from the others.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
+          "h": "What changes after a disarm?",
+          "body": "<p>Taking away the swarm rack changes the threat. Expect the pyramid to move in with its distortion field, which can deal electrical damage that arcs to other targets. If your aim was to escape, use the opening to make distance.</p>"
         },
         {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Check the barrier separately",
+          "body": "<p>A Force Bubble can prevent you from getting close. A force modulator, EMP or normality can help with that obstacle. Getting through the field still leaves you in reach of its melee attack. If your only plan solves the barrier, reconsider approaching.</p>"
         }
       ],
       "related": [
         {
-          "label": "Threat level",
-          "href": "/creatures/"
-        },
-        {
-          "label": "Missiles",
-          "href": "/creatures/"
-        },
-        {
-          "label": "Armor",
+          "label": "Compare dangerous creatures",
           "href": "/creatures/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
-      ]
+      ],
+      "references": [
+        {
+          "label": "Chrome pyramid equipment, volleys and fabrication",
+          "url": "https://wiki.cavesofqud.com/wiki/Chrome_pyramid"
+        }
+      ],
+      "lastUpdated": "2026-12-18",
+      "scope": "Standard chrome pyramid. Wiki infobox from 2.0.207.72. The ammunition example assumes a fresh enemy and full volleys."
     },
     {
       "category": "creatures",

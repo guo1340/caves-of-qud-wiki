@@ -595,19 +595,97 @@
       "id": "lore",
       "title": "Lore",
       "icon": "scroll",
-      "summary": "Sultan histories, ancient civilizations, religious groups, ruins and impossible records."
+      "summary": "When two histories disagree, check which sultan they describe before you combine the accounts.",
+      "decisions": [
+        {
+          "heading": "Which names carry across runs?",
+          "body": "Qud has six sultans. The first five are generated for the game. The last one, Resheph, has a fixed history. Start with Resheph if you want to compare a story with a friend without assuming your rulers match."
+        },
+        {
+          "heading": "Keep two sets of notes",
+          "body": "For a generated ruler, record the run, ruler, event and where you read it together. If a friend describes a different event for the third ruler, keep that in their notes. A shared position in the sequence does not establish a shared biography. For a Resheph event, compare the two passages directly."
+        }
+      ],
+      "cardNotes": {
+        "history-of-qud": "Start with the wider timeline.",
+        "sultan-history": "Look up the role of a ruler.",
+        "religious-groups": "Follow a group across different accounts.",
+        "important-npcs": "Trace a named character."
+      },
+      "references": [
+        {
+          "label": "Sultan succession and generated histories",
+          "url": "https://wiki.cavesofqud.com/wiki/Sultan"
+        }
+      ],
+      "scope": "Sultan histories. The suggested note system is optional.",
+      "lastUpdated": "2026-12-18"
     },
     {
       "id": "mods",
       "title": "Mods",
       "icon": "gear",
-      "summary": "Best mods, UI mods, QoL mods, content mods, compatibility and installation."
+      "summary": "If a Workshop mod seems missing, check how you launched Qud before installing another copy.",
+      "decisions": [
+        {
+          "heading": "Start with the launch path",
+          "body": "For a Steam Workshop installation, use the Steam account you play with, subscribe on the mod page and let the desktop client finish the download. Launch Qud through Steam. Running the executable outside Steam can leave Workshop mods unloaded."
+        },
+        {
+          "heading": "Separate installation from conflicts",
+          "body": "Try a fresh test character with only the mod and its stated requirements. If the feature works, repeat the same action with one more mod enabled. Record the first combination that changes the result. If the feature never appears, recheck the listed requirements and supported version before testing other combinations. Keep your ongoing save separate."
+        }
+      ],
+      "cardNotes": {
+        "installation-guide": "Check the installation route first.",
+        "best-mods": "Choose one change you want to test.",
+        "ui-mods": "Compare interface changes on the same screen.",
+        "qol-mods": "Try one repeated task with and without the change."
+      },
+      "references": [
+        {
+          "label": "Installing a mod through Steam",
+          "url": "https://wiki.cavesofqud.com/wiki/Modding:Installing_a_mod"
+        },
+        {
+          "label": "Caves of Qud Workshop",
+          "url": "https://steamcommunity.com/app/333640/workshop/"
+        }
+      ],
+      "scope": "Steam desktop client. Compatibility depends on the individual mod and build.",
+      "lastUpdated": "2026-12-18"
     },
     {
       "id": "updates",
       "title": "Updates",
       "icon": "signal",
-      "summary": "Patch notes, version changes, developer news and compatibility watchpoints."
+      "summary": "Choose the setup guide for Diaspora or the patch guide for changes to autoexplore.",
+      "decisions": [
+        {
+          "heading": "Which mode should you try?",
+          "body": "Build 211.55 introduced Standard as the default with the older pathing. Performance reduces CPU use and can take a less direct route. If you dislike detours, compare against Standard first. If CPU load is the issue, test Performance on a comparable area."
+        },
+        {
+          "heading": "Report an unexpected stop",
+          "body": "In 211.55, losing domination interrupts autoexplore. If the stop happened as domination broke, record that event. For a repeatable report, include the build number, mode and last action before the stop. Keep a separate record for each build."
+        }
+      ],
+      "cardNotes": {
+        "patch-notes": "Compare autoexplore behaviors by build.",
+        "recent-updates": "Find the Diaspora setup instructions for Steam."
+      },
+      "references": [
+        {
+          "label": "Freehold Games autoexplore patch 211.55",
+          "url": "https://freeholdgames.itch.io/cavesofqud/devlog/1675043/autoexplore-patch-september-23-2026"
+        },
+        {
+          "label": "Diaspora Early Access announcement",
+          "url": "https://steamcommunity.com/games/333640/announcements/detail/711168036880517657"
+        }
+      ],
+      "scope": "Historical patch behavior in 211.55. Check your installed version before comparing results.",
+      "lastUpdated": "2026-12-18"
     }
   ],
   "facts": [
@@ -622,15 +700,17 @@
   "infoPages": {
     "about": {
       "title": "About Caves of Qud Wiki",
-      "body": "<p><strong>Caves of Qud Wiki</strong> is an unofficial fan-made archive for players who want practical, searchable guidance on Qud builds, mutations, cybernetics, factions, regions, items, creatures and lore.</p><p>The site is designed as a static knowledge base: fast, expandable, SEO-friendly and readable on desktop or mobile.</p><h3>Editorial approach</h3><p>Articles blend practical strategy with Qud's ancient-machine atmosphere. We prioritize clear survival advice, internal links, source notes and consistent article structure.</p><h3>Unofficial notice</h3><p>This site is not affiliated with, endorsed by, or sponsored by Freehold Games or any Caves of Qud rights holder.</p>"
+      "body": "<p>This independent fan guide helps Caves of Qud players plan a first trip, compare builds and check a decision against a specific game version.</p><h3>Choose a starting point</h3><p>Starting in Joppa? Use the <a href=\"/maps/joppa/\">town guide</a> to pick your first errand. Before buying gear, set a <a href=\"/beginner-guide/water-economy/\">water budget</a>. For a difference between versions, check the <a href=\"/updates/\">patch guide directory</a>.</p><h3>How to read a worked example</h3><p>Check the scope and references where provided. A suggested reserve in a shopping example is a planning choice. Replace it with your own target before spending. If a result disagrees with your game, <a href=\"/contact/\">send the build and the step that differed</a>.</p>",
+      "lastUpdated": "2026-12-18"
     },
     "privacy-policy": {
       "title": "Privacy Policy",
-      "body": "<p><strong>Effective date:</strong> December 18, 2026</p><p>Reading guides requires no account. If you email us, we receive your address and the information you include so we can respond. Please leave out sensitive details.</p><h3>Automatically processed information</h3><p>Hosting, analytics, security and advertising providers may process technical information such as IP address, browser type, device type, pages visited, referring pages, approximate location and timestamps.</p><h3>Cookies and advertising</h3><p>Pages on this network load Google AdSense code. Google and other vendors use advertising cookies where permitted. These let Google and its partners show ads based on previous visits to this site or other websites. They may also process IP addresses and device identifiers to measure ads and detect fraud.</p><p>You can turn off personalized ads in <a href=\"https://www.google.com/settings/ads\">Google Ads Settings</a>. This does not turn off all ads. See <a href=\"https://policies.google.com/technologies/partner-sites\">how Google uses site data</a> and <a href=\"https://optout.aboutads.info/\">choices for participating third parties</a>.</p><p>You can block cookies or clear site data in your browser. Clearing data may remove saved preferences and consent choices for that site.</p><h3>Third-party links</h3><p>External links to official resources, stores, wikis, mod pages or community sites are governed by those sites' own policies.</p><h3>Contact</h3><p>Questions about this policy can be sent through the contact page.</p>"
+      "body": "<p><strong>Effective date:</strong> December 18, 2026</p><p>Reading guides requires no account. If you email us, we receive your address and the information you include so we can respond. Please leave out sensitive details.</p><h3>Automatically processed information</h3><p>Hosting, analytics, security and advertising providers may process technical information such as IP address, browser type, device type, pages visited, referring pages, approximate location and timestamps.</p><h3>Cookies and advertising</h3><p>Pages on this network load Google AdSense code. Google and other vendors use advertising cookies where permitted. These let Google and its partners show ads based on previous visits to this site or other websites. They may also process IP addresses and device identifiers to measure ads and detect fraud.</p><p>You can turn off personalized ads in <a href=\"https://www.google.com/settings/ads\">Google Ads Settings</a>. This does not turn off all ads. See <a href=\"https://policies.google.com/technologies/partner-sites\">how Google uses site data</a> and <a href=\"https://optout.aboutads.info/\">choices for participating third parties</a>.</p><p>You can block cookies or clear site data in your browser. Clearing data may remove saved preferences and consent choices for that site.</p><h3>Third-party links</h3><p>External links to official resources, stores, wikis, mod pages or community sites are governed by those sites' own policies.</p><h3>Contact</h3><p>Questions about this policy can be sent through the <a href=\"/contact/\">contact page</a>.</p>"
     },
     "contact": {
       "title": "Contact",
-      "body": "<p>Use this page to report corrections, suggest articles, request removals or ask about the Caves of Qud Wiki project.</p><h3>Email</h3><p><a href=\"mailto:contact@gamewikihub.com\">contact@gamewikihub.com</a></p><h3>What to include</h3><ul><li>The page URL or title.</li><li>What information is wrong, missing or outdated.</li><li>A source, screenshot, patch note or clear explanation when available.</li></ul><h3>Official support</h3><p>For official support, purchases, bug reports or account issues, contact Freehold Games or the relevant platform support channel.</p>"
+      "body": "<p>Send guide corrections, source suggestions or removal requests to <a href=\"mailto:contact@gamewikihub.com\">contact@gamewikihub.com</a>. The link opens your email app if one is configured. You can also copy the address.</p><h3>Make a correction reproducible</h3><p>Include the page URL, section heading, build number, enabled mods and the text you would change. Add a reference or the steps that produced a different result. For a trade example, give the starting water, price and reserve so we can repeat your calculation.</p><h3>Before sending</h3><p>Remove personal details from screenshots. Keep passwords and payment information out of email. See the <a href=\"/privacy-policy/\">privacy policy</a> for information about email and browser data. This inbox is for the fan guide. Take purchase issues to the store where you bought the game.</p>",
+      "lastUpdated": "2026-12-18"
     }
   },
   "home": {

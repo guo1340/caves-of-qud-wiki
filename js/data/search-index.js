@@ -68,19 +68,19 @@
       "title": "Lore",
       "sub": "Category",
       "href": "/lore/",
-      "tags": "Sultan histories, ancient civilizations, religious groups, ruins and impossible records."
+      "tags": "When two histories disagree, check which sultan they describe before you combine the accounts."
     },
     {
       "title": "Mods",
       "sub": "Category",
       "href": "/mods/",
-      "tags": "Best mods, UI mods, QoL mods, content mods, compatibility and installation."
+      "tags": "If a Workshop mod seems missing, check how you launched Qud before installing another copy."
     },
     {
       "title": "Updates",
       "sub": "Category",
       "href": "/updates/",
-      "tags": "Patch notes, version changes, developer news and compatibility watchpoints."
+      "tags": "Choose the setup guide for Diaspora or the patch guide for changes to autoexplore."
     },
     {
       "title": "Beginner Guide",
@@ -368,7 +368,7 @@
       "title": "Chrome Pyramids",
       "sub": "Creatures",
       "href": "/creatures/chrome-pyramids/",
-      "tags": "Chrome pyramids are less enemies than weather events made of weapons. Threat level Missiles Armor Avoidance Late-game answers Threat level Missiles Armor"
+      "tags": "A chrome pyramid can replace spent missiles. Check its attitude and your exit before you cross open ground, even after several volleys. Force Bubble swarm rack missiles EMP fabrication disarm melee"
     },
     {
       "title": "Slumberlings",

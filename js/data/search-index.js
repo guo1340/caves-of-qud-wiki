@@ -398,7 +398,7 @@
       "title": "History of Qud",
       "sub": "Lore",
       "href": "/lore/history-of-qud/",
-      "tags": "Qud is layered with civilizations, sultans, machines and histories that refuse to stay buried. Ancient Earth Sultans Ruins Religions Artifacts Ancient Earth Sultans Ruins"
+      "tags": "Qud is layered with civilizations, sultans, machines and histories that refuse to stay buried. Historic sites Sultans Ruins Religions Artifacts Historic sites Sultans Ruins"
     },
     {
       "title": "Sultan History",

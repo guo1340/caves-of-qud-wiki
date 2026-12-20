@@ -3983,7 +3983,7 @@
       "title": "History of Qud",
       "summary": "Qud is layered with civilizations, sultans, machines and histories that refuse to stay buried.",
       "stats": [
-        "Ancient Earth",
+        "Historic sites",
         "Sultans",
         "Ruins",
         "Religions",
@@ -3997,7 +3997,7 @@
         {
           "h": "Overview",
           "list": [
-            "Ancient Earth",
+            "Historic sites",
             "Sultans",
             "Ruins",
             "Religions",
@@ -4033,7 +4033,7 @@
       ],
       "related": [
         {
-          "label": "Ancient Earth",
+          "label": "Historic sites",
           "href": "/lore/"
         },
         {

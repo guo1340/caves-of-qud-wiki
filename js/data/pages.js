@@ -878,219 +878,201 @@
       "category": "mutations",
       "id": "mutation-tier-list",
       "title": "Mutation Tier List",
-      "summary": "Tier lists are useful only when they explain what problem each mutation solves.",
+      "summary": "For a first mutant who explores on foot and fights at range, my top picks are Multiple Legs and Light Manipulation. I rank escape powers lower when they need a safe landing area or a carefully managed inventory.",
       "stats": [
-        "Beginner value",
-        "Scaling",
-        "Risk",
-        "Synergy",
-        "Late-game relevance"
+        "12 starting mutation points",
+        "Ranked for a mixed mutant",
+        "Check morphotype restrictions"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Tier lists are useful only when they explain what problem each mutation solves.</p>"
+          "h": "S tier for repositioning and ranged attacks",
+          "body": "<p>Multiple Legs costs 5 points. At mutation level 1 it adds 20 movement speed and 6% carrying capacity. By level 5 those bonuses reach 100 and 10%. The extra Feet slot is useful, but footwear armor and dodge values are averaged across the slots.</p><p>Light Manipulation costs 4. Lase gives you an accurate attack that spends a charge and shrinks your ambient light radius. I would lower its rank if you need corpses for your build. Creatures it kills become ash.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Beginner value",
-            "Scaling",
-            "Risk",
-            "Synergy",
-            "Late-game relevance"
-          ]
+          "h": "A tier for protection or escape",
+          "body": "<p>Carapace costs 3 and increases armor and heat and cold resistance, but costs 2 dodge value and occupies the body armor slot. Skip it if choosing your own body armor is central to the build. Teleportation costs 5. I rank it higher later, when the landing radius shrinks and you can scout destinations with Clairvoyance.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "B tier until you can control the risks",
+          "body": "<p>Temporal Fugue costs 5. At mutation level 1 it produces one temporary ally with copies of your equipment. At level 5 you get three. That scaling is appealing for a specialist. If you routinely carry grenades, think about what several allies using them could do to the same room.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Spend all 12 points or change the plan",
+          "body": "<p>Multiple Legs, Light Manipulation and Carapace cost 5 + 4 + 3 = 12 points. This example needs access to both physical and mental mutations. A Chimera is limited to physical mutations and an Esper to mental ones. Unspent creation points do not carry over.</p>"
         }
       ],
       "related": [
         {
-          "label": "Beginner value",
-          "href": "/mutations/"
+          "label": "Teleportation",
+          "href": "/mutations/teleportation"
         },
         {
-          "label": "Scaling",
-          "href": "/mutations/"
+          "label": "Temporal Fugue",
+          "href": "/mutations/temporal-fugue"
         },
         {
-          "label": "Risk",
-          "href": "/mutations/"
+          "label": "Armor Guide",
+          "href": "/items/armor-guide"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Editorial comparison of six options for an unrestricted mixed mutant, with no defects in the example. Individual mutation infoboxes cite 2.0.206.63.",
+      "references": [
+        {
+          "label": "Creation allowance and morphotypes",
+          "url": "https://wiki.cavesofqud.com/wiki/Mutations"
+        },
+        {
+          "label": "Cost, movement, capacity and extra footwear",
+          "url": "https://wiki.cavesofqud.com/wiki/Multiple_Legs"
+        },
+        {
+          "label": "Lase, light radius and ash",
+          "url": "https://wiki.cavesofqud.com/wiki/Light_Manipulation"
+        },
+        {
+          "label": "Equipment and defense tradeoffs",
+          "url": "https://wiki.cavesofqud.com/wiki/Carapace"
+        },
+        {
+          "label": "Cost and landing uncertainty",
+          "url": "https://wiki.cavesofqud.com/wiki/Teleportation"
+        },
+        {
+          "label": "Remote scouting",
+          "url": "https://wiki.cavesofqud.com/wiki/Clairvoyance"
+        },
+        {
+          "label": "Copied equipment, risk and advancement",
+          "url": "https://wiki.cavesofqud.com/wiki/Temporal_Fugue"
+        }
       ]
     },
     {
       "category": "mutations",
       "id": "temporal-fugue",
       "title": "Temporal Fugue",
-      "summary": "Temporal Fugue is a magnificent answer that can create magnificent problems.",
+      "summary": "Before activating Temporal Fugue, check which items you would trust several allies to use in the same room. A resonance grenade in your inventory can become a handful of temporary grenades in theirs.",
       "stats": [
-        "Clone behavior",
-        "Friendly fire risk",
-        "Build synergy",
-        "Open space",
-        "Escape planning"
+        "Mental mutation costing 5 points",
+        "Temporary companions",
+        "200-round base cooldown"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Temporal Fugue is a magnificent answer that can create magnificent problems.</p>"
+          "h": "Choose the room before creating copies",
+          "body": "<p>Your copies inherit your equipment, mutations, skills and stats. They can fight creatures hostile to you and accept orders. They may use destructive abilities such as Disintegration. If you need to protect nearby objects, leave the grenades behind and check your powers too. Moving the fight into open ground can give you more room to separate from the copies.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Clone behavior",
-            "Friendly fire risk",
-            "Build synergy",
-            "Open space",
-            "Escape planning"
-          ]
+          "h": "Buy duration or another ally?",
+          "body": "<p>At mutation level 3, two copies can last 22 rounds. Level 4 keeps the same pair but gives them 24 rounds. Level 5 adds a third copy at that same duration. If your problem is getting more attackers into a short fight, the fifth level changes more than the fourth. Copies can still die early.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Keep track of what belongs to whom",
+          "body": "<p>A copy can use its own duplicate of a tonic without consuming yours. Gear created with it disappears when the copy dies or expires, even if you took the gear away. Items the copy acquired after it appeared are left behind. Check for those separately if you are looking for something picked up during combat.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Plan for the next fight",
+          "body": "<p>At 16 Willpower the listed cooldown is 200 rounds. At 20 it is 160. Even the shorter value is much longer than the level 5 copies’ 24-round lifetime. Keep a fallback attack or retreat path. Fugue also distorts reality, so do not make it your only defense near normality effects.</p>"
         }
       ],
       "related": [
         {
-          "label": "Clone behavior",
-          "href": "/mutations/"
+          "label": "Teleportation",
+          "href": "/mutations/teleportation"
         },
         {
-          "label": "Friendly fire risk",
-          "href": "/mutations/"
+          "label": "Mutation Tier List",
+          "href": "/mutations/mutation-tier-list"
         },
         {
-          "label": "Build synergy",
-          "href": "/mutations/"
+          "label": "Mutation Combos",
+          "href": "/mutations/mutation-combos"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard Temporal Fugue. The mutation infobox cites 2.0.206.63. Durations assume copies survive. The room choice is tactical advice.",
+      "references": [
+        {
+          "label": "Costs, companion behavior, duplicate items, level breakpoints and Willpower table",
+          "url": "https://wiki.cavesofqud.com/wiki/Temporal_Fugue"
+        },
+        {
+          "label": "Normality and reality-distorting effects",
+          "url": "https://wiki.cavesofqud.com/wiki/Ontological_anchor"
+        }
       ]
     },
     {
       "category": "mutations",
       "id": "teleportation",
       "title": "Teleportation",
-      "summary": "Teleportation turns many lethal situations into survivable mistakes.",
+      "summary": "Choose a landing area you can survive at its edges. Teleportation costs 5 points at character creation, and even at mutation level 11 the game can place you two tiles away from the center you selected.",
       "stats": [
-        "Escape range",
-        "Cooldown planning",
-        "Vision synergy",
-        "Mishap risk",
-        "Emergency use"
+        "Mental mutation",
+        "Minimum uncertainty radius 2",
+        "Willpower affects cooldown"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Teleportation turns many lethal situations into survivable mistakes.</p>"
+          "h": "Pick a destination you can inspect",
+          "body": "<p>Activate Teleport and select a visible or previously explored tile. The highlighted area shows possible landing tiles. The center is your aim point. The game chooses a random location within that area. If the edge reaches a dangerous room, move the center farther into open ground before confirming.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Escape range",
-            "Cooldown planning",
-            "Vision synergy",
-            "Mishap risk",
-            "Emergency use"
-          ]
+          "h": "Use Clairvoyance before committing",
+          "body": "<p>Clairvoyance can reveal an area elsewhere in the current zone, including behind a wall. Inspect the room and check the Teleport preview while you have vision. A clear center tile gives little protection if the highlighted area reaches a hostile group.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "When another level stops improving aim",
+          "body": "<p>At mutation level 5, the uncertainty radius is 8 tiles and the base cooldown is 88 rounds. At level 10 those values fall to 3 tiles and 73 rounds. At level 11 the radius reaches its minimum of 2. Going to level 12 cuts the base wait from 70 to 67 rounds but leaves the radius unchanged.</p><p>Willpower also matters. At mutation level 5 the wiki lists 88 rounds at 16 Willpower and 71 at 20. If you plan to use Teleport as an escape, consider whether you can survive the return trip without it.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "A blocked landing and a blocked ability",
+          "body": "<p>If the chosen tile is impassable, the game tries to place you on an empty tile within one tile of it. Without such a space the attempt fails without starting the cooldown. Normality can interfere with the mutation itself. Bring a way out that does not depend on teleporting if you expect a normality field.</p>"
         }
       ],
       "related": [
         {
-          "label": "Escape range",
-          "href": "/mutations/"
+          "label": "Mutation Tier List",
+          "href": "/mutations/mutation-tier-list"
         },
         {
-          "label": "Cooldown planning",
-          "href": "/mutations/"
+          "label": "Putus Templar",
+          "href": "/factions/putus-templar"
         },
         {
-          "label": "Vision synergy",
-          "href": "/mutations/"
+          "label": "Mental Mutations",
+          "href": "/mutations/mental-mutations"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard mental mutations. Teleportation infobox uses 2.0.206.63. The radii describe landing uncertainty, not distance traveled. Base cooldowns exclude Willpower changes.",
+      "references": [
+        {
+          "label": "Targeting, shunting, level table, cooldown and reality distortion",
+          "url": "https://wiki.cavesofqud.com/wiki/Teleportation"
+        },
+        {
+          "label": "Remote visibility in the current zone",
+          "url": "https://wiki.cavesofqud.com/wiki/Clairvoyance"
+        },
+        {
+          "label": "Normality fields and teleportation",
+          "url": "https://wiki.cavesofqud.com/wiki/Ontological_anchor"
+        }
       ]
     },
     {
@@ -2044,73 +2026,91 @@
       "category": "skills",
       "id": "rifles",
       "title": "Rifles",
-      "summary": "Rifles are the clean answer to threats you prefer not to meet in melee.",
+      "summary": "At 19 Agility, 100 skill points buys Bow and Rifle. Use Draw a Bead when you can keep one target in sight. If the enemy is about to turn a corner, consider firing now instead of spending a turn marking it.",
       "stats": [
-        "Range",
-        "Ammo",
-        "Penetration",
-        "Positioning",
-        "Late-game firearms"
+        "Steady Hands improves accuracy",
+        "One marked target",
+        "Check ammunition per action"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Rifles are the clean answer to threats you prefer not to meet in melee.</p>"
+          "h": "What your first 100 points buy",
+          "body": "<p>Steady Hands and Draw a Bead come with the tree. Steady Hands treats your Agility as four points higher for bow and rifle accuracy. Marking adds a further two for accuracy against that target. Only one target can stay marked, and losing sight clears the mark.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Range",
-            "Ammo",
-            "Penetration",
-            "Positioning",
-            "Late-game firearms"
-          ]
+          "h": "Choose a shot for the problem",
+          "body": "<p>With 150 more skill points, pick a special shot. Suppressive Fire can stop movement for three to five rounds if the shot penetrates. Use it to make time for a retreat, but leave a fallback if the armor holds. Sure Fire removes the accuracy penalty while the weapon’s own accuracy still matters. Wounding Fire adds bleeding based on penetrations. Each of these shots spends the mark.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "How long will twelve slugs last?",
+          "body": "<p>A standard Issachar rifle uses one lead slug per shot and holds six. A carbine fires three shots for three slugs per action and holds 24. With 12 slugs total, including anything already loaded, the Issachar can make 12 firing actions across two full loads. The carbine gets four full bursts. Both list 9 penetration value, so weigh the faster ammunition use against the chance to land several shots immediately.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "When to switch to an eigenrifle",
+          "body": "<p>The eigenrifle lists 11 penetration value and uses 250 charge per shot. A full 10,000-charge chem cell gives 40 shots if it powers only this rifle. Look beyond your intended target before firing. A penetrating shot can continue through other creatures in line, which is useful against a column of enemies and a risk when a companion is behind them.</p>"
         }
       ],
       "related": [
         {
-          "label": "Range",
-          "href": "/skills/"
+          "label": "Best Weapons",
+          "href": "/items/best-weapons"
         },
         {
-          "label": "Ammo",
-          "href": "/skills/"
+          "label": "Best Skills",
+          "href": "/skills/best-skills"
         },
         {
-          "label": "Penetration",
-          "href": "/skills/"
+          "label": "Tinkering",
+          "href": "/skills/tinkering"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Base weapons using 2.0.207.72 infoboxes. Shots exclude time spent reloading, marking or moving. No ammunition or charge modifiers.",
+      "references": [
+        {
+          "label": "Tree cost, accuracy and special shot prerequisites",
+          "url": "https://wiki.cavesofqud.com/wiki/Bow_and_Rifle"
+        },
+        {
+          "label": "Included starting skills",
+          "url": "https://wiki.cavesofqud.com/wiki/Steady_Hands"
+        },
+        {
+          "label": "Mark duration and bonus",
+          "url": "https://wiki.cavesofqud.com/wiki/Draw_a_Bead"
+        },
+        {
+          "label": "Penetration and duration",
+          "url": "https://wiki.cavesofqud.com/wiki/Suppressive_Fire"
+        },
+        {
+          "label": "Weapon accuracy caveat",
+          "url": "https://wiki.cavesofqud.com/wiki/Sure_Fire"
+        },
+        {
+          "label": "Bleeding per penetration",
+          "url": "https://wiki.cavesofqud.com/wiki/Wounding_Fire"
+        },
+        {
+          "label": "Capacity, consumption and penetration",
+          "url": "https://wiki.cavesofqud.com/wiki/Issachar_rifle"
+        },
+        {
+          "label": "Burst size, magazine and penetration",
+          "url": "https://wiki.cavesofqud.com/wiki/Carbine"
+        },
+        {
+          "label": "Charge cost, penetration and through shots",
+          "url": "https://wiki.cavesofqud.com/wiki/Eigenrifle"
+        },
+        {
+          "label": "Full capacity",
+          "url": "https://wiki.cavesofqud.com/wiki/Chem_cell"
+        }
       ]
     },
     {
@@ -2735,146 +2735,166 @@
       "category": "factions",
       "id": "putus-templar",
       "title": "Putus Templar",
-      "summary": "The Putus Templar are a faction-shaped warning sign for many characters.",
+      "summary": "Check your current standing with the Putus Templar, then inspect the actual warband. A Banner-Knight can strengthen nearby allies, a Gunner-Knight can attack from range, and an anchor changes which powers you can rely on.",
       "stats": [
-        "Hostility",
-        "True Kin ideology",
-        "Danger",
-        "Loot",
-        "Reputation"
+        "Mutated humans start at −700",
+        "True Kin start neutral",
+        "Equipment and escorts vary"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>The Putus Templar are a faction-shaped warning sign for many characters.</p>"
+          "h": "Why two characters get different receptions",
+          "body": "<p>The Putus Templar oppose mutants and clash with the Barathrumites in the main story. Mutated humans start at −700 reputation with the order. At −600 or below even a docile member is hostile. A gain of 100 from that start leaves you exactly at −600. Check the number again before approaching.</p><p>True Kin start neutral with the faction. Between −249 and +249, aggressive creatures can still attack, and even neutral ones can attack at holy sites. Treat current hostility as a separate check before trying to speak.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Hostility",
-            "True Kin ideology",
-            "Danger",
-            "Loot",
-            "Reputation"
-          ]
+          "h": "Read a legendary party from the outside",
+          "body": "<p>Look for a Gunner-Knight before crossing open ground. Its possible weapons include an eigenrifle, a freeze ray and a grenade launcher. A newfather brings two enslaved creatures. Check what those two can do before choosing a position. A piloted temple mecha can itself be the legendary member of an encounter. Its presence is possible, never a requirement for every warband.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Is the banner actually helping?",
+          "body": "<p>Inspect the Banner-Knight’s banner of the Holy Rhombus. A raised banner grants war trance to members of the order who can see it. The effect raises Quickness and Willpower. Look at which Templar can see the standard before assuming that every creature around the bearer has the bonus.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
+          "h": "What an ontological anchor changes",
+          "body": "<p>Knights and newfathers may carry an anchor. While worn, a powered anchor applies normality to its wearer. Dropped, it can affect the surrounding area. If you plan to escape with Teleportation, check for a field around your own position. Seeing an anchor on a distant knight alone does not establish that you are inside one.</p>"
         },
         {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "After the encounter",
+          "body": "<p>Check for the implanted prefix. Butchery can recover cybernetics from an implanted Templar’s corpse, but the recovery is uncertain. Treat it as a possible bonus when deciding whether to risk a fight.</p>"
         }
       ],
       "related": [
         {
-          "label": "Hostility",
-          "href": "/factions/"
+          "label": "Barathrumites",
+          "href": "/factions/barathrumites"
         },
         {
-          "label": "True Kin ideology",
-          "href": "/factions/"
+          "label": "Implant Farming",
+          "href": "/cybernetics/implant-farming"
         },
         {
-          "label": "Danger",
-          "href": "/factions/"
+          "label": "Teleportation",
+          "href": "/mutations/teleportation"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard faction standing and generated encounters. Banner and anchor infoboxes use 2.0.207.72, the war trance entry 2.0.201.78. Check actual equipment and scripted hostility.",
+      "references": [
+        {
+          "label": "Origins of hostility, genotype split, implants and possible legendary mecha",
+          "url": "https://wiki.cavesofqud.com/wiki/Putus_Templar"
+        },
+        {
+          "label": "Demeanor bands and holy places",
+          "url": "https://wiki.cavesofqud.com/wiki/Reputation"
+        },
+        {
+          "label": "Legendary warbands and alternative weapons",
+          "url": "https://wiki.cavesofqud.com/wiki/Gunner-Knight_Templar"
+        },
+        {
+          "label": "Two accompanying creatures",
+          "url": "https://wiki.cavesofqud.com/wiki/Newfather"
+        },
+        {
+          "label": "Standard bearer",
+          "url": "https://wiki.cavesofqud.com/wiki/Banner-Knight_Templar"
+        },
+        {
+          "label": "Raised banner and line of sight",
+          "url": "https://wiki.cavesofqud.com/wiki/Banner_of_the_Holy_Rhombus"
+        },
+        {
+          "label": "Quickness and Willpower",
+          "url": "https://wiki.cavesofqud.com/wiki/War_trance"
+        },
+        {
+          "label": "Power, normality and worn versus dropped behavior",
+          "url": "https://wiki.cavesofqud.com/wiki/Ontological_anchor"
+        },
+        {
+          "label": "Reality-distorting escape",
+          "url": "https://wiki.cavesofqud.com/wiki/Teleportation"
+        }
       ]
     },
     {
       "category": "factions",
       "id": "goatfolk",
       "title": "Goatfolk",
-      "summary": "Goatfolk reputation can turn the jungle from a murder corridor into a negotiation.",
+      "summary": "A fork-horned helm adds 100 goatfolk reputation. Starting from −475, that still leaves a neutral-demeanor sower hostile. Check the number before approaching a jungle village.",
       "stats": [
-        "Jungle danger",
-        "Reputation",
-        "Villages",
-        "Loot",
-        "Threats"
+        "Starting standing −475",
+        "Fork-horned helm +100",
+        "Butchery costs 75 reputation"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Goatfolk reputation can turn the jungle from a murder corridor into a negotiation.</p>"
+          "h": "Decide whether to approach",
+          "body": "<p>Goatfolk live in small jungle villages. Away from settlements, a wandering group may have a shaman at its head. Look for sowers in the escort before leaving cover. They can throw explosive seeds, so evaluate the whole group before deciding you are close enough to talk.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Jungle danger",
-            "Reputation",
-            "Villages",
-            "Loot",
-            "Threats"
-          ]
+          "h": "Which standing changes a sower’s reaction?",
+          "body": "<p>A sower has neutral demeanor. Outside holy places the normal hostility cutoff for that demeanor is −250, inclusive. From −475, wearing the helm brings you to −375. You still need 126 more points to reach −249. If the helm is what gets you across the threshold later, removing it can take you back below it.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Why the village may still be unsafe",
+          "body": "<p>At −249 through +249, aggressive creatures remain a threat and neutral members can be hostile on holy ground. Check the actual location and each individual. The favorable band starts at +250. These thresholds describe the faction’s usual reaction, so check again after any fighting.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Plan a water ritual without losing the benefit",
+          "body": "<p>Most non-hostile legendary creatures can perform the water ritual. Goatfolk use water, trade knowledge of jungle locations and can teach Butchery for 75 reputation. Suppose the screen shows +300 just before buying the skill. You would finish at +225, below the favorable band. Wait until +325 if you want at least +250 left afterward.</p>"
         }
       ],
       "related": [
         {
-          "label": "Jungle danger",
-          "href": "/factions/"
+          "label": "Goatfolk Creatures",
+          "href": "/creatures/goatfolk"
         },
         {
-          "label": "Reputation",
-          "href": "/factions/"
+          "label": "Water Rituals",
+          "href": "/factions/water-rituals"
         },
         {
-          "label": "Villages",
-          "href": "/factions/"
+          "label": "Reputation Guide",
+          "href": "/factions/reputation-guide"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Ordinary faction reactions with no prior provocation. Reputation examples change only the named bonus or purchase. Helm infobox uses 2.0.207.99.",
+      "references": [
+        {
+          "label": "Home, wandering groups, initial standing, skills and secrets",
+          "url": "https://wiki.cavesofqud.com/wiki/Goatfolk"
+        },
+        {
+          "label": "Possible sower escorts",
+          "url": "https://wiki.cavesofqud.com/wiki/Goatfolk_shaman"
+        },
+        {
+          "label": "Demeanor and grenade attacks",
+          "url": "https://wiki.cavesofqud.com/wiki/Goatfolk_sower"
+        },
+        {
+          "label": "Worn reputation bonus",
+          "url": "https://wiki.cavesofqud.com/wiki/Fork-horned_helm"
+        },
+        {
+          "label": "Reaction bands, equipment and holy places",
+          "url": "https://wiki.cavesofqud.com/wiki/Reputation"
+        },
+        {
+          "label": "Eligible legendary partners",
+          "url": "https://wiki.cavesofqud.com/wiki/Water_ritual"
+        }
       ]
     },
     {
@@ -3232,73 +3252,79 @@
       "category": "maps",
       "id": "rainbow-wood",
       "title": "Rainbow Wood",
-      "summary": "The Rainbow Wood is beautiful, strange and not especially interested in your confidence.",
+      "summary": "Approach the center of the Rainbow Wood from the north or south and plan to walk the last stretch locally. Watch for two hazards along the way, brooding fungi and places where other liquids mix with primordial soup.",
       "stats": [
-        "Oozes",
-        "Terrain",
-        "Lore",
-        "Threat level",
-        "Preparation"
+        "Central jungles",
+        "World travel can leave you lost",
+        "Pax Klanq quest spoilers"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>The Rainbow Wood is beautiful, strange and not especially interested in your confidence.</p>"
+          "h": "Where to leave the world map",
+          "body": "<p>The Wood has an irregular outline that can be hard to distinguish from the jungle. World travel through it can leave you lost immediately. The wiki notes exceptions around the edge without mapping them precisely. Stop outside the uncertain boundary, note which direction leads back out and follow the shorter north–south approach to the center.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Oozes",
-            "Terrain",
-            "Lore",
-            "Threat level",
-            "Preparation"
-          ]
+          "h": "Choose between a narrow bank and a detour",
+          "body": "<p>Below +250 reputation with fungi, stepping onto one of the eight tiles around a brooding puff can release infectious spores. That includes diagonal steps. If a one-tile gap would take you beside the puff, choose the detour. An existing cloud can expose a creature to a Toughness save every turn it stays in the spores.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Why one sludge may not be the last",
+          "body": "<p>Look for pools where primordial soup is the primary liquid, another liquid is present and the total volume is at least 500 drams. A reaction consumes 500 drams to produce a soupy sludge. With 900 drams and no inflow, that leaves only 400. With 1,100, the remaining 600 could support another spawn if the mixture still qualifies. A sludge born this way can absorb other liquids and gain attacks. I would leave the mixing area before fighting it.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Finding Pax Klanq",
+          "body": "<p>For Pax Klanq, I Presume?, collect Q Girl’s climber blueprints before setting out. Reach the center zone of the Wood’s central parasang. Look for Eater’s flesh among the human remains or harvest it from a nearby elcatl. Eating it makes you shimmer. Follow the yellow path to Pax Klanq. Avoid attacking nearby fungi, since that can turn Pax hostile even outside line of sight.</p>"
         }
       ],
       "related": [
         {
-          "label": "Oozes",
-          "href": "/maps/"
+          "label": "Barathrumites",
+          "href": "/factions/barathrumites"
         },
         {
-          "label": "Terrain",
-          "href": "/maps/"
+          "label": "Important NPCs",
+          "href": "/lore/important-npcs"
         },
         {
-          "label": "Lore",
-          "href": "/maps/"
+          "label": "Teleportation",
+          "href": "/mutations/teleportation"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard Wood and quest route. The soup entry lists 2.0.201.72 in its infobox. Volume examples describe a single cell with no new liquid entering.",
+      "references": [
+        {
+          "label": "Central jungle location, navigation and boundary caveat",
+          "url": "https://wiki.cavesofqud.com/wiki/Rainbow_Wood"
+        },
+        {
+          "label": "Brooding puffs, reputation, exposure and saves",
+          "url": "https://wiki.cavesofqud.com/wiki/Fungal_infections"
+        },
+        {
+          "label": "Mixture and volume conditions, consumption and repeats",
+          "url": "https://wiki.cavesofqud.com/wiki/Primordial_soup"
+        },
+        {
+          "label": "Liquid absorption and changing attacks",
+          "url": "https://wiki.cavesofqud.com/wiki/Soupy_sludge"
+        },
+        {
+          "label": "Blueprints, central zone, remains and path",
+          "url": "https://wiki.cavesofqud.com/wiki/Pax_Klanq,_I_Presume%3F"
+        },
+        {
+          "label": "Harvesting and shimmering",
+          "url": "https://wiki.cavesofqud.com/wiki/Eater%27s_flesh"
+        },
+        {
+          "label": "Nearby fungal hostility",
+          "url": "https://wiki.cavesofqud.com/wiki/Pax_Klanq"
+        }
       ]
     },
     {

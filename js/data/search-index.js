@@ -146,19 +146,19 @@
       "title": "Mutation Tier List",
       "sub": "Mutations",
       "href": "/mutations/mutation-tier-list/",
-      "tags": "Tier lists are useful only when they explain what problem each mutation solves. Beginner value Scaling Risk Synergy Late-game relevance Beginner value Scaling Risk"
+      "tags": "For a first mutant who explores on foot and fights at range, my top picks are Multiple Legs and Light Manipulation. I rank escape powers lower when they need a safe landing area or a carefully managed inventory. 12 starting mutation points Ranked for a mixed mutant Check morphotype restrictions S tier for repositioning and ranged attacks A tier for protection or escape B tier until you can control the risks Spend all 12 points or change the plan"
     },
     {
       "title": "Temporal Fugue",
       "sub": "Mutations",
       "href": "/mutations/temporal-fugue/",
-      "tags": "Temporal Fugue is a magnificent answer that can create magnificent problems. Clone behavior Friendly fire risk Build synergy Open space Escape planning Clone behavior Friendly fire risk Build synergy"
+      "tags": "Before activating Temporal Fugue, check which items you would trust several allies to use in the same room. A resonance grenade in your inventory can become a handful of temporary grenades in theirs. Mental mutation costing 5 points Temporary companions 200-round base cooldown Choose the room before creating copies Buy duration or another ally? Keep track of what belongs to whom Plan for the next fight"
     },
     {
       "title": "Teleportation",
       "sub": "Mutations",
       "href": "/mutations/teleportation/",
-      "tags": "Teleportation turns many lethal situations into survivable mistakes. Escape range Cooldown planning Vision synergy Mishap risk Emergency use Escape range Cooldown planning Vision synergy"
+      "tags": "Choose a landing area you can survive at its edges. Teleportation costs 5 points at character creation, and even at mutation level 11 the game can place you two tiles away from the center you selected. Mental mutation Minimum uncertainty radius 2 Willpower affects cooldown Pick a destination you can inspect Use Clairvoyance before committing When another level stops improving aim A blocked landing and a blocked ability"
     },
     {
       "title": "Best Builds",
@@ -230,7 +230,7 @@
       "title": "Rifles",
       "sub": "Skills",
       "href": "/skills/rifles/",
-      "tags": "Rifles are the clean answer to threats you prefer not to meet in melee. Range Ammo Penetration Positioning Late-game firearms Range Ammo Penetration"
+      "tags": "At 19 Agility, 100 skill points buys Bow and Rifle. Use Draw a Bead when you can keep one target in sight. If the enemy is about to turn a corner, consider firing now instead of spending a turn marking it. Steady Hands improves accuracy One marked target Check ammunition per action What your first 100 points buy Choose a shot for the problem How long will twelve slugs last? When to switch to an eigenrifle"
     },
     {
       "title": "Best Cybernetics",
@@ -290,13 +290,13 @@
       "title": "Putus Templar",
       "sub": "Factions",
       "href": "/factions/putus-templar/",
-      "tags": "The Putus Templar are a faction-shaped warning sign for many characters. Hostility True Kin ideology Danger Loot Reputation Hostility True Kin ideology Danger"
+      "tags": "Check your current standing with the Putus Templar, then inspect the actual warband. A Banner-Knight can strengthen nearby allies, a Gunner-Knight can attack from range, and an anchor changes which powers you can rely on. Mutated humans start at −700 True Kin start neutral Equipment and escorts vary Why two characters get different receptions Read a legendary party from the outside Is the banner actually helping? What an ontological anchor changes After the encounter"
     },
     {
       "title": "Goatfolk",
       "sub": "Factions",
       "href": "/factions/goatfolk/",
-      "tags": "Goatfolk reputation can turn the jungle from a murder corridor into a negotiation. Jungle danger Reputation Villages Loot Threats Jungle danger Reputation Villages"
+      "tags": "A fork-horned helm adds 100 goatfolk reputation. Starting from −475, that still leaves a neutral-demeanor sower hostile. Check the number before approaching a jungle village. Starting standing −475 Fork-horned helm +100 Butchery costs 75 reputation Decide whether to approach Which standing changes a sower’s reaction? Why the village may still be unsafe Plan a water ritual without losing the benefit"
     },
     {
       "title": "Joppa",
@@ -332,7 +332,7 @@
       "title": "Rainbow Wood",
       "sub": "Maps & Regions",
       "href": "/maps/rainbow-wood/",
-      "tags": "The Rainbow Wood is beautiful, strange and not especially interested in your confidence. Oozes Terrain Lore Threat level Preparation Oozes Terrain Lore"
+      "tags": "Approach the center of the Rainbow Wood from the north or south and plan to walk the last stretch locally. Watch for two hazards along the way, brooding fungi and places where other liquids mix with primordial soup. Central jungles World travel can leave you lost Pax Klanq quest spoilers Where to leave the world map Choose between a narrow bank and a detour Why one sludge may not be the last Finding Pax Klanq"
     },
     {
       "title": "Best Weapons",

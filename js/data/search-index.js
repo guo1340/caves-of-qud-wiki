@@ -224,7 +224,7 @@
       "title": "Long Blades",
       "sub": "Skills",
       "href": "/skills/long-blades/",
-      "tags": "Long blades offer flexible stances for duelists who understand tempo. Stances Dueling PV pressure Mobility Defense Stances Dueling PV pressure"
+      "tags": "Use Defensive to avoid hits, Dueling when you keep missing, and Aggressive when you land blows but struggle to penetrate. Check the spaces around you before using Lunge or Swipe. Primary hand required for stance bonuses One stance at a time Lunge and Swipe each cost 200 SP Swipe shares its cooldown across stances What can you do with the first 100 skill points? Lunge with a gap or an escape route Swipe in a crowd or against one weapon A 500 SP choice against an armed opponent When to invest in En Garde!"
     },
     {
       "title": "Rifles",

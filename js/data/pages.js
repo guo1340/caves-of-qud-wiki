@@ -1931,73 +1931,76 @@
       "category": "skills",
       "id": "long-blades",
       "title": "Long Blades",
-      "summary": "Long blades offer flexible stances for duelists who understand tempo.",
+      "summary": "Use Defensive to avoid hits, Dueling when you keep missing, and Aggressive when you land blows but struggle to penetrate. Check the spaces around you before using Lunge or Swipe.",
       "stats": [
-        "Stances",
-        "Dueling",
-        "PV pressure",
-        "Mobility",
-        "Defense"
+        "Primary hand required for stance bonuses",
+        "One stance at a time",
+        "Lunge and Swipe each cost 200 SP",
+        "Swipe shares its cooldown across stances"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Long blades offer flexible stances for duelists who understand tempo.</p>"
+          "h": "What can you do with the first 100 skill points?",
+          "body": "<p>Buy Long Blade for 100 skill points (SP). Long Blade Proficiency costs 0 SP and gives you Defensive and Aggressive. Equip a long blade in your primary hand. You can change stance and attack on the same turn, so choose again whenever the fight changes.</p><ul><li><strong>Defensive</strong> adds 2 dodge value (DV). Start here when closing in. At 23 Agility, 100 SP raises the bonus to 3.</li><li><strong>Aggressive</strong> adds 1 to penetration rolls but costs 2 to hit. The 100 SP upgrade at 23 Strength changes those numbers to +2 and −3. If you already miss often, skip the upgrade.</li><li><strong>Dueling</strong> costs 200 SP and requires 17 Intelligence. It adds 2 to hit. With Dueling learned and 21 Intelligence, another 100 SP raises the bonus to 3.</li></ul><p>The Aggressive and Dueling modifiers apply to melee attacks with both long and short blades while the long blade stays primary.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Stances",
-            "Dueling",
-            "PV pressure",
-            "Mobility",
-            "Defense"
-          ]
+          "h": "Lunge with a gap or an escape route",
+          "body": "<p>Learn Lunge at 17 Agility for 200 SP. If the line reads <strong>you, empty tile, enemy</strong>, Aggressive Lunge takes you through the gap and attacks with a +2 penetration bonus. An enemy already next to you leaves no gap for that move.</p><p>For a fighting retreat, check the two tiles behind you first. Defensive Lunge attacks, then moves you back two spaces. If you need a reliable strike instead, Dueling Lunge adds 1 to the penetration roll and guarantees a hit with at least one penetration.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Swipe in a crowd or against one weapon",
+          "body": "<p>Swipe costs 200 SP at 17 Strength and requires a primary long blade. Check all eight neighboring tiles. Only the primary blade attacks during Swipe, even if you have an offhand weapon.</p><ul><li><strong>Aggressive</strong> attacks adjacent hostiles and objects immediately. It spares friendly creatures.</li><li><strong>Defensive</strong> tries to push surrounding creatures one tile away and knock them prone. The wiki reports that even allies can fall despite the narrower wording of the skill description. Avoid this next to a companion holding a doorway.</li><li><strong>Dueling</strong> takes a direction. The hit and at least one penetration are guaranteed. Disarming is a separate attempt that the target can resist with a Strength save. You cannot take away teeth or fists.</li></ul>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
+          "h": "A 500 SP choice against an armed opponent",
+          "body": "<p>Suppose you have 17 Intelligence, 17 Strength and 500 SP to spend from scratch. Long Blade (100), Dueling (200) and Swipe (200) use the full budget. Approach in Defensive, then switch to Dueling and Swipe at the weapon wielder. If you spend Swipe on a nearby pack first, changing stance will leave it on cooldown when you need the disarm.</p><p>Facing a biting creature instead? With 17 Agility, you could spend the same 200 SP on Lunge in place of Swipe. That gives you a way to strike and retreat when there is room behind you.</p>"
         },
         {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "When to invest in En Garde!",
+          "body": "<p>Lunge and Swipe each have a base cooldown of 15 rounds. Willpower can change the wait. If you want to repeat these moves in a long fight, En Garde! removes both cooldowns for 10 rounds. It costs 300 SP, requires 29 Strength and 23 Agility or the reverse, and has its own base cooldown of 100 rounds. Buy the moves you want to repeat first.</p>"
         }
       ],
       "related": [
         {
-          "label": "Stances",
-          "href": "/skills/"
+          "label": "Combat Basics",
+          "href": "/beginner-guide/combat-basics/"
         },
         {
-          "label": "Dueling",
-          "href": "/skills/"
-        },
-        {
-          "label": "PV pressure",
-          "href": "/skills/"
+          "label": "Skill Progression",
+          "href": "/skills/skill-progression"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard Long Blade skills purchased with SP. The official wiki lists game versions 2.0.202.92 for the tree and 2.0.202.89 for individual skill infoboxes. Check your build for later changes.",
+      "references": [
+        {
+          "label": "Long Blade — Skill tree, costs, attribute requirements and improved stances",
+          "url": "https://wiki.cavesofqud.com/wiki/Long_Blade"
+        },
+        {
+          "label": "Long Blade Proficiency — Primary hand, switching stances and blade types",
+          "url": "https://wiki.cavesofqud.com/wiki/Long_Blade_Proficiency"
+        },
+        {
+          "label": "Dueling Stance — Accuracy and the improved bonus",
+          "url": "https://wiki.cavesofqud.com/wiki/Dueling_Stance"
+        },
+        {
+          "label": "Lunge — Movement, attack bonuses and Willpower",
+          "url": "https://wiki.cavesofqud.com/wiki/Lunge"
+        },
+        {
+          "label": "Swipe — Targeting, ally risk, shared cooldown and disarm limits",
+          "url": "https://wiki.cavesofqud.com/wiki/Swipe"
+        },
+        {
+          "label": "En Garde! — Attribute pairs, duration and base cooldown",
+          "url": "https://wiki.cavesofqud.com/wiki/En_Garde!"
+        }
       ]
     },
     {

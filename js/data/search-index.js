@@ -212,7 +212,7 @@
       "title": "Tinkering",
       "sub": "Skills",
       "href": "/skills/tinkering/",
-      "tags": "Tinkering rewards players who keep scraps, recipes and curiosity organized. Tinker I Tinker II Tinker III Bits Schematics Tinker I Tinker II Tinker III"
+      "tags": "Before buying a data disk, check the recipe, the Tinker rank it needs and the bits you can supply. A spare biodynamic cell can guarantee a 5 bit while leaving you short of a 3. Base skill at 15 Intelligence Disassemble costs 100 SP One free schematic per Tinker rank Rightmost bit guaranteed on disassembly Why is a known schematic still out of reach? Three energy cells, three skill choices Which spare part should you take apart? Can you learn a recipe by dismantling the item? When another branch solves the problem"
     },
     {
       "title": "Persuasion",

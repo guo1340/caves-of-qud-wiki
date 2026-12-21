@@ -1785,73 +1785,96 @@
       "category": "skills",
       "id": "tinkering",
       "title": "Tinkering",
-      "summary": "Tinkering rewards players who keep scraps, recipes and curiosity organized.",
+      "summary": "Before buying a data disk, check the recipe, the Tinker rank it needs and the bits you can supply. A spare biodynamic cell can guarantee a 5 bit while leaving you short of a 3.",
       "stats": [
-        "Tinker I",
-        "Tinker II",
-        "Tinker III",
-        "Bits",
-        "Schematics"
+        "Base skill at 15 Intelligence",
+        "Disassemble costs 100 SP",
+        "One free schematic per Tinker rank",
+        "Rightmost bit guaranteed on disassembly"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Tinkering rewards players who keep scraps, recipes and curiosity organized.</p>"
+          "h": "Why is a known schematic still out of reach?",
+          "body": "<p>Tinkering costs 100 skill points (SP) at 15 Intelligence. It reveals the bits in an item. You still need a Tinker rank to build and Disassemble to recover bits from scrap.</p><ol><li><strong>Learn the recipe.</strong> Look at a data disk to check its contents before trading. Village tinkers sell disks, and you can also find them as loot. Using one consumes the disk and teaches you the item or modification permanently. Some items, including the blast cannon, have no disk.</li><li><strong>Check the rank.</strong> Each Tinker rank grants one free schematic. Even if a water ritual teaches you a recipe early, you need the matching rank to build it.</li><li><strong>Check the bits in your game.</strong> Each build or modification spends bits. In wiki recipes, a 0 stands for a lettered bit from A through D. World generation can also replace an advanced bit with two lower-tier bits. Follow the recipe in your save, which stays fixed for that run.</li></ol>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Tinker I",
-            "Tinker II",
-            "Tinker III",
-            "Bits",
-            "Schematics"
-          ]
+          "h": "Three energy cells, three skill choices",
+          "body": "<p>These are the reference recipes. Each price below is for that rank alone.</p><ul><li><strong>Tinker I</strong> costs 100 SP at 19 Intelligence. A chem cell uses <code>0 0 1</code>. If your existing chem cell is just empty, this rank also lets you recharge it. Check that option before making another.</li><li><strong>Tinker II</strong> requires I, 23 Intelligence and 200 SP. A biodynamic cell uses <code>0 3 5</code>. It runs on blood, so consider how you will refill it before spending a scarce 5.</li><li><strong>Tinker III</strong> requires II, 29 Intelligence and 300 SP. An antimatter cell uses <code>0 0 8</code>. If the 8 is missing from your stock and your recipe calls for it, buying III alone cannot finish the cell.</li></ul>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Which spare part should you take apart?",
+          "body": "<p>Disassemble costs 100 SP at 15 Intelligence. For eligible scrap and artifacts, the rightmost bit always comes back. Each other bit has a 50% base chance. A basic toolkit raises that to 60% and a powered advanced toolkit raises it to 70%. Carrying both gives only the better toolkit bonus.</p><p>Suppose you need a 3 and can spare either a cracked robotics housing showing <code>3</code> or a biodynamic cell showing <code>0 3 5</code>. Take apart the housing. Its only bit is the one you need. The cell guarantees the 5 and could leave you without the 3, even with a powered toolkit.</p><p>If you need the 5 instead, check for a partial monomatter assembly showing <code>5</code> before sacrificing a working cell. Look for scrap on the ground or buy it from a tinker. Scavenger (100 SP at 15 Intelligence) gives you chances to find more in garbage and from destroyed robots.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
+          "h": "Can you learn a recipe by dismantling the item?",
+          "body": "<p>Reverse Engineer requires Disassemble, 25 Intelligence and 100 SP. For a craftable item, the chance to learn its recipe is 25%, with a separate 15% chance per eligible mod. A tinkerable mod can even let you dismantle an otherwise ineligible item. If you rely on your only copy, look for the disk first.</p>"
         },
         {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "When another branch solves the problem",
+          "body": "<p>For help examining artifacts, check Gadget Inspector at 15 Intelligence. It costs 0 SP and also lets you deploy wiring. At 17 Intelligence, Repair costs 100 SP and uses bits to fix broken items. At the same threshold you can spend 50 SP to set grenades as mines or bombs, or 100 SP to deploy missile weapons as turrets.</p>"
         }
       ],
       "related": [
         {
-          "label": "Tinker I",
-          "href": "/skills/"
+          "label": "Tinker Build and Skill Point Costs",
+          "href": "/builds/tinker-build/"
         },
         {
-          "label": "Tinker II",
-          "href": "/skills/"
-        },
-        {
-          "label": "Tinker III",
-          "href": "/skills/"
+          "label": "Artifacts",
+          "href": "/items/artifacts/"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard Tinkering tree at listed SP prices. The wiki marks its Bits guide as patch 2.0.210.24. Recovery examples assume no other bonuses and the exact bit patterns shown.",
+      "references": [
+        {
+          "label": "Tinkering — Skill costs, prerequisites and utility branches",
+          "url": "https://wiki.cavesofqud.com/wiki/Tinkering"
+        },
+        {
+          "label": "Data disk — Vendors, learning, excluded items and recipe ranks",
+          "url": "https://wiki.cavesofqud.com/wiki/Data_disk"
+        },
+        {
+          "label": "Bits — Recipe variation and salvage sources",
+          "url": "https://wiki.cavesofqud.com/wiki/Bits"
+        },
+        {
+          "label": "Tinker I — Chem cells and recharging",
+          "url": "https://wiki.cavesofqud.com/wiki/Tinker_I"
+        },
+        {
+          "label": "Tinker II — Biodynamic cell recipe",
+          "url": "https://wiki.cavesofqud.com/wiki/Tinker_II"
+        },
+        {
+          "label": "Tinker III — Antimatter cell recipe",
+          "url": "https://wiki.cavesofqud.com/wiki/Tinker_III"
+        },
+        {
+          "label": "Biodynamic cell — Fuel and disassembly",
+          "url": "https://wiki.cavesofqud.com/wiki/Biodynamic_cell"
+        },
+        {
+          "label": "Disassemble — Guaranteed bit and recovery bonuses",
+          "url": "https://wiki.cavesofqud.com/wiki/Disassemble"
+        },
+        {
+          "label": "Scrap — Cracked robotics housing and partial monomatter assembly",
+          "url": "https://wiki.cavesofqud.com/wiki/Scrap"
+        },
+        {
+          "label": "Reverse Engineer — Learning items and modifications",
+          "url": "https://wiki.cavesofqud.com/wiki/Reverse_Engineer"
+        },
+        {
+          "label": "Freehold Games, patch 207.93 — reverse engineering mods",
+          "url": "https://freeholdgames.itch.io/cavesofqud/devlog/783104/feature-friday-august-16-2024"
+        }
       ]
     },
     {

@@ -1639,146 +1639,154 @@
       "category": "skills",
       "id": "best-skills",
       "title": "Best Skills",
-      "summary": "The best skills expand your decisions without draining points from your core plan.",
+      "summary": "My first pick for a character with 17 Agility facing shooters is Acrobatics. For an overland explorer I would start with Wayfaring. Let your next trip break a tie.",
       "stats": [
-        "Survival skills",
-        "Weapon skills",
-        "Tinkering",
-        "Persuasion",
-        "Wayfaring"
+        "Acrobatics for incoming fire",
+        "Wayfaring for long journeys",
+        "Tinkering for salvage"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>The best skills expand your decisions without draining points from your core plan.</p>"
+          "h": "Best early defense against missiles",
+          "body": "<p>Acrobatics costs 75 skill points (SP) at 17 Agility. Its free Swift Reflexes offsets the usual 5-point dodge penalty against missiles. For another 100 SP, Spry adds 2 dodge value more generally. If you only have 100 SP, take the tree now and keep the remaining 25.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Survival skills",
-            "Weapon skills",
-            "Tinkering",
-            "Persuasion",
-            "Wayfaring"
-          ]
+          "h": "Best pick for a long crossing",
+          "body": "<p>At 15 Intelligence, spend 100 SP on Wayfaring. Mind’s Compass doubles overland travel speed and doubles your chance of regaining your bearings when lost. For a short trip within one local area, I would hold those points for a combat skill instead.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Best weapon skill for a steady shot",
+          "body": "<p>Bow and Rifle costs 100 SP and requires 19 Agility. Steady Hands treats your Agility as four higher for accuracy with those weapons. Against a target about to disappear around a corner, skip Draw a Bead. It costs a turn to mark, and losing sight removes the mark.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Best return from a bag of scrap",
+          "body": "<p>Starting without the tree, budget 100 SP for Tinkering and 100 for Disassemble at 15 Intelligence. Stop there if you want bits. To build low-tier recipes, also plan for 19 Intelligence and 100 SP for Tinker I. For a trader who would rather buy finished gear, consider Snake Oiler in Persuasion at 19 Ego.</p>"
         }
       ],
       "related": [
         {
-          "label": "Survival skills",
-          "href": "/skills/"
+          "label": "Skill Progression",
+          "href": "/skills/skill-progression"
         },
         {
-          "label": "Weapon skills",
-          "href": "/skills/"
+          "label": "Persuasion",
+          "href": "/skills/persuasion"
         },
         {
           "label": "Tinkering",
-          "href": "/skills/"
+          "href": "/skills/tinkering"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Recommendations assume the listed attributes and no existing training in the selected tree.",
+      "references": [
+        {
+          "label": "Defense costs and requirements",
+          "url": "https://wiki.cavesofqud.com/wiki/Acrobatics"
+        },
+        {
+          "label": "Missile penalty cancellation",
+          "url": "https://wiki.cavesofqud.com/wiki/Swift_Reflexes"
+        },
+        {
+          "label": "Travel speed and recovery",
+          "url": "https://wiki.cavesofqud.com/wiki/Wayfaring"
+        },
+        {
+          "label": "Accuracy and marks",
+          "url": "https://wiki.cavesofqud.com/wiki/Bow_and_Rifle"
+        },
+        {
+          "label": "Salvage and crafting",
+          "url": "https://wiki.cavesofqud.com/wiki/Tinkering"
+        },
+        {
+          "label": "Trade benefits",
+          "url": "https://wiki.cavesofqud.com/wiki/Snake_Oiler"
+        }
       ]
     },
     {
       "category": "skills",
       "id": "skill-progression",
       "title": "Skill Progression",
-      "summary": "Skill order should follow your build problems, not a universal checklist.",
+      "summary": "Buy a way to survive your next fight, then save toward the first skill your weapon actually needs. Check your permanent attributes before setting a point target.",
       "stats": [
-        "Early defense",
-        "Economy skills",
-        "Travel skills",
-        "Damage upgrades",
-        "Late-game utility"
+        "Points depend on Intelligence",
+        "Check the starting skill",
+        "Ritual teachers vary"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Skill order should follow your build problems, not a universal checklist.</p>"
+          "h": "Estimate your next level",
+          "body": "<p>Mutants start the calculation at 50 skill points (SP) per level and True Kin at 70. Add 4 for every point of Intelligence over 10, or subtract 4 per point below. At 15 Intelligence the adjustment is 5 × 4 = 20. That gives a mutant 70 SP and a True Kin character 90 SP per level. Permanent Intelligence changes also adjust earlier levels.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Early defense",
-            "Economy skills",
-            "Travel skills",
-            "Damage upgrades",
-            "Late-game utility"
-          ]
+          "h": "Plan a two-purchase opening",
+          "body": "<p>Imagine a rifle user at 19 Agility with 175 SP. If incoming missiles are the problem, spend 75 on Acrobatics for Swift Reflexes. The remaining 100 covers Bow and Rifle. Use Steady Hands for accuracy and spend a turn on Draw a Bead when you expect several shots at a target you can keep in sight.</p><p>If you fight with a long blade instead, put it in your primary hand and take Defensive stance for 2 extra dodge value. Delay buying into a ranged tree until you carry a suitable weapon.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Choose what to save for",
+          "body": "<p>At 15 Intelligence, Wayfaring helps on long overland trips. Tinkering at the same threshold reveals item bits, but crafting starts with Tinker I at 19 Intelligence. If trading is your bottleneck, plan around Snake Oiler at 19 Ego. These are different reasons to save, so pick the one you expect to use soonest.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "When a purchase stays locked",
+          "body": "<p>Check the tree and its first free skill, then the specific skill’s attribute and prerequisite requirements. Gear and temporary boosts cannot meet these purchase gates. For example, Tinker II requires Tinker I as well as 23 Intelligence.</p><p>Ask what a water ritual partner actually teaches. That route can bypass normal skill and attribute prerequisites, but it spends reputation with the teacher’s primary faction equal to the usual SP cost. Villagers can offer different skills even within one settlement.</p>"
         }
       ],
       "related": [
         {
-          "label": "Early defense",
-          "href": "/skills/"
+          "label": "Best Skills",
+          "href": "/skills/best-skills"
         },
         {
-          "label": "Economy skills",
-          "href": "/skills/"
+          "label": "Rifles",
+          "href": "/skills/rifles"
         },
         {
-          "label": "Travel skills",
-          "href": "/skills/"
+          "label": "Tinkering",
+          "href": "/skills/tinkering"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard SP purchases unless a water ritual is specified. Example starts with unspent points and no relevant trees.",
+      "references": [
+        {
+          "label": "Skill income, prerequisites and water ritual exceptions",
+          "url": "https://wiki.cavesofqud.com/wiki/Skills"
+        },
+        {
+          "label": "Entry cost and missile defense",
+          "url": "https://wiki.cavesofqud.com/wiki/Acrobatics"
+        },
+        {
+          "label": "Rifle accuracy and marking",
+          "url": "https://wiki.cavesofqud.com/wiki/Bow_and_Rifle"
+        },
+        {
+          "label": "Primary hand and defensive bonus",
+          "url": "https://wiki.cavesofqud.com/wiki/Long_Blade_Proficiency"
+        },
+        {
+          "label": "Overland navigation",
+          "url": "https://wiki.cavesofqud.com/wiki/Wayfaring"
+        },
+        {
+          "label": "Bit visibility and rank gates",
+          "url": "https://wiki.cavesofqud.com/wiki/Tinkering"
+        },
+        {
+          "label": "Barter and Ego",
+          "url": "https://wiki.cavesofqud.com/wiki/Snake_Oiler"
+        }
       ]
     },
     {
@@ -1881,73 +1889,79 @@
       "category": "skills",
       "id": "persuasion",
       "title": "Persuasion",
-      "summary": "Persuasion can turn Qud from a combat map into a social machine.",
+      "summary": "Spend on Persuasion for the interaction you want. Facing a crowd, bargaining with a trader and recruiting a follower use different skills, even when all three depend on Ego.",
       "stats": [
-        "Proselytize",
-        "Berate",
-        "Merchant value",
-        "Companions",
-        "Faction play"
+        "Entry costs 100 SP",
+        "17 Ego for the tree",
+        "23 Ego to buy Proselytize"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Persuasion can turn Qud from a combat map into a social machine.</p>"
+          "h": "One threat or a crowd?",
+          "body": "<p>The 100 skill point (SP) tree at 17 Ego gives access to Menacing Stare at no further cost. Pick one creature within five tiles to try to frighten it. For adjacent hostiles on several sides, Intimidate costs another 200 SP and attempts to frighten the group. Keep an exit in mind because fear can fail.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Proselytize",
-            "Berate",
-            "Merchant value",
-            "Companions",
-            "Faction play"
-          ]
+          "h": "Spend the next 150 SP at 19 Ego",
+          "body": "<p>Pick Berate to weaken a nearby opponent. Shame penalizes accuracy and dodge value as well as Ego, Willpower and quickness. If you mostly visit merchants, buy Snake Oiler instead. It treats your Ego as four points higher for trade. At 19 Ego you barter as though you had 23, but that does not meet the purchase requirement for Proselytize.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Recruit without assuming success",
+          "body": "<p>Proselytize costs 300 SP at 23 Ego. Stand next to an intelligent candidate and choose their direction. The attempt takes a turn and tests against mental armor. Failure alone does not make the target hostile. Confusion prevents recruitment, so wait for it to clear.</p><p>You can also seek instruction from a legendary Mechanimist such as Eschelstadt II at the Six Day Stilt. Check the reputation cost before spending points elsewhere.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Keep a follower or look for another?",
+          "body": "<p>Normally you can have one proselytized follower at once. A social coprocessor allows a second. If you want to strengthen your current companions instead, consider Inspiring Presence at 25 Ego for 250 SP. Activate it for a temporary increase to maximum health.</p>"
         }
       ],
       "related": [
         {
-          "label": "Proselytize",
-          "href": "/skills/"
+          "label": "Water Rituals",
+          "href": "/factions/water-rituals"
         },
         {
-          "label": "Berate",
-          "href": "/skills/"
+          "label": "Six Day Stilt",
+          "href": "/maps/six-day-stilt"
         },
         {
-          "label": "Merchant value",
-          "href": "/skills/"
+          "label": "Skill Progression",
+          "href": "/skills/skill-progression"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Ordinary skill purchases. Proselytize limits count followers recruited by that method.",
+      "references": [
+        {
+          "label": "Tree costs and Ego requirements",
+          "url": "https://wiki.cavesofqud.com/wiki/Persuasion"
+        },
+        {
+          "label": "Range and fear test",
+          "url": "https://wiki.cavesofqud.com/wiki/Menacing_Stare"
+        },
+        {
+          "label": "Adjacent hostiles",
+          "url": "https://wiki.cavesofqud.com/wiki/Intimidate"
+        },
+        {
+          "label": "Shame penalties",
+          "url": "https://wiki.cavesofqud.com/wiki/Berate"
+        },
+        {
+          "label": "Trading benefit",
+          "url": "https://wiki.cavesofqud.com/wiki/Snake_Oiler"
+        },
+        {
+          "label": "Recruitment conditions, follower limit and teachers",
+          "url": "https://wiki.cavesofqud.com/wiki/Proselytize"
+        },
+        {
+          "label": "Temporary companion health",
+          "url": "https://wiki.cavesofqud.com/wiki/Inspiring_Presence"
+        }
       ]
     },
     {
@@ -2200,292 +2214,272 @@
       "category": "cybernetics",
       "id": "implant-slots",
       "title": "Implant Slots",
-      "summary": "Slots are the hidden budget behind every serious True Kin plan.",
+      "summary": "Check two limits at the becoming nook. A free license point can pay for an optical scanner, but a second Face implant still needs another compatible slot.",
       "stats": [
-        "Body slots",
-        "Conflicts",
-        "Credit wedges",
-        "Removal risk",
-        "Build planning"
+        "Match the body part",
+        "Subtract installed costs",
+        "Check removal consequences"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Slots are the hidden budget behind every serious True Kin plan.</p>"
+          "h": "Why a one-point scanner may not fit",
+          "body": "<p>Suppose your True Kin has one Face slot, license tier 2 and only an optical bioscanner installed. It uses 1 point and shows exact health, armor and dodge for biological creatures. You have 1 point left. An optical technoscanner costs 1 but needs the same Face slot. Raising your tier alone cannot make room.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Body slots",
-            "Conflicts",
-            "Credit wedges",
-            "Removal risk",
-            "Build planning"
-          ]
+          "h": "Choose what you want to inspect",
+          "body": "<p>If identifying artifacts and inspecting robots matter more, remove the bioscanner at a becoming nook and install the technoscanner. The bioscanner survives removal. With the original points refunded, the replacement leaves you with 1 free point again.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Reserve a slot before committing",
+          "body": "<p>Dermal insulation can use Body, Head or Back. If you plan to use a Head implant, consider putting insulation on a free Back slot. Removing insulation refunds its 2 points but destroys the item. Motorized treads go further and cannot be uninstalled.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "When the problem really is capacity",
+          "body": "<p>Subtract every installed implant’s cost from your license tier. If the result is too small even with a free matching slot, spend cybernetics credits at a nook or remove a replaceable implant. Check the removal warning first.</p>"
         }
       ],
       "related": [
         {
-          "label": "Body slots",
-          "href": "/cybernetics/"
+          "label": "True Kin Cybernetics",
+          "href": "/cybernetics/true-kin-cybernetics"
         },
         {
-          "label": "Conflicts",
-          "href": "/cybernetics/"
+          "label": "Motorized Treads",
+          "href": "/cybernetics/motorized-treads"
         },
         {
-          "label": "Credit wedges",
-          "href": "/cybernetics/"
+          "label": "Implant Farming",
+          "href": "/cybernetics/implant-farming"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "True Kin with a single Face slot. Example assumes no equipment bonuses to license tier.",
+      "references": [
+        {
+          "label": "Slot availability, license arithmetic and removal",
+          "url": "https://wiki.cavesofqud.com/wiki/Cybernetics"
+        },
+        {
+          "label": "Biological data, Face cost and safe removal",
+          "url": "https://wiki.cavesofqud.com/wiki/Optical_bioscanner"
+        },
+        {
+          "label": "Robot data, artifacts and Face cost",
+          "url": "https://wiki.cavesofqud.com/wiki/Optical_technoscanner"
+        },
+        {
+          "label": "Three options and destruction",
+          "url": "https://wiki.cavesofqud.com/wiki/Dermal_insulation"
+        },
+        {
+          "label": "Irreversible installation",
+          "url": "https://wiki.cavesofqud.com/wiki/Motorized_treads"
+        }
       ]
     },
     {
       "category": "cybernetics",
       "id": "true-kin-cybernetics",
       "title": "True Kin Cybernetics",
-      "summary": "Cybernetics make True Kin less random and more logistical than mutants.",
+      "summary": "A starting implant gives a True Kin character an immediate ability and license tier 2. Declining it gives +1 Toughness and starts you at tier 0. Decide whether the first two credits are worth saving.",
       "stats": [
-        "Starting implants",
-        "Economy",
-        "Compatibility",
-        "Progression",
-        "Late-game upgrades"
+        "One starting choice",
+        "License tiers persist",
+        "New implants come from the world"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Cybernetics make True Kin less random and more logistical than mutants.</p>"
+          "h": "Pick a first ability",
+          "body": "<p>If unknown technology slows you down, consider the optical technoscanner. It identifies artifacts automatically and shows exact health, armor and dodge for robots. The optical bioscanner gives that combat information for biological creatures instead. Both use Face and cost one license point. Some other starting choices depend on your caste’s arcology.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Starting implants",
-            "Economy",
-            "Compatibility",
-            "Progression",
-            "Late-game upgrades"
-          ]
+          "h": "What changes after character creation",
+          "body": "<p>You find or purchase more implants and install them at becoming nooks. They do not gain levels like mutations. Bring the implant, find a free compatible body part and check available points. Tier 2 with one scanner already installed leaves only one free point.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Budget the next tier before buying wedges",
+          "body": "<p>Upgrades through tier 8 cost one credit each. Tiers 9 through 16 cost two apiece, 17 through 24 cost three, and higher tiers cost four. A move from 7 to 9 needs three credits. A single 2-credit wedge falls short even though you are buying only two tiers.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Remove or expand?",
+          "body": "<p>Purchased tiers are permanent. Removing an implant can free its points, but some implants are destroyed and others cannot be removed. For example, keep a removable scanner if you can afford to expand and still need its readings. Extra points alone will not resolve a conflict over the same body part.</p>"
         }
       ],
       "related": [
         {
-          "label": "Starting implants",
-          "href": "/cybernetics/"
+          "label": "Implant Slots",
+          "href": "/cybernetics/implant-slots"
         },
         {
-          "label": "Economy",
-          "href": "/cybernetics/"
+          "label": "Implant Farming",
+          "href": "/cybernetics/implant-farming"
         },
         {
-          "label": "Compatibility",
-          "href": "/cybernetics/"
+          "label": "Motorized Treads",
+          "href": "/cybernetics/motorized-treads"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard True Kin without temporary license bonuses.",
+      "references": [
+        {
+          "label": "Starting choices, progression and license cost bands",
+          "url": "https://wiki.cavesofqud.com/wiki/Cybernetics"
+        },
+        {
+          "label": "Identification, robotic scans and cost",
+          "url": "https://wiki.cavesofqud.com/wiki/Optical_technoscanner"
+        },
+        {
+          "label": "Organic scans and removal",
+          "url": "https://wiki.cavesofqud.com/wiki/Optical_bioscanner"
+        },
+        {
+          "label": "Permanent installation",
+          "url": "https://wiki.cavesofqud.com/wiki/Motorized_treads"
+        },
+        {
+          "label": "Installation terminal",
+          "url": "https://wiki.cavesofqud.com/wiki/Becoming_nook"
+        }
       ]
     },
     {
       "category": "cybernetics",
       "id": "implant-farming",
       "title": "Implant Farming",
-      "summary": "Finding good implants is exploration, trade and danger management.",
+      "summary": "For a first implant hunt, try the Rusted Archway. For repeated chances at a particular implant, check restocking merchants. For license credits alone, use historic site rewards.",
       "stats": [
-        "Ruins",
-        "Vendors",
-        "Credit wedges",
-        "Risk routes",
-        "Inventory planning"
+        "Racks near nooks",
+        "Restocking merchants",
+        "Separate credit rewards"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Finding good implants is exploration, trade and danger management.</p>"
+          "h": "Start with a rack and a way to install",
+          "body": "<p>The bottom of the Rusted Archway has two becoming nooks with racks and a chest containing a 2-credit wedge. The location guide lists two to four implants across the racks. If you can only reach one nook, look for a blocked section and consider bringing a pickaxe.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Ruins",
-            "Vendors",
-            "Credit wedges",
-            "Risk routes",
-            "Inventory planning"
-          ]
+          "h": "Where to check again",
+          "body": "<p>Village tinkers and gutsmongers replenish their stock. Look for a gutsmonger in the Stiltgrounds. A merchant’s selection depends on zone tier. Keep a list of acceptable substitutes instead of budgeting for a specific implant to appear.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "A second stop after Golgotha",
+          "body": "<p>Once you complete More Than a Willing Spirit, Grit Gate’s cybernetics room opens. Check its rack and nook before making a longer trip. If you already have the implant but lack capacity, Q Girl is listed as a source of a 1-credit wedge.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "When a site is worth the descent",
+          "body": "<p>Historic site final chests include cybernetics credits. A tier 0 to 2 site awards a 2-credit wedge. That and the Archway wedge add up to 4 credits. Count them separately from implant finds. The final chest’s guaranteed relic does not tell you which implant you will find.</p>"
         }
       ],
       "related": [
         {
-          "label": "Ruins",
-          "href": "/cybernetics/"
+          "label": "Implant Slots",
+          "href": "/cybernetics/implant-slots"
         },
         {
-          "label": "Vendors",
-          "href": "/cybernetics/"
+          "label": "Relics",
+          "href": "/items/relics"
         },
         {
-          "label": "Credit wedges",
-          "href": "/cybernetics/"
+          "label": "Barathrumites",
+          "href": "/factions/barathrumites"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard location spoilers. Rack and vendor contents vary. The Archway entry describes older 2.0.199.0 layouts.",
+      "references": [
+        {
+          "label": "Wedges, racks, trading and quest access",
+          "url": "https://wiki.cavesofqud.com/wiki/Cybernetics_locations"
+        },
+        {
+          "label": "Possible blocked nook access",
+          "url": "https://wiki.cavesofqud.com/wiki/Rusted_Archway"
+        },
+        {
+          "label": "Selection and merchant tiers",
+          "url": "https://wiki.cavesofqud.com/wiki/Gutsmonger"
+        },
+        {
+          "label": "Final chest contents",
+          "url": "https://wiki.cavesofqud.com/wiki/Historic_site"
+        }
       ]
     },
     {
       "category": "cybernetics",
       "id": "motorized-treads",
       "title": "Motorized Treads",
-      "summary": "Motorized treads change positioning, travel and escape math.",
+      "summary": "Choose motorized treads if you want sustained movement enough to give up shoes and four license points permanently. A longer Charge is a different goal with a cheaper option.",
       "stats": [
-        "Movement speed",
-        "Slot cost",
-        "Build fit",
-        "Combat value",
-        "Weaknesses"
+        "True Kin Feet implant",
+        "+150 movement speed",
+        "No ordinary uninstall"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Motorized treads change positioning, travel and escape math.</p>"
+          "h": "How much mobility do you gain?",
+          "body": "<p>With the usual 100 movement speed, the implant’s 150-point bonus takes you to 250 before other changes. That helps a shooter open space between attacks. Movement speed affects movement actions. You still need to budget time for firing and using items.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Movement speed",
-            "Slot cost",
-            "Build fit",
-            "Combat value",
-            "Weaknesses"
-          ]
+          "h": "What happens to boots?",
+          "body": "<p>The implant replaces Feet with two tread slots. You can wear tread guards there, but you lose ordinary footwear choices. Check your current shoes for effects you depend on before using the becoming nook. You cannot uninstall the treads if you change your mind.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "What the saves cover",
+          "body": "<p>You get +4 on saves against forced movement, knockdown and restraint. Treat that as help against a pull or a fall. You can still fail the save, so leave room to recover.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "A cheaper choice for a charger",
+          "body": "<p>At tier 5 with 1 point already spent elsewhere, installing treads uses all 4 remaining points. If you mainly want to reach an enemy with Charge, Pentaceps costs 2 points in Feet and extends Charge by four spaces. In that example it leaves 2 points available and can be removed intact.</p>"
         }
       ],
       "related": [
         {
-          "label": "Movement speed",
-          "href": "/cybernetics/"
+          "label": "Implant Slots",
+          "href": "/cybernetics/implant-slots"
         },
         {
-          "label": "Slot cost",
-          "href": "/cybernetics/"
-        },
-        {
-          "label": "Build fit",
-          "href": "/cybernetics/"
+          "label": "True Kin Cybernetics",
+          "href": "/cybernetics/true-kin-cybernetics"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Ordinary True Kin feet. Movement comparison assumes no other speed changes. Treads infobox uses 2.0.207.72.",
+      "references": [
+        {
+          "label": "Speed, saves, footwear and permanent cost",
+          "url": "https://wiki.cavesofqud.com/wiki/Motorized_treads"
+        },
+        {
+          "label": "Movement and quickness distinction",
+          "url": "https://wiki.cavesofqud.com/wiki/Movement_speed"
+        },
+        {
+          "label": "Charge range, removal and slot",
+          "url": "https://wiki.cavesofqud.com/wiki/Pentaceps"
+        },
+        {
+          "label": "License points and installation",
+          "url": "https://wiki.cavesofqud.com/wiki/Cybernetics"
+        }
       ]
     },
     {
@@ -2670,73 +2664,71 @@
       "category": "factions",
       "id": "barathrumites",
       "title": "Barathrumites",
-      "summary": "The Barathrumites are central to the main quest and the machinery of survival.",
+      "summary": "For your first visit to the Barathrumites, look for the communications panel. You can advance the story before you have access to the main rooms of Grit Gate.",
       "stats": [
-        "Grit Gate",
-        "Quests",
-        "Rewards",
-        "Lore",
-        "Alliances"
+        "Led by Barathrum the Old",
+        "Main enclave below Grit Gate",
+        "Waydroid quest unlocks the atrium"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>The Barathrumites are central to the main quest and the machinery of survival.</p>"
+          "h": "Which invitation do you have?",
+          "body": "<p>The Barathrumites are tinkers led by Barathrum the Old. On the Joppa route, Argyve sends you to investigate a repeating transmission in A Canticle for Barathrum. Random village starts use A Signal in the Noise for the equivalent objective.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Grit Gate",
-            "Quests",
-            "Rewards",
-            "Lore",
-            "Alliances"
-          ]
+          "h": "Get to the right entrance",
+          "body": "<p>On Argyve’s route, keep the stamped data disk and droid scrambler. The scrambler in your inventory makes Grit Gate waydroids friendly. Descend three strata and head one screen north. Give the transmission to the communications panel. If only Mafeo’s trading room to the right is open, you have reached the expected early access point.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Unlock the main atrium",
+          "body": "<p>Follow More Than a Willing Spirit to Golgotha, locate a dysfunctional waydroid, repair it and return with it. Completing the quest opens the atrium and advances the story to Decoding the Signal. The base rewards include three grenades and 100 Barathrumite reputation.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "What can that reputation buy?",
+          "body": "<p>The faction lists Tinkering training for 100 reputation through a water ritual. If you already know the base skill, look for recipes instead. Learning the tree alone does not qualify you to craft every schematic.</p>"
         }
       ],
       "related": [
         {
-          "label": "Grit Gate",
-          "href": "/factions/"
+          "label": "Golgotha Guide",
+          "href": "/maps/golgotha"
         },
         {
-          "label": "Quests",
-          "href": "/factions/"
+          "label": "Tinkering",
+          "href": "/skills/tinkering"
         },
         {
-          "label": "Rewards",
-          "href": "/factions/"
+          "label": "Water Rituals",
+          "href": "/factions/water-rituals"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Main quest spoilers through Golgotha. Equipment handoff describes the Joppa route.",
+      "references": [
+        {
+          "label": "Membership, leadership and ritual training",
+          "url": "https://wiki.cavesofqud.com/wiki/Barathrumites"
+        },
+        {
+          "label": "Quest variants, scrambler and transmission",
+          "url": "https://wiki.cavesofqud.com/wiki/A_Canticle_for_Barathrum"
+        },
+        {
+          "label": "Directions, trading room and access",
+          "url": "https://wiki.cavesofqud.com/wiki/Grit_Gate"
+        },
+        {
+          "label": "Waydroid objectives and quest rewards",
+          "url": "https://wiki.cavesofqud.com/wiki/More_Than_a_Willing_Spirit"
+        },
+        {
+          "label": "Separate crafting ranks",
+          "url": "https://wiki.cavesofqud.com/wiki/Tinkering"
+        }
       ]
     },
     {
@@ -3313,219 +3305,213 @@
       "category": "items",
       "id": "best-weapons",
       "title": "Best Weapons",
-      "summary": "The best weapon is the one your build can support under pressure.",
+      "summary": "For an early long-blade user I would take iron over bronze at the same weight. For a shooter, count how many attacks the ammunition you actually carry can support.",
       "stats": [
-        "Penetration",
-        "Accuracy",
-        "Ammo",
-        "Skill support",
-        "Enemy armor"
+        "Iron vs bronze",
+        "Arrows vs lead slugs",
+        "Check accuracy before damage"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>The best weapon is the one your build can support under pressure.</p>"
+          "h": "Choose a blade without changing skills",
+          "body": "<p>The bronze and iron long swords each weigh 5 lb and use Long Blade. Bronze has a listed maximum penetration value of 5 and rolls 1 to 3 damage. Iron raises that cap to 6 and rolls 1 to 4. I would switch to iron if both are available, but the higher cap alone does not promise an extra penetration.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Penetration",
-            "Accuracy",
-            "Ammo",
-            "Skill support",
-            "Enemy armor"
-          ]
+          "h": "When a short bow is enough",
+          "body": "<p>The short bow fires one arrow per action. If you have arrows and want to spend them one at a time, it offers a simple opening shot. Its accuracy is rated low. With Bow and Rifle training, consider marking a target you expect to keep in view.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Count carbine bursts before committing",
+          "body": "<p>The standard two-handed carbine uses three lead slugs per firing action. A full 24-round magazine supports eight full bursts. With only nine slugs, plan around three bursts. Both weapons use Bow and Rifle, so switching between them keeps that training relevant.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Diagnose weak results",
+          "body": "<p>If you miss outright, improve accuracy first. If blows connect but do little, compare penetration against the target’s armor. Damage dice can apply multiple times on a penetrating attack. A larger damage die means little if you rarely get to roll it.</p>"
         }
       ],
       "related": [
         {
-          "label": "Penetration",
-          "href": "/items/"
+          "label": "Long Blades",
+          "href": "/skills/long-blades"
         },
         {
-          "label": "Accuracy",
-          "href": "/items/"
+          "label": "Rifles",
+          "href": "/skills/rifles"
         },
         {
-          "label": "Ammo",
-          "href": "/items/"
+          "label": "Armor Guide",
+          "href": "/items/armor-guide"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Ordinary unmodified weapons and full firing actions. No assumption about shots hitting or penetrating.",
+      "references": [
+        {
+          "label": "Bronze blade cap, damage and weight",
+          "url": "https://wiki.cavesofqud.com/wiki/Bronze_long_sword"
+        },
+        {
+          "label": "Iron blade cap, damage and weight",
+          "url": "https://wiki.cavesofqud.com/wiki/Iron_long_sword"
+        },
+        {
+          "label": "Arrow consumption and accuracy",
+          "url": "https://wiki.cavesofqud.com/wiki/Short_bow"
+        },
+        {
+          "label": "Hands, magazine and ammunition",
+          "url": "https://wiki.cavesofqud.com/wiki/Carbine"
+        },
+        {
+          "label": "Marking a target",
+          "url": "https://wiki.cavesofqud.com/wiki/Bow_and_Rifle"
+        },
+        {
+          "label": "Hit, penetration and damage order",
+          "url": "https://wiki.cavesofqud.com/wiki/Penetration"
+        }
       ]
     },
     {
       "category": "items",
       "id": "armor-guide",
       "title": "Armor Guide",
-      "summary": "Armor is survival math: AV, DV, weight and what threats still bypass it.",
+      "summary": "Replacing leather armor with steel plate mail adds 2 armor value, costs 4 dodge value and adds 45 pounds. Check which part of the incoming attack you need to stop before making that trade.",
       "stats": [
-        "AV",
-        "DV",
-        "Weight",
-        "Resistances",
-        "Mobility"
+        "AV opposes penetration",
+        "DV helps avoid hits",
+        "Weight matters"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Armor is survival math: AV, DV, weight and what threats still bypass it.</p>"
+          "h": "Read the two defenses separately",
+          "body": "<p>Dodge value (DV) helps decide if an attack hits. On a physical hit, armor value (AV) works against incoming penetration. If attacks keep connecting for severe damage, try more AV. If you rely on dodging, check the penalty on the replacement before buying it.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "AV",
-            "DV",
-            "Weight",
-            "Resistances",
-            "Mobility"
-          ]
+          "h": "Compare two unmodified body pieces",
+          "body": "<p>Leather armor weighs 15 lb and contributes 2 AV and 0 DV. Steel plate mail weighs 60 lb and contributes 4 AV and −4 DV. Suppose you have room for 40 more pounds while wearing leather. Even if you leave the leather behind, the 45 lb increase puts you 5 lb over. Make room before the swap.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "What changes against shooters?",
+          "body": "<p>Ranged combat normally applies a further 5-point DV penalty. Swift Reflexes cancels that particular penalty, leaving the armor’s own modifier in place. Overburdening also changes dodge dramatically. Avoid comparing gear while overburdened.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Check resistance for a different threat",
+          "body": "<p>Against fire, inspect heat resistance separately. A 20-point heat hit at 50 heat resistance becomes 10 points before any other effects. Neither of the two AV figures above tells you the result of that calculation.</p>"
         }
       ],
       "related": [
         {
-          "label": "AV",
-          "href": "/items/"
+          "label": "Best Weapons",
+          "href": "/items/best-weapons"
         },
         {
-          "label": "DV",
-          "href": "/items/"
-        },
-        {
-          "label": "Weight",
-          "href": "/items/"
+          "label": "Best Skills",
+          "href": "/skills/best-skills"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "One ordinary body slot, other equipment unchanged. Item infoboxes use 2.0.207.72. Examples assume the stated carrying margin and heat damage.",
+      "references": [
+        {
+          "label": "Physical hits and penetration",
+          "url": "https://wiki.cavesofqud.com/wiki/Armor_Value"
+        },
+        {
+          "label": "Dodging, ranged penalty and overburdening",
+          "url": "https://wiki.cavesofqud.com/wiki/Dodge_(DV)"
+        },
+        {
+          "label": "Leather statistics",
+          "url": "https://wiki.cavesofqud.com/wiki/Leather_armor"
+        },
+        {
+          "label": "Plate statistics",
+          "url": "https://wiki.cavesofqud.com/wiki/Steel_plate_mail"
+        },
+        {
+          "label": "Damage types and percentage reduction",
+          "url": "https://wiki.cavesofqud.com/wiki/Resistances"
+        }
       ]
     },
     {
       "category": "items",
       "id": "artifacts",
       "title": "Artifacts",
-      "summary": "Artifacts turn curiosity into power if you survive identifying them.",
+      "summary": "A strange bundle of tubes might be a chair or a powered exoskeleton. Decide whether you can risk breaking it before examining it yourself.",
       "stats": [
-        "Identification",
-        "Tinkering",
-        "Energy cells",
-        "Risk",
-        "Trade value"
+        "Identify before use",
+        "Intelligence matters",
+        "Some artifacts yield bits"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Artifacts turn curiosity into power if you survive identifying them.</p>"
+          "h": "Read the clues without guessing the item",
+          "body": "<p>Qud hides the identity of unfamiliar technology behind generic names and icons. Weight can narrow the possibilities. Even mundane objects can be artifacts, so reserve a decision about keeping or selling an unknown object until you know what it does.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Identification",
-            "Tinkering",
-            "Energy cells",
-            "Risk",
-            "Trade value"
-          ]
+          "h": "Inspect it or pay for help?",
+          "body": "<p>An inventory examination uses Intelligence. Difficulty lowers your effective rating and complexity sets how well you need to do. A bad result can break the artifact. If the item might be hard to replace, consider paying a skilled NPC in water to identify it. Gadget Inspector helps when you do your own examinations.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Check power after identification",
+          "body": "<p>If the device uses a regular energy cell, check its remaining charge. The usual indicator gives a rough reading. Techscanning or a Metered cell gives a percentage. Tinker I lets you recharge cells, which may solve the problem without replacing the device.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "What to do with a spare",
+          "body": "<p>Check whether you can disassemble it for bits. Reverse Engineer offers a chance to learn a schematic, so avoid risking your only useful example just to get the recipe. For Mechanimist reputation, an alternative is to donate a spare artifact at the sacred well in the center of the Six Day Stilt.</p>"
         }
       ],
       "related": [
         {
-          "label": "Identification",
-          "href": "/items/"
-        },
-        {
           "label": "Tinkering",
-          "href": "/items/"
+          "href": "/skills/tinkering"
         },
         {
-          "label": "Energy cells",
-          "href": "/items/"
+          "label": "Mechanimists",
+          "href": "/factions/mechanimists"
+        },
+        {
+          "label": "Relics",
+          "href": "/items/relics"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard artifact examination and regular energy cells. Actual identity depends on the object.",
+      "references": [
+        {
+          "label": "Unknown objects, clues, identification options and salvage",
+          "url": "https://wiki.cavesofqud.com/wiki/Artifacts"
+        },
+        {
+          "label": "Difficulty, complexity and breakage risk",
+          "url": "https://wiki.cavesofqud.com/wiki/Artifact_examination"
+        },
+        {
+          "label": "Gadget Inspector, recharging and reverse engineering",
+          "url": "https://wiki.cavesofqud.com/wiki/Tinkering"
+        },
+        {
+          "label": "Charge display and metering",
+          "url": "https://wiki.cavesofqud.com/wiki/Energy_cells"
+        },
+        {
+          "label": "Artifact donations at the Stilt",
+          "url": "https://wiki.cavesofqud.com/wiki/Sacred_well"
+        }
       ]
     },
     {
@@ -3589,73 +3575,55 @@
       "category": "items",
       "id": "relics",
       "title": "Relics",
-      "summary": "Relics are story-bearing power sources with build-defining consequences.",
+      "summary": "Follow the story of where a sultan lost a relic. Once you find it, check whether its powers need a cell, whether you can use it repeatedly and what equipment it would replace.",
       "stats": [
-        "Generation",
-        "Stats",
-        "Lore",
-        "Locations",
-        "Build fit"
+        "Generated history",
+        "Historic sites",
+        "Some powers require charge"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Relics are story-bearing power sources with build-defining consequences.</p>"
+          "h": "Find your first lead",
+          "body": "<p>Look at the sultan shrine one zone north of Joppa or its ruins. It reveals a nearby historic site. Other statues and traded secrets can reveal more. Expect the sultan’s cult at the site and look for a relic chest on the bottom floor.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Generation",
-            "Stats",
-            "Lore",
-            "Locations",
-            "Build fit"
-          ]
+          "h": "Lost in life or kept until death?",
+          "body": "<p>A ruler who lost a relic may have left it at a surviving historic site. For an item the ruler kept until death, the trail leads to their reliquary in the Tomb of the Eaters. Relics can also turn up in generated ruins or on creatures.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Check the power before retiring your weapon",
+          "body": "<p>Take a weapon with Beetle Host. Its hits can unleash a friendly clockwork beetle while powered, but it drains charge quickly. Compare how useful the underlying weapon would be with an empty cell. You cannot add ordinary tinkering mods to a relic.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "If the reward is a book",
+          "body": "<p>Reading a relic book can teach a random skill or raise a random attribute. The sultan’s favorite themes do not predict which one. A single-use curio is another possibility. Check its effect before activating it, particularly if it affects a faction.</p>"
         }
       ],
       "related": [
         {
-          "label": "Generation",
-          "href": "/items/"
+          "label": "Sultan History",
+          "href": "/lore/sultan-history"
         },
         {
-          "label": "Stats",
-          "href": "/items/"
-        },
-        {
-          "label": "Lore",
-          "href": "/items/"
+          "label": "Artifacts",
+          "href": "/items/artifacts"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Generated sultan relics. Beetle Host illustrates a possible power, not a guaranteed reward.",
+      "references": [
+        {
+          "label": "Generated powers, books, curios and reliquaries",
+          "url": "https://wiki.cavesofqud.com/wiki/Relics"
+        },
+        {
+          "label": "Shrine, cults and bottom-floor chests",
+          "url": "https://wiki.cavesofqud.com/wiki/Historic_site"
+        }
       ]
     },
     {
@@ -3715,876 +3683,772 @@
       "category": "creatures",
       "id": "slumberlings",
       "title": "Slumberlings",
-      "summary": "Slumberlings are a beginner lesson in not waking the wrong problem.",
+      "summary": "Leave a sleeping slumberling alone and check what else might hit it. If it wakes, the gap between you matters because it can charge into a melee attack.",
       "stats": [
-        "Sleep state",
-        "Melee danger",
-        "Avoidance",
-        "Loot temptation",
-        "Escape"
+        "Bears faction",
+        "Generally asleep on arrival",
+        "Can fall asleep during combat"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Slumberlings are a beginner lesson in not waking the wrong problem.</p>"
+          "h": "Recognize the danger in an early area",
+          "body": "<p>A slumberling can turn up in Red Rock or the Rust Wells as well as in jungles and ruins. The wiki lists a level 21 bear with 85 health. Finding it on an early trip does not mean it is a suitable first fight.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Sleep state",
-            "Melee danger",
-            "Avoidance",
-            "Loot temptation",
-            "Escape"
-          ]
+          "h": "Passing a sleeper",
+          "body": "<p>An attack can wake it. Look for nearby snapjaws and other creatures that might strike it. If your only shot at another enemy runs past the bear, change your angle or leave. The creature that wakes it may be attacked first, but the bear can switch to you.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Count empty tiles, not just distance",
+          "body": "<p>With two or three open tiles between you, Charge can close the gap and attack in one turn. With exactly one empty tile between you, it lacks the usual charge distance and is outside adjacency. Use that moment to look for an exit. The bear can still move.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Why waiting beside it is risky",
+          "body": "<p>A slumberling has two claws and can use Sprint. The wiki reports a 10% chance per awake turn of falling asleep again, even in combat. Ten turns give no deadline. If it goes back to sleep, take the opening to leave instead of attacking again.</p>"
         }
       ],
       "related": [
         {
-          "label": "Sleep state",
-          "href": "/creatures/"
+          "label": "Snapjaws",
+          "href": "/creatures/snapjaws"
         },
         {
-          "label": "Melee danger",
-          "href": "/creatures/"
-        },
-        {
-          "label": "Avoidance",
-          "href": "/creatures/"
+          "label": "Armor Guide",
+          "href": "/items/armor-guide"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Ordinary slumberlings. The wiki lists 2.0.207.72 for the infobox and older 2.0.201.84 behavior references.",
+      "references": [
+        {
+          "label": "Locations, claws, waking, target changes and sleep chance",
+          "url": "https://wiki.cavesofqud.com/wiki/Slumberling"
+        },
+        {
+          "label": "Movement and attack in a single turn",
+          "url": "https://wiki.cavesofqud.com/wiki/Charge"
+        }
       ]
     },
     {
       "category": "creatures",
       "id": "goatfolk",
       "title": "Goatfolk Creatures",
-      "summary": "Goatfolk can be a faction problem, a jungle problem or a build check.",
+      "summary": "When goatfolk appear in the jungle, look for a sower before you decide where to stand. A screen of leaves may hide the thrower while still letting an explosive seed through.",
       "stats": [
-        "Threats",
-        "Reputation",
-        "Terrain",
-        "Loot",
-        "Weaknesses"
+        "Jungle villages",
+        "Shaman-led groups",
+        "Explosive seeds"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Goatfolk can be a faction problem, a jungle problem or a build check.</p>"
+          "h": "Read the whole group",
+          "body": "<p>Goatfolk live in small jungle villages and travel in groups led by shamans. Check beyond the first visible bully. A shaman’s escort can include several kinds of goatfolk, including more than one sower. Count the throwers before choosing which one to approach.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Threats",
-            "Reputation",
-            "Terrain",
-            "Loot",
-            "Weaknesses"
-          ]
+          "h": "Check whether the encounter needs a fight",
+          "body": "<p>The faction lists a starting reputation of −475. A sower has neutral demeanor, which still means hostility at that reputation. Check your current standing if it has changed. If you can approach peacefully, do not open with a speculative shot.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Pick cover that stops a throw",
+          "body": "<p>Sowers throw explosive seeds while they can and switch to melee at close range. Look for a wall or movement-blocking mangrove. If you retreat behind leaves that merely hide you, a grenade can still come through. Even a solid obstacle buys time only until the thrower repositions.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "When closing the gap makes sense",
+          "body": "<p>Against a lone sower, closing quickly can take the throw out of the fight. Against two, reaching the first still leaves the other at throwing distance. Break contact if the second has an open line. In melee, remember that goatfolk can block blows with their horns.</p>"
         }
       ],
       "related": [
         {
-          "label": "Threats",
-          "href": "/creatures/"
+          "label": "Goatfolk",
+          "href": "/factions/goatfolk"
         },
         {
-          "label": "Reputation",
-          "href": "/creatures/"
-        },
-        {
-          "label": "Terrain",
-          "href": "/creatures/"
+          "label": "Armor Guide",
+          "href": "/items/armor-guide"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Ordinary jungle encounters. Check actual hostility and surrounding terrain.",
+      "references": [
+        {
+          "label": "Jungle groups, starting reputation and horn blocks",
+          "url": "https://wiki.cavesofqud.com/wiki/Goatfolk"
+        },
+        {
+          "label": "Variable escort composition",
+          "url": "https://wiki.cavesofqud.com/wiki/Goatfolk_shaman"
+        },
+        {
+          "label": "Demeanor, grenade use and blocking terrain",
+          "url": "https://wiki.cavesofqud.com/wiki/Goatfolk_sower"
+        },
+        {
+          "label": "Demeanor by standing",
+          "url": "https://wiki.cavesofqud.com/wiki/Reputation"
+        }
       ]
     },
     {
       "category": "creatures",
       "id": "snapjaws",
       "title": "Snapjaws",
-      "summary": "Snapjaws are early pressure, loot sources and a reminder that groups matter.",
+      "summary": "Identify the ranged snapjaws before chasing a scavenger. A narrow entrance can keep a pack from surrounding you, but walking through it may put you beside a shotgunner.",
       "stats": [
-        "Early combat",
-        "Equipment",
-        "Numbers",
-        "Kiting",
-        "Loot"
+        "Scavengers can swarm",
+        "Hunters use bows",
+        "Shotgunners carry pump shotguns"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Snapjaws are early pressure, loot sources and a reminder that groups matter.</p>"
+          "h": "Check what is behind the first scavenger",
+          "body": "<p>Scavengers are common in hills and desert canyons. They can bite and typically carry bronze or iron weapons with light early equipment. Their swarming ability makes several adjacent scavengers a different fight from a single straggler.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Early combat",
-            "Equipment",
-            "Numbers",
-            "Kiting",
-            "Loot"
-          ]
+          "h": "Choose which side of a door to hold",
+          "body": "<p>If several scavengers are coming, stand where few can reach you together. Check the far side before stepping through. A hunter can shoot arrows from behind the others. An uncommon shotgunner can bring a pump shotgun to bear at point-blank range when you turn a corner.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "A worked retreat",
+          "body": "<p>Suppose you see a hunter down the passage with two scavengers between you. Back around a bend you have already explored instead of pushing through both. If a shotgunner appears at that bend, change direction before you get trapped between it and the pair.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Before stopping for equipment",
+          "body": "<p>Check the remaining names. The faction includes higher-level variants such as trappers and howlers. Once the area is clear, compare recovered gear with what you use. Treat the scavenger’s usual kit as a clue to what you might find, never a fixed drop list.</p>"
         }
       ],
       "related": [
         {
-          "label": "Early combat",
-          "href": "/creatures/"
+          "label": "Best Weapons",
+          "href": "/items/best-weapons"
         },
         {
-          "label": "Equipment",
-          "href": "/creatures/"
-        },
-        {
-          "label": "Numbers",
-          "href": "/creatures/"
+          "label": "Armor Guide",
+          "href": "/items/armor-guide"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Standard snapjaw variants. Doorway and passage examples are tactical suggestions for the described terrain.",
+      "references": [
+        {
+          "label": "Faction variants and relative levels",
+          "url": "https://wiki.cavesofqud.com/wiki/Snapjaws"
+        },
+        {
+          "label": "Scavenger range, common equipment and swarming",
+          "url": "https://wiki.cavesofqud.com/wiki/Snapjaw"
+        },
+        {
+          "label": "Bow and arrows",
+          "url": "https://wiki.cavesofqud.com/wiki/Snapjaw_hunter"
+        },
+        {
+          "label": "Pump shotgun and close-range danger",
+          "url": "https://wiki.cavesofqud.com/wiki/Snapjaw_shotgunner"
+        }
       ]
     },
     {
       "category": "creatures",
       "id": "madpoles",
       "title": "Madpoles",
-      "summary": "Madpoles are proof that water can be more dangerous than thirst.",
+      "summary": "Check the river for madpoles before stepping in. A bite can hold you in place, and blood can turn the next few turns into a series of dismemberment attempts.",
       "stats": [
-        "Water threat",
-        "Dismemberment",
-        "Avoidance",
-        "Ranged answers",
-        "Panic prevention"
+        "Fish faction",
+        "Agility to avoid a latch",
+        "Strength to break free"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Madpoles are proof that water can be more dangerous than thirst.</p>"
+          "h": "Check the bank and your standing",
+          "body": "<p>Madpoles are aquatic river fish with aggressive demeanor. A neutral fish reputation still leaves you at risk. The usual threshold to avoid their initial aggression is +250 with fish. Check the individual before trusting a crossing.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Water threat",
-            "Dismemberment",
-            "Avoidance",
-            "Ranged answers",
-            "Panic prevention"
-          ]
+          "h": "Two different saves",
+          "body": "<p>A madpole attack tests Agility at difficulty 15. Failure can latch the fish onto you for 3 to 12 turns. It gets an extra attack each turn while attached. Trying to move then requires a difficulty 15 Strength save to escape. High Agility alone will not solve that second problem.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Why blood changes the crossing",
+          "body": "<p>Blood on the madpole or in its tile can trigger frenzy for 10 turns and berserk for 5. Continued exposure can renew these effects. A latched madpole can sever two limbs in one turn under berserk. Avoid planning to wait out the timer in bloody water.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Choose a different crossing or fight from shore",
+          "body": "<p>Look for a route that avoids the occupied stretch. If you must clear it, the wiki suggests shooting from a distance, for example with a carbine. Keep space between you and the fish. A plan that depends on knocking it prone will fail against this creature.</p>"
         }
       ],
       "related": [
         {
-          "label": "Water threat",
-          "href": "/creatures/"
+          "label": "Best Weapons",
+          "href": "/items/best-weapons"
         },
         {
-          "label": "Dismemberment",
-          "href": "/creatures/"
-        },
-        {
-          "label": "Avoidance",
-          "href": "/creatures/"
+          "label": "Reputation Basics",
+          "href": "/beginner-guide/reputation-basics"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Ordinary madpoles. Status durations describe individual applications, which can repeat.",
+      "references": [
+        {
+          "label": "Habitat, fish reputation, saves, blood effects and ranged approach",
+          "url": "https://wiki.cavesofqud.com/wiki/Madpole"
+        },
+        {
+          "label": "Aggressive demeanor and faction thresholds",
+          "url": "https://wiki.cavesofqud.com/wiki/Reputation"
+        }
       ]
     },
     {
       "category": "lore",
       "id": "history-of-qud",
       "title": "History of Qud",
-      "summary": "Qud is layered with civilizations, sultans, machines and histories that refuse to stay buried.",
+      "summary": "Start with three questions when reading Qud’s ruins. Who built the technology? Which ruler’s life does the inscription describe? Why do people still tell stories about the Gyre?",
       "stats": [
-        "Historic sites",
-        "Sultans",
-        "Ruins",
-        "Religions",
-        "Artifacts"
+        "Eaters and their technology",
+        "The Sultanate",
+        "Resheph and the Gyre"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Qud is layered with civilizations, sultans, machines and histories that refuse to stay buried.</p>"
+          "h": "What the Eaters left behind",
+          "body": "<p>The term Eaters refers to inhabitants of Qud before the Sultanate fell. The surviving accounts leave open whether the name covers one society or several. Their legacy includes ruins, cybernetic technology and the Tomb of the Eaters. Treat a machine as evidence of technical ability before assigning it to a particular ruler.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Historic sites",
-            "Sultans",
-            "Ruins",
-            "Religions",
-            "Artifacts"
-          ]
+          "h": "How a personal history shapes the map",
+          "body": "<p>Five of Qud’s six sultans have histories generated for your game. Their favored factions can influence the inhabitants of a cult site. A gift or loss described on a statue can explain why a relic is connected to that place.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Why Resheph matters",
+          "body": "<p>The last ruler’s story is fixed. The annals describe his efforts against the Gyre, a cycle of seven plagues including salt poisoning the water and glotrot. He abolished the Sultanate in an effort to lift the curse. The Gyre’s return connects that history to present events.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Compare the accounts yourself",
+          "body": "<p>Find Resheph’s statue in northeastern Joppa, then look for his depiction at the Six Day Stilt. Mechanimists honor him as a healer and one of the Argent Fathers. Compare that religious image with the final ruler in the annals before treating either account as the whole story.</p>"
         }
       ],
       "related": [
         {
-          "label": "Historic sites",
-          "href": "/lore/"
+          "label": "Sultan History",
+          "href": "/lore/sultan-history"
         },
         {
-          "label": "Sultans",
-          "href": "/lore/"
+          "label": "Religious Groups",
+          "href": "/lore/religious-groups"
         },
         {
-          "label": "Ruins",
-          "href": "/lore/"
+          "label": "Relics",
+          "href": "/items/relics"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Story spoilers through the end of the Sultanate. This reading distinguishes in-world beliefs from generated history.",
+      "references": [
+        {
+          "label": "Ambiguity of the name and technological legacy",
+          "url": "https://wiki.cavesofqud.com/wiki/Eaters"
+        },
+        {
+          "label": "Generation and present-day consequences",
+          "url": "https://wiki.cavesofqud.com/wiki/Sultans"
+        },
+        {
+          "label": "Annals, abolition and Mechanimist depictions",
+          "url": "https://wiki.cavesofqud.com/wiki/Resheph"
+        },
+        {
+          "label": "Seven plagues and recurrence",
+          "url": "https://wiki.cavesofqud.com/wiki/Gyre"
+        },
+        {
+          "label": "Items in personal histories",
+          "url": "https://wiki.cavesofqud.com/wiki/Relics"
+        }
       ]
     },
     {
       "category": "lore",
       "id": "sultan-history",
       "title": "Sultan History",
-      "summary": "Sultan histories are procedural scripture, archaeology and treasure map in one.",
+      "summary": "Use the first two statues around Joppa to separate fixed history from this world’s clues. One tells you about Resheph. The other can give you a destination.",
       "stats": [
-        "Historic sites",
-        "Relics",
-        "Narrative fragments",
-        "Procedural records",
-        "Exploration"
+        "Six rulers",
+        "Five generated histories",
+        "Inspect engraved and painted items"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Sultan histories are procedural scripture, archaeology and treasure map in one.</p>"
+          "h": "Begin with the right statue",
+          "body": "<p>In Joppa proper, look in the northeast for Resheph. Then travel one zone north and inspect the shrine there for a historic site. The northern lead also exists if you began elsewhere and find Joppa in ruins.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Historic sites",
-            "Relics",
-            "Narrative fragments",
-            "Procedural records",
-            "Exploration"
-          ]
+          "h": "Sort the journal by ruler",
+          "body": "<p>The first five rulers and their events vary between games. Resheph is the sixth and his history stays fixed. Look at statues and painted or engraved objects to add secrets to your journal. A name in another player’s account is a poor search term for your own generated sultans.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Extract a lead from a story",
+          "body": "<p>If a ruler befriended a faction, flag those creatures as possible cult members. If the story records a lost relic, note where it happened. A surviving historic site there is worth checking. A relic retained until death instead belongs in the ruler’s reliquary in the Tomb of the Eaters.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Verify the clue on arrival",
+          "body": "<p>Check who inhabits the site before descending. Its bottom chest contains a relic associated with the ruler, but it can be newly generated for the location. Do not assume a particular named object will match the story that led you there.</p>"
         }
       ],
       "related": [
         {
-          "label": "Historic sites",
-          "href": "/lore/"
+          "label": "History of Qud",
+          "href": "/lore/history-of-qud"
         },
         {
           "label": "Relics",
-          "href": "/lore/"
+          "href": "/items/relics"
         },
         {
-          "label": "Narrative fragments",
-          "href": "/lore/"
+          "label": "Religious Groups",
+          "href": "/lore/religious-groups"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Sultan lore and historic site spoilers. Generated names and events are specific to your world.",
+      "references": [
+        {
+          "label": "Journal sources, Joppa statues and generated rulers",
+          "url": "https://wiki.cavesofqud.com/wiki/Sultans"
+        },
+        {
+          "label": "Fixed final history",
+          "url": "https://wiki.cavesofqud.com/wiki/Resheph"
+        },
+        {
+          "label": "Location discovery and possible rewards",
+          "url": "https://wiki.cavesofqud.com/wiki/Historic_site"
+        },
+        {
+          "label": "Creature selection",
+          "url": "https://wiki.cavesofqud.com/wiki/Sultan_cult"
+        },
+        {
+          "label": "Lost items and reliquaries",
+          "url": "https://wiki.cavesofqud.com/wiki/Relics"
+        }
       ]
     },
     {
       "category": "lore",
       "id": "religious-groups",
       "title": "Religious Groups",
-      "summary": "Religion in Qud is practical, strange and tied to real power.",
+      "summary": "The Six Day Stilt is a place to meet Mechanimists and learn their beliefs. A shrine pointing to a sultan’s historic site can lead you into a hostile cult instead. Check whose story you are following.",
       "stats": [
-        "Mechanimists",
-        "Pilgrimage",
-        "Ritual",
-        "Temples",
-        "Faction ties"
+        "Mechanimist pilgrimage",
+        "Six Argent Fathers",
+        "Five generated sultan cults"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Religion in Qud is practical, strange and tied to real power.</p>"
+          "h": "Follow the pilgrim route",
+          "body": "<p>A Mechanimist convert can offer O Glorious Shekhinah! in the starting village. At the Six Day Stilt, listen to the preachers and look for Eschelstadt II overlooking the sacred well. The temple is a center of pilgrimage.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Mechanimists",
-            "Pilgrimage",
-            "Ritual",
-            "Temples",
-            "Faction ties"
-          ]
+          "h": "Why Resheph appears in two stories",
+          "body": "<p>Mechanimists honor six Argent Fathers, with particular emphasis on Shekhinah. Their branches disagree over whether the Fathers are divine or important mortals. Resheph is both one of these figures and the last sultan. Mechanimists remember him as a healer.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Read a cult name as a warning",
+          "body": "<p>Each of the five generated rulers has a cult. They start hostile, and the kinds of creatures you meet can reflect factions favored by that ruler. If an inscription describes a ruler welcomed by a particular faction, use it as a scouting clue before entering the associated site.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Choose an offering",
+          "body": "<p>If your aim is Mechanimist standing, the sacred well accepts artifacts. For a different use of that standing, Eschelstadt II teaches Proselytize through a water ritual for 300 reputation. Check your standing with the particular cult separately before approaching its members.</p>"
         }
       ],
       "related": [
         {
+          "label": "Sultan History",
+          "href": "/lore/sultan-history"
+        },
+        {
           "label": "Mechanimists",
-          "href": "/lore/"
+          "href": "/factions/mechanimists"
         },
         {
-          "label": "Pilgrimage",
-          "href": "/lore/"
-        },
-        {
-          "label": "Ritual",
-          "href": "/lore/"
+          "label": "Six Day Stilt",
+          "href": "/maps/six-day-stilt"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Selected religious groups and early sultan lore. Beliefs are attributed to the groups that teach them.",
+      "references": [
+        {
+          "label": "Pilgrimage quest and branches",
+          "url": "https://wiki.cavesofqud.com/wiki/Mechanimists"
+        },
+        {
+          "label": "Temple and priest",
+          "url": "https://wiki.cavesofqud.com/wiki/Six_Day_Stilt"
+        },
+        {
+          "label": "Worship and disagreement",
+          "url": "https://wiki.cavesofqud.com/wiki/Argent_Fathers"
+        },
+        {
+          "label": "Last sultan and healer",
+          "url": "https://wiki.cavesofqud.com/wiki/Resheph"
+        },
+        {
+          "label": "Generation, hostility and membership",
+          "url": "https://wiki.cavesofqud.com/wiki/Sultan_cult"
+        },
+        {
+          "label": "Artifact offering",
+          "url": "https://wiki.cavesofqud.com/wiki/Sacred_well"
+        },
+        {
+          "label": "Proselytize cost",
+          "url": "https://wiki.cavesofqud.com/wiki/Eschelstadt_II"
+        }
       ]
     },
     {
       "category": "lore",
       "id": "important-npcs",
       "title": "Important NPCs",
-      "summary": "Important NPCs often carry quests, secrets and the machinery of larger stories.",
+      "summary": "Bring unknown technology, books and the stamped disk to different people. On the Joppa route, start with Argyve for story progress and reserve books for the librarian at the Six Day Stilt.",
       "stats": [
-        "Quest hubs",
-        "Water rituals",
-        "Faction value",
-        "Lore",
-        "Rewards"
+        "Argyve in Joppa",
+        "Sheba for books",
+        "Eschelstadt II for training"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Important NPCs often carry quests, secrets and the machinery of larger stories.</p>"
+          "h": "Argyve for the signal",
+          "body": "<p>In a Joppa start, the village tinker sells scrap and data disks. His early quests lead through the Weirdwire Conduit to A Canticle for Barathrum. If you began in a random village, look for A Signal in the Noise instead of searching for that same quest giver.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Quest hubs",
-            "Water rituals",
-            "Faction value",
-            "Lore",
-            "Rewards"
-          ]
+          "h": "Mafeo for supplies at Grit Gate",
+          "body": "<p>Looking for Barathrum the Old? Follow the stamped disk objective to the enclave communications panel. Early on, Mafeo’s trading room is on the right. Access to the main atrium comes after More Than a Willing Spirit. The closed rooms are a reason to check your journal.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Sheba Hagadias for books",
+          "body": "<p>Go just west of the Six Day Stilt temple entrance. The librarian’s underlying creature type changes between worlds, so use the name and location to find Sheba. Hand over spare books for experience. Read a relic book for its own benefit before considering any trade.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Eschelstadt II for followers",
+          "body": "<p>The high priest overlooks the sacred well. He can teach Proselytize through a water ritual for 300 Mechanimist reputation. If you need more standing, consider offering spare artifacts at the well. Books and artifacts therefore serve different goals on the same visit.</p>"
         }
       ],
       "related": [
         {
-          "label": "Quest hubs",
-          "href": "/lore/"
+          "label": "Barathrumites",
+          "href": "/factions/barathrumites"
         },
         {
-          "label": "Water rituals",
-          "href": "/lore/"
+          "label": "Persuasion",
+          "href": "/skills/persuasion"
         },
         {
-          "label": "Faction value",
-          "href": "/lore/"
+          "label": "Six Day Stilt",
+          "href": "/maps/six-day-stilt"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Early main quest and Stilt visitors. Starting village changes the route.",
+      "references": [
+        {
+          "label": "Starting quest chain and trade",
+          "url": "https://wiki.cavesofqud.com/wiki/Argyve"
+        },
+        {
+          "label": "Alternative start and disk handoff",
+          "url": "https://wiki.cavesofqud.com/wiki/A_Canticle_for_Barathrum"
+        },
+        {
+          "label": "Mafeo and access",
+          "url": "https://wiki.cavesofqud.com/wiki/Grit_Gate"
+        },
+        {
+          "label": "Librarian and high priest locations",
+          "url": "https://wiki.cavesofqud.com/wiki/Six_Day_Stilt"
+        },
+        {
+          "label": "Generated creature type",
+          "url": "https://wiki.cavesofqud.com/wiki/Sheba_Hagadias"
+        },
+        {
+          "label": "Reading a relic book",
+          "url": "https://wiki.cavesofqud.com/wiki/Relics"
+        },
+        {
+          "label": "Water ritual training",
+          "url": "https://wiki.cavesofqud.com/wiki/Eschelstadt_II"
+        },
+        {
+          "label": "Artifact donation",
+          "url": "https://wiki.cavesofqud.com/wiki/Sacred_well"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "best-mods",
       "title": "Best Mods",
-      "summary": "The best mods expand Qud without flattening its mystery.",
+      "summary": "My first pick for clearer exploration is Colored Map Pins. Choose Bulk Trader Services! if repeated shop actions bother you more. For roleplay, Species Manager has a separate choice that can affect game mechanics.",
       "stats": [
-        "UI helpers",
-        "Content mods",
-        "Balance",
-        "Compatibility",
-        "Load order"
+        "Exploration",
+        "Trade shortcuts",
+        "Roleplay and balance"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>The best mods expand Qud without flattening its mystery.</p>"
+          "h": "For an explorer with crowded maps",
+          "body": "<p>Choose Colored Map Pins if you already use journal locations but struggle to tell categories apart. Compare two highlighted destinations against their journal categories. Skip it if you rarely mark locations. The change is to the display of active notes.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "UI helpers",
-            "Content mods",
-            "Balance",
-            "Compatibility",
-            "Load order"
-          ]
+          "h": "For a trader who wants fewer clicks",
+          "body": "<p>Bulk Trader Services! groups repair and recharge work at merchants who already offer those services. Try the context menu with one damaged item before processing a full inventory. I would pick it over a wider automation bundle if those are the only two tasks slowing you down.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "For a character with a different identity",
+          "body": "<p>Species Manager separates the species used in dialogue from the one used by game mechanics. The author describes opening its menu with the <code>species</code> wish. For a cosmetic change, edit only the display choice. Changing technical species can affect who shares a morphogenetic weapon’s stun risk.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Build the collection one choice at a time",
+          "body": "<p>Write down the one change you expect from each addition. Check the author’s requirements and update notes, then try that feature with a new character before combining mods. Check the main-menu mod manager for loading errors. If two changes work separately but fail together, keep the more important one while investigating.</p>"
         }
       ],
       "related": [
         {
-          "label": "UI helpers",
-          "href": "/mods/"
+          "label": "UI Mods",
+          "href": "/mods/ui-mods"
         },
         {
-          "label": "Content mods",
-          "href": "/mods/"
+          "label": "QoL Mods",
+          "href": "/mods/qol-mods"
         },
         {
-          "label": "Balance",
-          "href": "/mods/"
+          "label": "Mod Installation Guide",
+          "href": "/mods/installation-guide"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Editorial recommendations based on Workshop listings for desktop players. No claim of compatibility with a particular patch or combination.",
+      "references": [
+        {
+          "label": "Colored Map Pins — active map categories",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2299706205"
+        },
+        {
+          "label": "Bulk Trader Services! — service restrictions and trade menu",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3424547553"
+        },
+        {
+          "label": "Species Manager — display species and technical effects",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3657873392"
+        },
+        {
+          "label": "Mod manager and load errors",
+          "url": "https://wiki.cavesofqud.com/wiki/Modding%3AOverview"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "ui-mods",
       "title": "UI Mods",
-      "summary": "UI mods should clarify dense information without erasing uncertainty.",
+      "summary": "If all your highlighted destinations blend together, test Colored Map Pins first. If your problem is remembering where you met a legendary creature, a different color alone will not record that encounter.",
       "stats": [
-        "Readability",
-        "Inventory",
-        "Map tools",
-        "Accessibility",
-        "Version checks"
+        "Category priority",
+        "Journal legend",
+        "Check stale map highlights"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>UI mods should clarify dense information without erasing uncertainty.</p>"
+          "h": "Read the map through the journal",
+          "body": "<p>Colored Map Pins assigns colors according to the highest-priority enabled note category in a cell. The journal’s location categories provide the matching key. When two notes share a tile, check both entries before deciding one has gone missing.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Readability",
-            "Inventory",
-            "Map tools",
-            "Accessibility",
-            "Version checks"
-          ]
+          "h": "Try a visibility test",
+          "body": "<p>Choose a cell with two relevant categories. Disable the one currently setting the color and check the remaining highlight. Re-enable it and see whether you can still pick out the location at your normal viewing distance. The author also describes slower blinking. If colors are hard to distinguish, use the journal labels to confirm your destination.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "After loading a save",
+          "body": "<p>The author flags a possible display issue when saving or loading on the world map. Try leaving the map and opening it again to trigger a refresh. Compare the journal with the refreshed display before editing your notes.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "What about QudUX?",
+          "body": "<p>Its description includes recording legendary creatures and their factions in the journal. The same page warns that the mod is out of date. I would keep it out of a long-running save unless you can confirm support for your exact build. Test new interfaces on a separate character first.</p>"
         }
       ],
       "related": [
         {
-          "label": "Readability",
-          "href": "/mods/"
+          "label": "QoL Mods",
+          "href": "/mods/qol-mods"
         },
         {
-          "label": "Inventory",
-          "href": "/mods/"
-        },
-        {
-          "label": "Map tools",
-          "href": "/mods/"
+          "label": "Mod Installation Guide",
+          "href": "/mods/installation-guide"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Desktop interface features described by Workshop authors. The visibility exercise is a suggested test, with no compatibility guarantee.",
+      "references": [
+        {
+          "label": "Colored Map Pins — note priority, journal colors and refresh caveat",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2299706205"
+        },
+        {
+          "label": "QudUX — legendary markers and author warning",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=1804499742"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "qol-mods",
       "title": "QoL Mods",
-      "summary": "QoL mods reduce friction while preserving the strange teeth of Qud.",
+      "summary": "For repeated repairs, start with Bulk Trader Services! For unloading loot or consolidating merchant inventories, compare M32’s QoL. The second choice also changes what happens as you move.",
       "stats": [
-        "Automation",
-        "Information",
-        "Inventory",
-        "Travel",
-        "Compatibility"
+        "Bulk repair and recharge",
+        "Zone trading",
+        "Configurable automatic pickup"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>QoL mods reduce friction while preserving the strange teeth of Qud.</p>"
+          "h": "A pack full of rusted items",
+          "body": "<p>Bulk Trader Services! adds group repair and recharge commands to the trading screen. The trader has to offer the corresponding service. If the command is missing, check that trader’s individual options before reinstalling. The author includes equipped items and items inside containers, so leave confirmation prompts enabled until you know what is included.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Automation",
-            "Information",
-            "Inventory",
-            "Travel",
-            "Compatibility"
-          ]
+          "h": "Before selling a pile of weapons",
+          "body": "<p>M32’s QoL lists Shift+U for unloading ammunition and ejecting cells from unequipped gear. Try it with one spare loaded weapon and one equipped weapon. Close other menus first. Check that the spare was emptied and the equipped weapon stayed loaded.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "When walking should leave loot alone",
+          "body": "<p>The same bundle can collect items on your tile and nearby tiles as you move. Test it on a disposable character with something you want to leave behind. Review its pickup filters if it collects that item. If all you needed was bulk repair, that extra behavior may be a reason to choose the narrower option.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Check the shortcut in the right context",
+          "body": "<p>Bulk Trader Services! puts its actions in the trade interface. M32’s zone trade shortcut, listed as Shift+T, starts outside menus and combines friendly merchants in the zone. If another mod uses the same keys, test separately before combining them.</p>"
         }
       ],
       "related": [
         {
-          "label": "Automation",
-          "href": "/mods/"
+          "label": "Mod Installation Guide",
+          "href": "/mods/installation-guide"
         },
         {
-          "label": "Information",
-          "href": "/mods/"
-        },
-        {
-          "label": "Inventory",
-          "href": "/mods/"
+          "label": "UI Mods",
+          "href": "/mods/ui-mods"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Desktop Workshop author descriptions. Shortcuts are listed defaults. Compatibility and key conflicts depend on your installation.",
+      "references": [
+        {
+          "label": "Bulk Trader Services! — included equipment, confirmations and hotkeys",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3424547553"
+        },
+        {
+          "label": "M32’s QoL — trade, pickup filters and unloading",
+          "url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3700210376"
+        }
       ]
     },
     {
       "category": "mods",
       "id": "installation-guide",
       "title": "Mod Installation Guide",
-      "summary": "Modding Qud works best with version discipline and tested saves.",
+      "summary": "Install one copy through the route you use to launch Qud. If a Workshop subscription disappears when you start the executable directly, try launching through Steam before changing files.",
       "stats": [
-        "Finding mods",
-        "Install location",
-        "Compatibility",
-        "Backups",
-        "Troubleshooting"
+        "Workshop through Steam",
+        "One folder per manual mod",
+        "Separate load and runtime errors"
       ],
       "sections": [
         {
-          "h": "Introduction",
-          "body": "<p>Modding Qud works best with version discipline and tested saves.</p>"
+          "h": "Steam Workshop route",
+          "body": "<p>Sign in to the account you use to play. Open the Workshop item, check its stated requirements and select Subscribe. Let the Steam desktop client download the files. Start Qud through Steam and check the mod in the main menu’s mod manager.</p>"
         },
         {
-          "h": "Overview",
-          "list": [
-            "Finding mods",
-            "Install location",
-            "Compatibility",
-            "Backups",
-            "Troubleshooting"
-          ]
+          "h": "Manual route",
+          "body": "<p>Launch the game successfully once to create its user data. For a normal Windows account, look under your user folder in <code>AppData/LocalLow/Freehold Games/CavesOfQud</code>. On Linux, start from your home folder and look under <code>.config/unity3d/Freehold Games/CavesOfQud</code>.</p><p>Extract the archive into the Mods directory there. Keep each mod’s files in a separate subfolder. For example, use <code>Mods/MapHelper/</code> and <code>Mods/TradeHelper/</code> for two hypothetical downloads. Keep a separate backup of your saves before testing.</p>"
         },
         {
-          "h": "Strategy",
-          "body": "<p>Read this entry as a decision map rather than a fixed script. Caves of Qud is procedural, and the correct answer depends on your route, faction state, available tools and how many exits you still have.</p>"
+          "h": "Run one recognizable test",
+          "body": "<p>Start a disposable character with the mod and its stated requirements. For a map change, open the same location with and without the mod. If it works, add the rest of your collection one at a time and repeat the test. Follow any order specified by the author.</p>"
         },
         {
-          "h": "Synergies",
-          "list": [
-            "Escape options",
-            "Faction reputation",
-            "Relevant skills",
-            "Equipment support",
-            "Information tools"
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "body": "<p>The common failure is overconfidence: assuming a good build, item or route removes the need to scout. It does not. Qud keeps receipts.</p>"
-        },
-        {
-          "h": "FAQ",
-          "list": [
-            "Is this beginner friendly? Usually, if you understand the risk before committing.",
-            "Does this change between versions? Exact numbers can, so check source notes for fragile details.",
-            "What should I read next? Follow the related archive links below."
-          ]
+          "h": "Where to look when it fails",
+          "body": "<p>For errors during loading, select the mod in the main-menu manager and inspect the build log. If the game loads but a specific action fails, check the player log. Record the game version, enabled mods and the action that triggers the failure before reporting it.</p>"
         }
       ],
       "related": [
         {
-          "label": "Finding mods",
-          "href": "/mods/"
+          "label": "Best Mods",
+          "href": "/mods/best-mods"
         },
         {
-          "label": "Install location",
-          "href": "/mods/"
-        },
-        {
-          "label": "Compatibility",
-          "href": "/mods/"
+          "label": "UI Mods",
+          "href": "/mods/ui-mods"
         }
       ],
       "sources": [
         "officialWiki",
         "officialSite"
+      ],
+      "lastUpdated": "2026-12-21",
+      "scope": "Desktop Steam Workshop and manual Windows or Linux installations. Sandboxed clients may use another account’s directory. Folder examples are illustrative.",
+      "references": [
+        {
+          "label": "Workshop, manual directories and archive layout",
+          "url": "https://wiki.cavesofqud.com/wiki/Modding%3AInstalling_a_mod"
+        },
+        {
+          "label": "Mod manager, build log and player log",
+          "url": "https://wiki.cavesofqud.com/wiki/Modding%3AOverview"
+        }
       ]
     },
     {

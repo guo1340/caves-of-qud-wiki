@@ -200,13 +200,13 @@
       "title": "Best Skills",
       "sub": "Skills",
       "href": "/skills/best-skills/",
-      "tags": "The best skills expand your decisions without draining points from your core plan. Survival skills Weapon skills Tinkering Persuasion Wayfaring Survival skills Weapon skills Tinkering"
+      "tags": "My first pick for a character with 17 Agility facing shooters is Acrobatics. For an overland explorer I would start with Wayfaring. Let your next trip break a tie. Acrobatics for incoming fire Wayfaring for long journeys Tinkering for salvage Best early defense against missiles Best pick for a long crossing Best weapon skill for a steady shot Best return from a bag of scrap"
     },
     {
       "title": "Skill Progression",
       "sub": "Skills",
       "href": "/skills/skill-progression/",
-      "tags": "Skill order should follow your build problems, not a universal checklist. Early defense Economy skills Travel skills Damage upgrades Late-game utility Early defense Economy skills Travel skills"
+      "tags": "Buy a way to survive your next fight, then save toward the first skill your weapon actually needs. Check your permanent attributes before setting a point target. Points depend on Intelligence Check the starting skill Ritual teachers vary Estimate your next level Plan a two-purchase opening Choose what to save for When a purchase stays locked"
     },
     {
       "title": "Tinkering",
@@ -218,7 +218,7 @@
       "title": "Persuasion",
       "sub": "Skills",
       "href": "/skills/persuasion/",
-      "tags": "Persuasion can turn Qud from a combat map into a social machine. Proselytize Berate Merchant value Companions Faction play Proselytize Berate Merchant value"
+      "tags": "Spend on Persuasion for the interaction you want. Facing a crowd, bargaining with a trader and recruiting a follower use different skills, even when all three depend on Ego. Entry costs 100 SP 17 Ego for the tree 23 Ego to buy Proselytize One threat or a crowd? Spend the next 150 SP at 19 Ego Recruit without assuming success Keep a follower or look for another?"
     },
     {
       "title": "Long Blades",
@@ -242,25 +242,25 @@
       "title": "Implant Slots",
       "sub": "Cybernetics",
       "href": "/cybernetics/implant-slots/",
-      "tags": "Slots are the hidden budget behind every serious True Kin plan. Body slots Conflicts Credit wedges Removal risk Build planning Body slots Conflicts Credit wedges"
+      "tags": "Check two limits at the becoming nook. A free license point can pay for an optical scanner, but a second Face implant still needs another compatible slot. Match the body part Subtract installed costs Check removal consequences Why a one-point scanner may not fit Choose what you want to inspect Reserve a slot before committing When the problem really is capacity"
     },
     {
       "title": "True Kin Cybernetics",
       "sub": "Cybernetics",
       "href": "/cybernetics/true-kin-cybernetics/",
-      "tags": "Cybernetics make True Kin less random and more logistical than mutants. Starting implants Economy Compatibility Progression Late-game upgrades Starting implants Economy Compatibility"
+      "tags": "A starting implant gives a True Kin character an immediate ability and license tier 2. Declining it gives +1 Toughness and starts you at tier 0. Decide whether the first two credits are worth saving. One starting choice License tiers persist New implants come from the world Pick a first ability What changes after character creation Budget the next tier before buying wedges Remove or expand?"
     },
     {
       "title": "Implant Farming",
       "sub": "Cybernetics",
       "href": "/cybernetics/implant-farming/",
-      "tags": "Finding good implants is exploration, trade and danger management. Ruins Vendors Credit wedges Risk routes Inventory planning Ruins Vendors Credit wedges"
+      "tags": "For a first implant hunt, try the Rusted Archway. For repeated chances at a particular implant, check restocking merchants. For license credits alone, use historic site rewards. Racks near nooks Restocking merchants Separate credit rewards Start with a rack and a way to install Where to check again A second stop after Golgotha When a site is worth the descent"
     },
     {
       "title": "Motorized Treads",
       "sub": "Cybernetics",
       "href": "/cybernetics/motorized-treads/",
-      "tags": "Motorized treads change positioning, travel and escape math. Movement speed Slot cost Build fit Combat value Weaknesses Movement speed Slot cost Build fit"
+      "tags": "Choose motorized treads if you want sustained movement enough to give up shoes and four license points permanently. A longer Charge is a different goal with a cheaper option. True Kin Feet implant +150 movement speed No ordinary uninstall How much mobility do you gain? What happens to boots? What the saves cover A cheaper choice for a charger"
     },
     {
       "title": "Reputation Guide",
@@ -284,7 +284,7 @@
       "title": "Barathrumites",
       "sub": "Factions",
       "href": "/factions/barathrumites/",
-      "tags": "The Barathrumites are central to the main quest and the machinery of survival. Grit Gate Quests Rewards Lore Alliances Grit Gate Quests Rewards"
+      "tags": "For your first visit to the Barathrumites, look for the communications panel. You can advance the story before you have access to the main rooms of Grit Gate. Led by Barathrum the Old Main enclave below Grit Gate Waydroid quest unlocks the atrium Which invitation do you have? Get to the right entrance Unlock the main atrium What can that reputation buy?"
     },
     {
       "title": "Putus Templar",
@@ -338,19 +338,19 @@
       "title": "Best Weapons",
       "sub": "Items",
       "href": "/items/best-weapons/",
-      "tags": "The best weapon is the one your build can support under pressure. Penetration Accuracy Ammo Skill support Enemy armor Penetration Accuracy Ammo"
+      "tags": "For an early long-blade user I would take iron over bronze at the same weight. For a shooter, count how many attacks the ammunition you actually carry can support. Iron vs bronze Arrows vs lead slugs Check accuracy before damage Choose a blade without changing skills When a short bow is enough Count carbine bursts before committing Diagnose weak results"
     },
     {
       "title": "Armor Guide",
       "sub": "Items",
       "href": "/items/armor-guide/",
-      "tags": "Armor is survival math: AV, DV, weight and what threats still bypass it. AV DV Weight Resistances Mobility AV DV Weight"
+      "tags": "Replacing leather armor with steel plate mail adds 2 armor value, costs 4 dodge value and adds 45 pounds. Check which part of the incoming attack you need to stop before making that trade. AV opposes penetration DV helps avoid hits Weight matters Read the two defenses separately Compare two unmodified body pieces What changes against shooters? Check resistance for a different threat"
     },
     {
       "title": "Artifacts",
       "sub": "Items",
       "href": "/items/artifacts/",
-      "tags": "Artifacts turn curiosity into power if you survive identifying them. Identification Tinkering Energy cells Risk Trade value Identification Tinkering Energy cells"
+      "tags": "A strange bundle of tubes might be a chair or a powered exoskeleton. Decide whether you can risk breaking it before examining it yourself. Identify before use Intelligence matters Some artifacts yield bits Read the clues without guessing the item Inspect it or pay for help? Check power after identification What to do with a spare"
     },
     {
       "title": "Injectors",
@@ -362,7 +362,7 @@
       "title": "Relics",
       "sub": "Items",
       "href": "/items/relics/",
-      "tags": "Relics are story-bearing power sources with build-defining consequences. Generation Stats Lore Locations Build fit Generation Stats Lore"
+      "tags": "Follow the story of where a sultan lost a relic. Once you find it, check whether its powers need a cell, whether you can use it repeatedly and what equipment it would replace. Generated history Historic sites Some powers require charge Find your first lead Lost in life or kept until death? Check the power before retiring your weapon If the reward is a book"
     },
     {
       "title": "Chrome Pyramids",
@@ -374,73 +374,73 @@
       "title": "Slumberlings",
       "sub": "Creatures",
       "href": "/creatures/slumberlings/",
-      "tags": "Slumberlings are a beginner lesson in not waking the wrong problem. Sleep state Melee danger Avoidance Loot temptation Escape Sleep state Melee danger Avoidance"
+      "tags": "Leave a sleeping slumberling alone and check what else might hit it. If it wakes, the gap between you matters because it can charge into a melee attack. Bears faction Generally asleep on arrival Can fall asleep during combat Recognize the danger in an early area Passing a sleeper Count empty tiles, not just distance Why waiting beside it is risky"
     },
     {
       "title": "Goatfolk Creatures",
       "sub": "Creatures",
       "href": "/creatures/goatfolk/",
-      "tags": "Goatfolk can be a faction problem, a jungle problem or a build check. Threats Reputation Terrain Loot Weaknesses Threats Reputation Terrain"
+      "tags": "When goatfolk appear in the jungle, look for a sower before you decide where to stand. A screen of leaves may hide the thrower while still letting an explosive seed through. Jungle villages Shaman-led groups Explosive seeds Read the whole group Check whether the encounter needs a fight Pick cover that stops a throw When closing the gap makes sense"
     },
     {
       "title": "Snapjaws",
       "sub": "Creatures",
       "href": "/creatures/snapjaws/",
-      "tags": "Snapjaws are early pressure, loot sources and a reminder that groups matter. Early combat Equipment Numbers Kiting Loot Early combat Equipment Numbers"
+      "tags": "Identify the ranged snapjaws before chasing a scavenger. A narrow entrance can keep a pack from surrounding you, but walking through it may put you beside a shotgunner. Scavengers can swarm Hunters use bows Shotgunners carry pump shotguns Check what is behind the first scavenger Choose which side of a door to hold A worked retreat Before stopping for equipment"
     },
     {
       "title": "Madpoles",
       "sub": "Creatures",
       "href": "/creatures/madpoles/",
-      "tags": "Madpoles are proof that water can be more dangerous than thirst. Water threat Dismemberment Avoidance Ranged answers Panic prevention Water threat Dismemberment Avoidance"
+      "tags": "Check the river for madpoles before stepping in. A bite can hold you in place, and blood can turn the next few turns into a series of dismemberment attempts. Fish faction Agility to avoid a latch Strength to break free Check the bank and your standing Two different saves Why blood changes the crossing Choose a different crossing or fight from shore"
     },
     {
       "title": "History of Qud",
       "sub": "Lore",
       "href": "/lore/history-of-qud/",
-      "tags": "Qud is layered with civilizations, sultans, machines and histories that refuse to stay buried. Historic sites Sultans Ruins Religions Artifacts Historic sites Sultans Ruins"
+      "tags": "Start with three questions when reading Qud’s ruins. Who built the technology? Which ruler’s life does the inscription describe? Why do people still tell stories about the Gyre? Eaters and their technology The Sultanate Resheph and the Gyre What the Eaters left behind How a personal history shapes the map Why Resheph matters Compare the accounts yourself"
     },
     {
       "title": "Sultan History",
       "sub": "Lore",
       "href": "/lore/sultan-history/",
-      "tags": "Sultan histories are procedural scripture, archaeology and treasure map in one. Historic sites Relics Narrative fragments Procedural records Exploration Historic sites Relics Narrative fragments"
+      "tags": "Use the first two statues around Joppa to separate fixed history from this world’s clues. One tells you about Resheph. The other can give you a destination. Six rulers Five generated histories Inspect engraved and painted items Begin with the right statue Sort the journal by ruler Extract a lead from a story Verify the clue on arrival"
     },
     {
       "title": "Religious Groups",
       "sub": "Lore",
       "href": "/lore/religious-groups/",
-      "tags": "Religion in Qud is practical, strange and tied to real power. Mechanimists Pilgrimage Ritual Temples Faction ties Mechanimists Pilgrimage Ritual"
+      "tags": "The Six Day Stilt is a place to meet Mechanimists and learn their beliefs. A shrine pointing to a sultan’s historic site can lead you into a hostile cult instead. Check whose story you are following. Mechanimist pilgrimage Six Argent Fathers Five generated sultan cults Follow the pilgrim route Why Resheph appears in two stories Read a cult name as a warning Choose an offering"
     },
     {
       "title": "Important NPCs",
       "sub": "Lore",
       "href": "/lore/important-npcs/",
-      "tags": "Important NPCs often carry quests, secrets and the machinery of larger stories. Quest hubs Water rituals Faction value Lore Rewards Quest hubs Water rituals Faction value"
+      "tags": "Bring unknown technology, books and the stamped disk to different people. On the Joppa route, start with Argyve for story progress and reserve books for the librarian at the Six Day Stilt. Argyve in Joppa Sheba for books Eschelstadt II for training Argyve for the signal Mafeo for supplies at Grit Gate Sheba Hagadias for books Eschelstadt II for followers"
     },
     {
       "title": "Best Mods",
       "sub": "Mods",
       "href": "/mods/best-mods/",
-      "tags": "The best mods expand Qud without flattening its mystery. UI helpers Content mods Balance Compatibility Load order UI helpers Content mods Balance"
+      "tags": "My first pick for clearer exploration is Colored Map Pins. Choose Bulk Trader Services! if repeated shop actions bother you more. For roleplay, Species Manager has a separate choice that can affect game mechanics. Exploration Trade shortcuts Roleplay and balance For an explorer with crowded maps For a trader who wants fewer clicks For a character with a different identity Build the collection one choice at a time"
     },
     {
       "title": "UI Mods",
       "sub": "Mods",
       "href": "/mods/ui-mods/",
-      "tags": "UI mods should clarify dense information without erasing uncertainty. Readability Inventory Map tools Accessibility Version checks Readability Inventory Map tools"
+      "tags": "If all your highlighted destinations blend together, test Colored Map Pins first. If your problem is remembering where you met a legendary creature, a different color alone will not record that encounter. Category priority Journal legend Check stale map highlights Read the map through the journal Try a visibility test After loading a save What about QudUX?"
     },
     {
       "title": "QoL Mods",
       "sub": "Mods",
       "href": "/mods/qol-mods/",
-      "tags": "QoL mods reduce friction while preserving the strange teeth of Qud. Automation Information Inventory Travel Compatibility Automation Information Inventory"
+      "tags": "For repeated repairs, start with Bulk Trader Services! For unloading loot or consolidating merchant inventories, compare M32’s QoL. The second choice also changes what happens as you move. Bulk repair and recharge Zone trading Configurable automatic pickup A pack full of rusted items Before selling a pile of weapons When walking should leave loot alone Check the shortcut in the right context"
     },
     {
       "title": "Mod Installation Guide",
       "sub": "Mods",
       "href": "/mods/installation-guide/",
-      "tags": "Modding Qud works best with version discipline and tested saves. Finding mods Install location Compatibility Backups Troubleshooting Finding mods Install location Compatibility"
+      "tags": "Install one copy through the route you use to launch Qud. If a Workshop subscription disappears when you start the executable directly, try launching through Steam before changing files. Workshop through Steam One folder per manual mod Separate load and runtime errors Steam Workshop route Manual route Run one recognizable test Where to look when it fails"
     },
     {
       "title": "Patch Notes for Diaspora and Autoexplore",

@@ -8,40 +8,56 @@
       "category": "beginner-guide",
       "id": "beginner-guide",
       "title": "Beginner Guide",
-      "summary": "Start in Joppa, find a merchant and choose a first errand. Practice looking at creatures and decide what you can spend before you head out.",
+      "summary": "Shop in Joppa, choose between Argyve and Mehmet, then plan a trip to Red Rock with enough water to turn back. Includes the watervine quest handoff.",
       "stats": [
-        "Roleplay has settlement checkpoints",
-        "Look at a villager first",
+        "Roleplay saves at settlements",
         "Tam sells equipment",
-        "Mehmet offers optional work",
-        "Save fresh water for the return"
+        "Ask Mehmet before hunting",
+        "Red Rock is two parasangs north",
+        "Bring the corpse to Elder Irudad"
       ],
       "sections": [
         {
-          "h": "Choose what happens when you die",
-          "body": "<p>Pick <strong>Roleplay</strong> if you want checkpoints at settlements. Classic has permadeath. For a first attempt, try a preset character and choose Joppa. The village has a fixed layout, so you can find your way around again with a different character.</p><p>Try your controls on a villager. Use <strong>Look</strong> from the interaction menu or press L with the default keyboard bindings. Find the attitude, equipment and rough difficulty compared with you. Try the same check on the first unfamiliar creature outside.</p>"
+          "h": "Set up a short practice trip",
+          "body": "<p>Pick <strong>Roleplay</strong> for checkpoints at settlements, or Classic for permadeath. Try a preset and choose Joppa if you want a familiar starting layout on repeat attempts. This route assumes you start in the village.</p><p>Before leaving, use <strong>Look</strong> on a villager. Press L with the default keyboard controls or choose Look from the interaction menu. Find their attitude, worn equipment and approximate difficulty relative to you. Repeat the check before approaching unfamiliar creatures.</p>"
         },
         {
-          "h": "Find supplies and set a spending limit",
-          "body": "<p>Visit Tam for basic equipment. Check Nima Ruda for medical supplies such as bandages. Look at how much fresh water you have before agreeing to a trade. It pays for purchases and keeps you alive.</p><p>For example, with 23 drams and a personal reserve of 18, you can spend 5. If the trade would cost 7, you would leave with 16. Trim the purchase by at least 2 drams. Pick your own <a href=\"/beginner-guide/water-economy/\">return reserve</a> for the trip ahead.</p>"
+          "h": "Decide what to buy before paying Tam",
+          "body": "<p>Visit Tam for equipment and check Nima Ruda for bandages. Both shopping and drinking draw on your fresh water. Decide on a <a href=\"/beginner-guide/water-economy/\">travel reserve</a> before you agree to a price.</p><p>Suppose you have 23 drams and want 18 left when you leave town. That gives you 5 drams to spend. A purchase costing 7 would leave you with 16. Take at least 2 drams off the bill. At exactly 5 you have met your reserve but left no extra margin. If the trip is unfamiliar, consider keeping the full 23.</p>"
         },
         {
-          "h": "Choose one errand",
-          "body": "<p><strong>Have a spare artifact?</strong> Talk to Argyve about a knickknack. An artifact that requires identification can qualify, including some starting items. See what he will accept before you leave town. Keep any item you need for your own escape.</p><p><strong>Want to practice travel?</strong> Ask Mehmet for work. His optional watervine quest points to Red Rock, two parasangs north. Your first outing can end as soon as you locate the place. When you do tackle the quest, bring a girshling corpse to Elder Irudad.</p>"
+          "h": "Choose an errand before leaving Joppa",
+          "body": "<p><strong>Staying in town?</strong> Ask Argyve about a knickknack. Some starting items qualify because they are artifacts that require identification. Check his offer before going out to find another one. If the only eligible item is part of your escape plan, keep it for now. This errand opens a path into the main story.</p><p><strong>Heading to Red Rock?</strong> Ask Mehmet for work first. His watervine quest is optional. Accept it before collecting a girshling corpse. One collected before you took the job will not count.</p>"
         },
         {
-          "h": "Practice getting back",
-          "body": "<p>Before entering a fight, look back at the way you came. If a creature is hostile and you lack a clear route around it, turn back while you have room. Even on the surface, nearby hostiles can prevent you from going up to the world map.</p><p>Once back in town, compare your remaining water with the reserve you picked. If the trip used more than you expected, shorten the next outing. The <a href=\"/maps/joppa/\">Joppa guide</a> covers the rest of Argyve’s errands when you are ready.</p>"
+          "h": "Scout the route before descending",
+          "body": "<p>Red Rock lies two parasangs north of Joppa. Each step north on the world map covers one parasang. For a scouting trip, find the destination and turn back. Going there and back along the same line takes four map steps if uninterrupted. That distance alone tells you nothing about the water you will have left.</p><p>When you are ready to finish the quest, descend at Red Rock and collect a girshling corpse. Bring it back to <strong>Elder Irudad</strong> in Joppa. If you cannot find a body, check how you killed the creature. Fire and Light Manipulation can leave ash instead.</p>"
+        },
+        {
+          "h": "If the map will not open on the way home",
+          "body": "<p>Return to the surface and get clear of nearby hostiles before trying Move Up. If you became lost during travel, you also need to regain your bearings. Try talking to a humanoid you can approach safely, or explore adjoining zones for a chance to recover.</p><p>Once back in <a href=\"/maps/joppa/\">Joppa</a>, compare your remaining water with what you carried out. If scouting used most of it, plan a shorter outing or carry more before attempting the descent.</p>"
         }
       ],
       "related": [
+        {
+          "label": "Plan a water reserve",
+          "href": "/beginner-guide/water-economy"
+        },
+        {
+          "label": "Troubleshoot travel",
+          "href": "/beginner-guide/beginner-mistakes"
+        },
         {
           "label": "Read a melee exchange",
           "href": "/beginner-guide/combat-basics"
         },
         {
-          "label": "Plan a water reserve",
-          "href": "/beginner-guide/water-economy"
+          "label": "Check faction reactions",
+          "href": "/beginner-guide/reputation-basics"
+        },
+        {
+          "label": "Build a Marauder",
+          "href": "/beginner-guide/starting-builds"
         }
       ],
       "sources": [
@@ -50,8 +66,8 @@
         "community",
         "steam"
       ],
-      "lastUpdated": "2026-12-17",
-      "scope": "Unmodded PC game, Joppa start. The village reference covers 2.0.208.21. Includes a minor quest spoiler. The water reserve is an example.",
+      "lastUpdated": "2026-12-24",
+      "scope": "Unmodded PC game with a Joppa start. The Joppa reference covers 2.0.208.21. Quest spoilers below. The spending limit is a personal example.",
       "references": [
         {
           "label": "Freehold Games · modes and presets",
@@ -82,10 +98,15 @@
           "url": "https://wiki.cavesofqud.com/wiki/What%27s_Eating_the_Watervine%3F"
         },
         {
+          "label": "Red Rock · location and descent",
+          "url": "https://wiki.cavesofqud.com/wiki/Red_Rock"
+        },
+        {
           "label": "World map · travel restrictions",
           "url": "https://wiki.cavesofqud.com/wiki/World_map"
         }
-      ]
+      ],
+      "heading": "Your first trip from Joppa to Red Rock"
     },
     {
       "category": "beginner-guide",

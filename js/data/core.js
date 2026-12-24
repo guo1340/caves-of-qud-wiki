@@ -40,9 +40,9 @@
       "id": "beginner-guide",
       "title": "Beginner Guide",
       "icon": "compass",
-      "summary": "Choose a starting build and a first errand in Joppa. Learn how to budget water, check faction reactions and decide when to leave a fight.",
-      "lastUpdated": "2026-12-18",
-      "scope": "Base game on PC, Joppa start. The wiki covers Joppa in 2.0.208.21 and ordinary melee in 2.0.201.49. Check faction reactions in your run.",
+      "summary": "Choose a guide for your current problem, from building a character to reading a missed attack or figuring out why a stranger turned hostile.",
+      "lastUpdated": "2026-12-24",
+      "scope": "Unmodded PC game. The melee example covers ordinary weapon damage. The wiki documents these combat rules for 2.0.201.49. Check the actual creature in your run.",
       "references": [
         {
           "url": "https://wiki.cavesofqud.com/wiki/Joppa",
@@ -61,10 +61,23 @@
           "label": "Melee combat · hits and penetration"
         },
         {
-          "url": "https://wiki.cavesofqud.com/wiki/Fresh_water",
-          "label": "Fresh water · trade and thirst"
+          "url": "https://wiki.cavesofqud.com/wiki/Marauder",
+          "label": "Marauder · calling and starting axe"
+        },
+        {
+          "url": "https://wiki.cavesofqud.com/wiki/Water",
+          "label": "Water · trade and thirst"
         }
-      ]
+      ],
+      "heading": "Beginner guides by task",
+      "cardNotes": {
+        "beginner-guide": "I just arrived in Joppa. Who offers work, and what should I bring back from Red Rock?",
+        "starting-builds": "I’m at character creation. Show me how to spend points on a Marauder who uses an axe.",
+        "water-economy": "I want to buy gear. How much water can I spend while keeping a travel reserve?",
+        "combat-basics": "I landed a hit and dealt no weapon damage. Where do I check penetration?",
+        "reputation-basics": "A stranger attacked before I could talk. How do faction standing and holy places change the reaction?",
+        "beginner-mistakes": "I picked something up and now I can’t move. Is that the same problem as being unable to enter the world map?"
+      }
     },
     {
       "id": "mutations",

@@ -42,13 +42,13 @@
     let keywords = ['Caves of Qud wiki', 'Caves of Qud guide'];
     let ogType = 'website';
     if (info.kind === 'category') {
-      title = info.category.title + ' | ' + S.titleSuffix;
+      title = (info.category.heading || info.category.title) + ' | ' + S.titleSuffix;
       description = info.category.references ? info.category.summary : clip(info.category.summary + ' Caves of Qud archive pages with strategy, FAQ and related links.');
       keywords = ['Caves of Qud ' + info.category.title.toLowerCase(), 'Caves of Qud wiki', 'Caves of Qud guide'];
     } else if (info.kind === 'detail') {
-      title = info.page.title + ' | ' + S.titleSuffix;
+      title = (info.page.heading || info.page.title) + ' | ' + S.titleSuffix;
       description = clip(info.page.summary);
-      keywords = ['Caves of Qud ' + info.page.title.toLowerCase(), 'Caves of Qud ' + info.category.title.toLowerCase(), 'Caves of Qud wiki'];
+      keywords = ['Caves of Qud ' + (info.page.heading || info.page.title).toLowerCase(), 'Caves of Qud ' + info.category.title.toLowerCase(), 'Caves of Qud wiki'];
       ogType = 'article';
     } else if (info.kind === 'info') {
       title = info.page.title + ' | ' + S.titleSuffix;
@@ -78,7 +78,7 @@
       return {
         '@context': 'https://schema.org',
         '@type': 'Article',
-        headline: info.page.title,
+        headline: info.page.heading || info.page.title,
         description: seo.description,
         image: seo.ogImage,
         url: seo.canonical,

@@ -5,10 +5,10 @@
   Object.assign(root.WikiData, {
   "searchIndex": [
     {
-      "title": "Beginner Guide",
+      "title": "Beginner guides by task",
       "sub": "Category",
       "href": "/beginner-guide/",
-      "tags": "Choose a starting build and a first errand in Joppa. Learn how to budget water, check faction reactions and decide when to leave a fight."
+      "tags": "Choose a guide for your current problem, from building a character to reading a missed attack or figuring out why a stranger turned hostile. combat reputation water beginner guide"
     },
     {
       "title": "Mutations",
@@ -83,10 +83,10 @@
       "tags": "Choose the setup guide for Diaspora or the patch guide for changes to autoexplore."
     },
     {
-      "title": "Beginner Guide",
+      "title": "Your first trip from Joppa to Red Rock",
       "sub": "Beginner Guide",
       "href": "/beginner-guide/beginner-guide/",
-      "tags": "Start in Joppa, find a merchant and choose a first errand. Practice looking at creatures and decide what you can spend before you head out. Roleplay has settlement checkpoints Look at a villager first Tam sells equipment Mehmet offers optional work Save fresh water for the return Choose what happens when you die Find supplies and set a spending limit Choose one errand Practice getting back"
+      "tags": "Shop in Joppa, choose between Argyve and Mehmet, then plan a trip to Red Rock with enough water to turn back. Includes the watervine quest handoff. Roleplay saves at settlements Tam sells equipment Ask Mehmet before hunting Red Rock is two parasangs north Bring the corpse to Elder Irudad Set up a short practice trip Decide what to buy before paying Tam Choose an errand before leaving Joppa Scout the route before descending If the map will not open on the way home watervine girshling Nima Ruda"
     },
     {
       "title": "Starting Builds",

@@ -138,6 +138,7 @@
       '/mutations/mutation-combos': 'Check the edges of the teleport area. You may land well beyond the room you scouted.',
       '/': 'Check the drams left after a trade before you head out of Joppa.',
       '/beginner-guide': 'Look at a creature before closing the distance. Check its attitude and difficulty.',
+      '/beginner-guide/beginner-guide': 'For the watervine errand, ask Mehmet for work and bring your proof back to Elder Irudad.',
       '/beginner-guide/starting-builds': 'Check your final Strength after the Marauder bonus. The bonus costs no attribute points.'
     }[route()];
     const fact = fieldNote || D.facts[Math.floor(Math.random() * D.facts.length)];
@@ -194,16 +195,17 @@
     if (!c) return render404(id);
     const pages = pagesIn(id);
     const routeAdvice = (c.decisions || []).map(x => `<h2>${esc(x.heading)}</h2><p>${esc(x.body)}</p>`).join('');
-    const firstTrip = id === 'beginner-guide' ? `<h2>Who should you talk to first?</h2>
-      <p>In <a href="/maps/joppa/">Joppa</a>, ask Mehmet about the watervine for an optional quest. If you want to follow the main story, look for Argyve and ask about work.</p>
-      <p>Outside town, use Look before you approach a stranger. At zero faction reputation an aggressive creature can still attack. Even a normally neutral creature can turn hostile in a holy place. Check its attitude before trying a <a href="/factions/water-rituals/">water ritual</a>.</p>` : '';
-    main.innerHTML = `${adSlot('banner')}<section class="page"><h1>${esc(c.title)}</h1><div class="breadcrumb">Home / ${esc(c.title)}</div><p class="lead">${esc(c.summary)}</p>${firstTrip}${routeAdvice}<div class="cards">${pages.map((p) => `<a class="card" href="/${esc(p.category)}/${esc(p.id)}/"><h4>${esc(p.title)}</h4><p>${esc(c.cardNotes?.[p.id] || p.summary)}</p></a>`).join('')}</div>${c.references ? sourceNotes(c) : ''}</section>${adSlot('in-article')}`;
+    const firstTrip = id === 'beginner-guide' ? `<h2>Did the problem start before or after the first swing?</h2>
+      <p>Suppose your faction reputation is zero. A creature with a neutral demeanor may leave you alone on the road and attack in its faction’s holy place. An aggressive one can attack in either location. Use Look to check its attitude. If the trouble started before you swung, open <a href="/beginner-guide/reputation-basics/">Reputation Basics</a>.</p>
+      <p>If you chose to fight, read the result of one swing. A miss points you toward the hit roll. A hit that deals no ordinary weapon damage calls for a look at armor and penetration. Follow the two stages in <a href="/beginner-guide/combat-basics/">Combat Basics</a>.</p>
+      <h2>Choose your next step</h2>` : '';
+    main.innerHTML = `${adSlot('banner')}<section class="page"><h1>${esc(c.heading || c.title)}</h1><div class="breadcrumb">Home / ${esc(c.title)}</div><p class="lead">${esc(c.summary)}</p>${firstTrip}${routeAdvice}<div class="cards">${pages.map((p) => `<a class="card" href="/${esc(p.category)}/${esc(p.id)}/"><h4>${esc(p.heading || p.title)}</h4><p>${esc(c.cardNotes?.[p.id] || p.summary)}</p></a>`).join('')}</div>${c.references ? sourceNotes(c) : ''}</section>${adSlot('in-article')}`;
   }
   function renderDetail(cat, id) {
     const c = category(cat);
     const p = page(cat, id);
     if (!c || !p) return render404(cat + '/' + id);
-    main.innerHTML = `${adSlot('banner')}<article class="page article"><div class="breadcrumb"><a href="/${esc(c.id)}/">${esc(c.title)}</a> / ${esc(p.title)}</div><h1>${esc(p.title)}</h1><p class="lead">${esc(p.summary)}</p><div class="info-grid"><div>${sectionsHTML(p.sections)}${relatedBlock(p)}${sourceNotes(p)}</div><aside class="infobox"><div class="infobox-head">Quick Stats</div><dl>${p.stats.map((x, i) => `<dt>${String(i + 1).padStart(2, '0')}</dt><dd>${esc(x)}</dd>`).join('')}</dl></aside></div></article>${adSlot('in-article')}`;
+    main.innerHTML = `${adSlot('banner')}<article class="page article"><div class="breadcrumb"><a href="/${esc(c.id)}/">${esc(c.title)}</a> / ${esc(p.heading || p.title)}</div><h1>${esc(p.heading || p.title)}</h1><p class="lead">${esc(p.summary)}</p><div class="info-grid"><div>${sectionsHTML(p.sections)}${relatedBlock(p)}${sourceNotes(p)}</div><aside class="infobox"><div class="infobox-head">Quick Stats</div><dl>${p.stats.map((x, i) => `<dt>${String(i + 1).padStart(2, '0')}</dt><dd>${esc(x)}</dd>`).join('')}</dl></aside></div></article>${adSlot('in-article')}`;
   }
   function renderInfo(slug) {
     const p = D.infoPages[slug];
@@ -235,8 +237,8 @@
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
   const searchIndex = Array.isArray(D.searchIndex) ? D.searchIndex : [
-    ...D.categories.map((c) => ({ title: c.title, sub: 'Category', href: '/' + c.id + '/' })),
-    ...D.pages.map((p) => ({ title: p.title, sub: category(p.category).title, href: '/' + p.category + '/' + p.id + '/', tags: p.stats.join(' ') })),
+    ...D.categories.map((c) => ({ title: c.heading || c.title, sub: 'Category', href: '/' + c.id + '/' })),
+    ...D.pages.map((p) => ({ title: p.heading || p.title, sub: category(p.category).title, href: '/' + p.category + '/' + p.id + '/', tags: p.stats.join(' ') })),
     ...Object.entries(D.infoPages).map(([k, p]) => ({ title: p.title, sub: 'Site Info', href: '/' + k + '/' }))
   ];
   function runSearch(q) {

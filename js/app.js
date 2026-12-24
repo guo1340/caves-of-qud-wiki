@@ -133,6 +133,7 @@
   }
   function renderRightNav() {
     const fieldNote = {
+      '/updates/patch-notes': 'For a world map report, record thirst and water carried separately. Include your build and branch.',
       '/mutations/physical-mutations': 'Think back to the last action that left you exposed. Did you need a faster step or a faster reload?',
       '/mutations/mental-mutations': 'Before firing your last Lase charge, check whether you have another source of light.',
       '/mutations/mutation-combos': 'Check the edges of the teleport area. You may land well beyond the room you scouted.',

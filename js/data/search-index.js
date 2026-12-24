@@ -446,7 +446,7 @@
       "title": "Patch Notes for Diaspora and Autoexplore",
       "sub": "Updates",
       "href": "/updates/patch-notes/",
-      "tags": "Check Diaspora claw and thirst fixes in 213.23, compare Standard and Performance autoexplore in 211.55 and learn when digging starts. 213.23 211.55 211.50 Autoexplore Domination Digging"
+      "tags": "Match two world map thirst bugs to builds 213.21 and 213.23, check crab claw modes and compare autoexplore routes in 211.55 with digging rules in 211.50. 213.23 213.21 211.55 211.50 Autoexplore Domination Digging"
     },
     {
       "title": "How to Start Diaspora on Steam",

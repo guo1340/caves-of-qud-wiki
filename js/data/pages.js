@@ -4502,31 +4502,31 @@
       "category": "updates",
       "id": "patch-notes",
       "title": "Patch Notes for Diaspora and Autoexplore",
-      "summary": "Check Diaspora claw and thirst fixes in 213.23, compare Standard and Performance autoexplore in 211.55 and learn when digging starts.",
+      "summary": "Match two world map thirst bugs to builds 213.21 and 213.23, check crab claw modes and compare autoexplore routes in 211.55 with digging rules in 211.50.",
       "stats": [
         "213.23",
+        "213.21",
         "211.55",
         "211.50",
         "Autoexplore",
-        "Domination",
-        "Digging"
+        "Domination"
       ],
       "sections": [
         {
-          "h": "December 13, 2026 · 213.23 hotfix",
-          "body": "<p>Burrowing crab claws could behave like short blades even after you selected another mode. If that happened in your run, verify that you have 213.23 or a later build containing the fix before reworking your skill choices.</p><p>The same patch corrected unintended drinking on the world map. If you are troubleshooting water use, note your build and compare the amount carried before and after a short trip. For the expansion setup and earlier hotfixes, see <a href=\"/updates/recent-updates/\">Diaspora on Steam</a>.</p>"
+          "h": "December 2026 · Which thirst fix do you need?",
+          "body": "<p>Start with what changed during world map travel. A thirst reading that stays fixed and a character taking an unexpected sip point to different patch notes.</p><ul><li><strong>Thirst stayed the same.</strong> The Diaspora branch notes for 213.21 describe a fix for thirst failing to decrease on the world map.</li><li><strong>Water disappeared without a command.</strong> Build 213.23 fixed an occasional automatic sip on the world map. If you see this again, record the build and note whether you observed a sip before blaming a change in thirst alone.</li></ul><p>For a useful report, note your branch, thirst reading and water supply before and after one short trip. A lower water supply alone cannot tell you which fix applies.</p>"
         },
         {
-          "h": "September 23, 2026 · Two ways to autoexplore in 211.55",
-          "body": "<p><strong>Start with Standard</strong> if you like the older route choices. Freehold made it the default. Switch to Performance if calculating paths makes exploration sluggish on your machine. It reduces CPU demand but can send your character on a longer route.</p><p>A machine that responds faster can still spend more in-game turns getting across a room. When a short route matters, stop autoexplore and steer through the narrow passage yourself. To compare modes, watch both the delay between moves and how often your character retraces a corridor.</p>"
+          "h": "213.23 · Burrowing crab claws stuck on short blades",
+          "body": "<p>Build 213.23 also fixed burrowing crab claws acting as short blades regardless of the mode you picked. If another mode appears to have no effect, compare your installed build with the fix before spending skill points to work around it. See <a href=\"/updates/recent-updates/\">Diaspora setup on Steam</a> for branch and save guidance.</p>"
         },
         {
-          "h": "When Domination breaks",
-          "body": "<p>The same patch stops autoexplore when Domination ends. If movement halts at that moment, check which body you are controlling and what is in view before pressing the key again. A new route can be a poor choice from a different starting position.</p>"
+          "h": "September 2026 · Which autoexplore mode in 211.55?",
+          "body": "<p>Choose <strong>Standard</strong> for the older pathfinding behaviour. It became the default in this build. Try <strong>Performance</strong> if pathfinding taxes your CPU. That mode uses less processing power but can take a more roundabout route.</p><p>To compare them, watch for two different delays. Does your character pause between moves, or do they move promptly but revisit the same corridor? In the second case, try Standard before adjusting other settings.</p><p>If movement stops just as Domination breaks, check which body you control. This patch deliberately interrupts autoexplore at that point.</p>"
         },
         {
-          "h": "July 4, 2026 · What triggers digging in 211.50?",
-          "body": "<p>Freehold restricted automatic digging to reaching an object of interest that you have already revealed. If you are trying to search behind an unexplored wall, choose the excavation yourself. If autoexplore unexpectedly starts digging, look for a known target on the far side.</p><p>The patch also made autoexplore more likely to keep its target after an interruption. If your character heads back toward the same distant item, walk manually to the area you meant to investigate instead of repeatedly restarting the command.</p>"
+          "h": "July 2026 · Why would autoexplore start digging?",
+          "body": "<p>In 211.50, autoexplore can dig only to reach a previously revealed object of interest. Imagine a wall with a known target beyond it. That target could explain a digging attempt. A wall with only unexplored ground behind it gives you no such reason to expect one.</p><p>This build also made autoexplore more likely to retain its target through an interruption. If you resume and head back towards the same wall, check for a target you had already discovered.</p>"
         }
       ],
       "related": [
@@ -4539,18 +4539,18 @@
           "href": "/mutations/mental-mutations/"
         }
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-24",
       "releaseSources": [
         {
-          "label": "Caves of Qud · Build 213.23",
-          "url": "https://steamcommunity.com/games/333640/announcements/detail/681895385810077110"
+          "label": "Freehold Games on Steam · December 2026 entries for 213.23 and Diaspora 213.21",
+          "url": "https://store.steampowered.com/oldnews/?appgroupname=Caves+of+Qud&appids=333640&enddate=1798790400&feed=steam_community_announcements"
         },
         {
-          "label": "Freehold Games · 211.55 autoexplore patch",
+          "label": "Freehold Games · 211.55 autoexplore modes and Domination",
           "url": "https://freeholdgames.itch.io/cavesofqud/devlog/1675043/autoexplore-patch-september-23-2026"
         },
         {
-          "label": "Freehold Games · 211.50 maintenance patch",
+          "label": "Freehold Games · 211.50 digging and interrupted routes",
           "url": "https://freeholdgames.itch.io/cavesofqud/devlog/1574536/maintenance-patch-july-4-2026"
         }
       ]

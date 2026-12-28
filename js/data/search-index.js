@@ -122,7 +122,7 @@
       "title": "Best Mutations",
       "sub": "Mutations",
       "href": "/mutations/best-mutations/",
-      "tags": "The best mutations are not just high-damage powers. They are tools that solve Qud problems: escaping, scouting, surviving bad terrain and controlling fights before they spiral. Escape tools are premium Mobility wins more runs than greed Damage needs positioning support Utility mutations scale quietly Beginner picks should be easy to use under pressure Starting Builds True Kin vs Mutant Mutation Tier List Mental Mutations Physical Mutations Best Builds"
+      "tags": "Pick Multiple Legs if you usually have a clear path out. Pick Phasing if a wall cuts off your retreat. Pick Teleportation if you can accept a wide spread of landing spots. Multiple Legs costs 5 points Phasing costs 4 points Teleportation costs 5 points Compare at mutation level 1 Check the landing area before committing Five points left on the character screen An open corridor favors Multiple Legs A thin wall favors Phasing A broad landing area favors Teleportation"
     },
     {
       "title": "Physical Mutations",

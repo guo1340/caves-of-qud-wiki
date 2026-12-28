@@ -530,100 +530,66 @@
       "category": "mutations",
       "id": "best-mutations",
       "title": "Best Mutations",
-      "summary": "The best mutations are not just high-damage powers. They are tools that solve Qud problems: escaping, scouting, surviving bad terrain and controlling fights before they spiral.",
+      "summary": "Pick Multiple Legs if you usually have a clear path out. Pick Phasing if a wall cuts off your retreat. Pick Teleportation if you can accept a wide spread of landing spots.",
       "stats": [
-        "Escape tools are premium",
-        "Mobility wins more runs than greed",
-        "Damage needs positioning support",
-        "Utility mutations scale quietly",
-        "Beginner picks should be easy to use under pressure"
+        "Multiple Legs costs 5 points",
+        "Phasing costs 4 points",
+        "Teleportation costs 5 points",
+        "Compare at mutation level 1",
+        "Check the landing area before committing"
       ],
       "sections": [
         {
-          "h": "Overview",
-          "body": "<p>When experienced players talk about the best mutations, they usually mean reliability, not spectacle. A flashy damage mutation is good when the fight is fair. The best mutations help when the fight is not fair: you are surrounded, blind, lost, out-ranged, diseased, ambushed or one turn away from a mistake becoming permanent.</p><p>For beginners, prioritize mutations that are easy to understand under pressure. Movement, defense, scouting and clean ranged damage all teach better play. More complicated mental kits can be stronger later, but they ask for more knowledge.</p>"
+          "h": "Five points left on the character screen",
+          "body": "<p>Suppose you have five points to spend and all three choices are available. My default is <strong>Multiple Legs</strong>. The movement bonus helps you open a gap as soon as you see trouble. If your last character died trapped against a wall, I would spend four points on <strong>Phasing</strong> instead and keep the remaining point for another choice.</p><p>Before deciding, picture the room where you lost the run. Was the exit open, blocked by a wall, or so far away that you wanted to skip the approach entirely?</p>"
         },
         {
-          "h": "Why It Matters",
-          "body": "<p>Mutation choices define your failure points. If every mutation is offensive, your character can still die to positioning. If every mutation is utility, you may survive without having a clean way to end fights. A good mutation package gives you one way to win normal fights and one way to refuse bad fights.</p><p>This is why community recommendations often sound less glamorous than expected. The mutation that gets you out of a bad room may save more runs than the mutation that wins a fight you already understood.</p>"
+          "h": "An open corridor favors Multiple Legs",
+          "body": "<p>At level 1 this physical mutation adds 20 move speed and 6% carrying capacity. Start backing down the corridor while the route is still clear. More speed does little for your escape plan if you let enemies close both ends first.</p><p>You also gain a second pair of feet. When comparing boots, remember that the game averages their armor and dodge values across the two slots. Two identical pairs give the same armor and dodge as one pair on a character with one feet slot.</p>"
         },
         {
-          "h": "Practical Uses",
-          "body": "<p>Use mobility mutations to choose engagement distance. Use defensive mutations to buy time for recoils, healing or repositioning. Use scouting mutations to avoid entering bad rooms blindly. Use damage mutations when they fit your attributes and do not require you to stand in foolish places.</p><p>The practical question is always: what does this mutation let me do that mundane gear cannot do yet? If the answer is escape, information or reliable control, it is probably more valuable than it looks.</p>"
+          "h": "A thin wall favors Phasing",
+          "body": "<p>Imagine a one-tile wall with open ground directly behind it. Identify that open tile before activating Phase. At level 1 you have seven rounds of phasing. Cross the wall early, step clear of solid terrain and then switch the power off. The cooldown starts when you phase out.</p><p>If you cannot see where the wall ends, look for another route. Returning to normal inside a wall surrounded on all eight sides by walls can kill you. A phased attacker can also remain a threat while you cross.</p>"
         },
         {
-          "h": "Strengths",
-          "list": [
-            "Mobility mutations protect both beginners and veterans because positioning matters forever.",
-            "Defensive powers can turn sudden lethal encounters into recoverable situations.",
-            "Utility mutations such as scouting or environmental answers reduce unknown risk.",
-            "Reliable ranged or area damage helps when melee trades are not safe.",
-            "Good mutation packages make the character easier to pilot under stress."
-          ]
-        },
-        {
-          "h": "Weaknesses",
-          "list": [
-            "Some strong mutations need experience before they feel strong.",
-            "Pure damage picks can create overconfidence.",
-            "Mental-heavy builds can introduce additional threat-management concerns.",
-            "Mutation point spread can become inefficient if every power wants investment.",
-            "Beginner players may forget active powers when panic starts."
-          ]
-        },
-        {
-          "h": "Community Opinions",
-          "body": "<p>Community recommendations frequently elevate escape and control tools. Players often talk about force effects, mobility, flight, teleport-style answers and practical physical mutations because they prevent sudden deaths. Damage mutations still get love, but veterans tend to value powers that change whether a fight has to happen at all.</p><p>Esper opinions remain divided. Many players consider mental mutations extremely powerful, but beginner discussions often warn that they are better after you understand enemy pressure, positioning and the broader world.</p>"
-        },
-        {
-          "h": "Common Mistakes",
-          "body": "<p>The classic mistake is treating a tier list as a shopping list. A mutation that is excellent in one build may be redundant in another. Another mistake is choosing powers for late-game fantasy while ignoring the first dangerous ruin. If a mutation cannot help before your character stabilizes, it is not carrying the run yet.</p><p>Also avoid buying powers that all demand constant active attention. New players already have enough to track. Your first package should be memorable and usable.</p>"
-        },
-        {
-          "h": "Recommendations",
-          "body": "<p>For beginners, choose one primary combat tool, one mobility or escape tool, and one utility or defensive tool. If you already have a strong ranged plan, value escape more. If you already have mobility, value durability or scouting. The best mutation is the one that covers the next thing most likely to kill you.</p><p>Once you understand early survival, experiment with stranger mental packages and synergy-heavy builds. They are more rewarding when you can already recognize when the run is drifting into danger.</p>"
-        },
-        {
-          "h": "Related Articles",
-          "list": [
-            "Starting Builds: /beginner-guide/starting-builds",
-            "True Kin vs Mutant: /comparisons/true-kin-vs-mutant",
-            "Mutation Tier List: /mutations/mutation-tier-list",
-            "Mental Mutations: /mutations/mental-mutations",
-            "Best Builds: /builds/best-builds"
-          ]
+          "h": "A broad landing area favors Teleportation",
+          "body": "<p>This mental mutation lets you aim at a visible or previously explored tile. At level 1 the uncertainty radius is 12 tiles. The game picks a destination within the displayed area. Move the target and compare the edges before confirming.</p><p>For example, if a dangerous doorway is only six tiles from your chosen center, that doorway can still fall inside the spread. Aim farther into open ground or take the corridor on foot. An impassable landing can shunt you to a neighboring tile, so leave room around obstacles.</p><p>Both Teleportation and Phasing distort reality. Under normality you may lose access to both. If you are counting on one as a backup for the other, mark a walking route too.</p>"
         }
       ],
       "related": [
         {
-          "label": "Starting Builds",
-          "href": "/beginner-guide/starting-builds/"
+          "label": "Physical mutations",
+          "href": "/mutations/physical-mutations"
         },
         {
-          "label": "True Kin vs Mutant",
-          "href": "/comparisons/true-kin-vs-mutant/"
+          "label": "Mental mutations",
+          "href": "/mutations/mental-mutations"
         },
         {
-          "label": "Mutation Tier List",
-          "href": "/mutations/mutation-tier-list/"
-        },
-        {
-          "label": "Mental Mutations",
-          "href": "/mutations/mental-mutations/"
-        },
-        {
-          "label": "Physical Mutations",
-          "href": "/mutations/physical-mutations/"
-        },
-        {
-          "label": "Best Builds",
-          "href": "/builds/best-builds/"
+          "label": "Mutation combos",
+          "href": "/mutations/mutation-combos"
         }
       ],
       "sources": [
         "officialWiki",
         "community",
         "steam"
+      ],
+      "lastUpdated": "2026-12-28",
+      "scope": "Unmodded Caves of Qud. Costs follow the official wiki records for 2.0.206.63. Examples use effective mutation level 1. Check the preview in your own build.",
+      "references": [
+        {
+          "label": "Multiple Legs · movement, load and footwear",
+          "url": "https://wiki.cavesofqud.com/wiki/Multiple_Legs"
+        },
+        {
+          "label": "Phasing · duration and hazards inside walls",
+          "url": "https://wiki.cavesofqud.com/wiki/Phasing"
+        },
+        {
+          "label": "Teleportation · targeting, scatter and obstacles",
+          "url": "https://wiki.cavesofqud.com/wiki/Teleportation"
+        }
       ]
     },
     {

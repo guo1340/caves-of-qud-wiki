@@ -133,6 +133,7 @@
   }
   function renderRightNav() {
     const fieldNote = {
+      '/updates/recent-updates': 'Check the number of Floating Nearby slots before spending four points on Psionic Hands.',
       '/updates/patch-notes': 'For a world map report, record thirst and water carried separately. Include your build and branch.',
       '/mutations/best-mutations': 'Trace a route to open ground before you phase through a wall. Where will you stand when the effect ends?',
       '/mutations/physical-mutations': 'Think back to the last action that left you exposed. Did you need a faster step or a faster reload?',

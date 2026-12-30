@@ -452,7 +452,7 @@
       "title": "How to Start Diaspora on Steam",
       "sub": "Updates",
       "href": "/updates/recent-updates/",
-      "tags": "Find the new animal and plant choices, protect your original save and check which Diaspora hotfix covers a missing skill or a changed trait. December 9, 2026 Early Access Steam branch 213.20 213.21"
+      "tags": "Enable Diaspora on Steam, check for playable spiders and work out when to choose Psionic Hand or Psionic Hands. Steam PC Early Access diaspora branch 213.20 and 213.21 December 17 patch Psionic Hand"
     },
     {
       "title": "True Kin vs Mutant",

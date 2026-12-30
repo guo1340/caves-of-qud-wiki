@@ -4525,26 +4525,30 @@
       "category": "updates",
       "id": "recent-updates",
       "title": "How to Start Diaspora on Steam",
-      "summary": "Find the new animal and plant choices, protect your original save and check which Diaspora hotfix covers a missing skill or a changed trait.",
+      "summary": "Enable Diaspora on Steam, check for playable spiders and work out when to choose Psionic Hand or Psionic Hands.",
       "stats": [
-        "December 9, 2026",
+        "Steam PC",
         "Early Access",
-        "Steam branch",
-        "213.20",
-        "213.21"
+        "diaspora branch",
+        "213.20 and 213.21",
+        "December 17 patch"
       ],
       "sections": [
         {
-          "h": "December 9, 2026 · Getting the expansion to appear",
-          "body": "<p>The Diaspora expansion launched in Early Access on a separate Steam branch. If you own the DLC but the character creator still looks familiar, check both the Steam branch and the content settings in Qud.</p><p><strong>On first launch</strong>, accept the prompt to switch to the <code>diaspora</code> branch. The game closes while Steam downloads the build. Once the download finishes, reopen Qud and check that Diaspora is enabled under Mods on the main menu.</p><p>Start a fresh character to see the full set of changes. Look for an animal or plant stock, such as a frog or vine, or the new True Kin choices from the Great Rondures. Freehold recommends backing up an existing save before trying to bring it across.</p>"
+          "h": "I bought Diaspora. Where are the new characters?",
+          "body": "<p>Check two settings. Steam needs the <code>diaspora</code> branch, and Qud needs the expansion enabled under <strong>Mods</strong> on the main menu. The December 9, 2026 launch instructions cover the Steam Early Access version.</p><p>On your first launch after buying the expansion, choose <strong>Yes</strong> when asked to change branches. Qud closes while Steam downloads the build. Wait for it to finish, open the game again and check Mods.</p><p>Freehold recommends a new game for the full set of features. Back up an old save before trying to move it across. In character creation, look for an animal such as a frog, a plant such as a vine, or a True Kin choice from the Great Rondures.</p>"
         },
         {
-          "h": "December 11 · Skills and weapons in 213.20",
-          "body": "<p>If you can equip a cestus or maw but cannot use a weapon skill, check your build before abandoning the character. The 213.20 patch addressed this combination. It also corrected water ritual skill labels and a problem opening the Skills screen with the expansion disabled.</p><p>For a vine with burrowing claws, turn the claws off and try climbing again. This specific interaction changed in 213.20.</p>"
+          "h": "Frogs appear but spiders are missing",
+          "body": "<p>A frog was available at launch. Playable spiders arrived eight days later, on December 17. If you see the frog but cannot pick a spider, check whether Steam has finished downloading that feature patch before you change any saves.</p><p>Want a quick way to look for other additions from the same patch? Check the animal presets for Bears Repeating or the plant presets for Seed-Spitting Vine.</p>"
         },
         {
-          "h": "December 12 · Character creation in 213.21",
-          "body": "<p>Randomizing mutations now keeps species traits. Pick your species first, note its traits, then reroll the mutations. You should no longer have to choose between keeping the traits and trying a different random build.</p><p>The patch also fixed a problem where thirst failed to drop during world travel. A later patch addressed a separate issue with automatic drinking. If a report describes water use, ask which version the player was running.</p>"
+          "h": "One hand or two?",
+          "body": "<p>The December 17 patch set <strong>Psionic Hand</strong> at three mutation points and added <strong>Psionic Hands</strong> at four. The two choices exclude each other. The plural version needs at least two Floating Nearby slots.</p><p>Suppose you have four points left. With one such slot, you fall short of the requirement for the pair even though you can afford it. With two slots, the pair uses all four points. If both choices are available, taking the single hand leaves one point for something else.</p>"
+        },
+        {
+          "h": "Which earlier fix applies to my character?",
+          "body": "<p><strong>December 11 · 213.20.</strong> If you cannot use a weapon skill while wearing a cestus or maw, check for this hotfix. It also corrected skill names during water rituals and fixed the Skills screen failing to load with the expansion disabled. A vine with Burrowing Claws can climb walls with the claws switched off.</p><p><strong>December 12 · 213.21.</strong> Pick a species, note its traits and randomize your mutations. The traits should stay in place from this patch onward. This build also fixed thirst failing to decrease on the world map. Unexpected automatic drinking was a separate fix in 213.23. See the patch guide below for that comparison.</p>"
         }
       ],
       "related": [
@@ -4557,11 +4561,15 @@
           "href": "/mutations/mutation-combos/"
         }
       ],
-      "lastUpdated": "2026-12-17",
+      "lastUpdated": "2026-12-30",
       "releaseSources": [
         {
           "label": "Caves of Qud · Diaspora launch and Steam setup",
           "url": "https://steamcommunity.com/games/333640/announcements/detail/711168036880517657"
+        },
+        {
+          "label": "Caves of Qud · Playable spiders and psionic hand costs",
+          "url": "https://store.steampowered.com/news/app/333640/view/714547004504539681"
         },
         {
           "label": "Caves of Qud · 213.20 fixes",

@@ -39,19 +39,53 @@
   }
 
   function adSlot(kind) {
-    // Keep the home feature break and the separate end-of-article slot.
-    if (kind === 'banner' && route() !== '/') return '';
+    if (kind === 'banner') return '';
     if (isAdFreeDirectory()) return '';
     if (D.infoPages[route().split('/')[1]]) return '';
-    const banner = kind === 'banner';
-    return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
+    return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" data-ad-format="auto" data-full-width-responsive="true"></ins></div>`;
   }
   function loadAds() {
     if (isAdFreeDirectory()) return;
-    if (!window.adsbygoogle) return;
-    document.querySelectorAll('.adsbygoogle:not([data-adsbygoogle-status])').forEach(() => {
-      try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
-    });
+    if (window.__GW_PRERENDER__) return;
+    const script = document.querySelector('script[src*="/pagead/js/adsbygoogle.js"]');
+    if (!script) return;
+
+    // The asynchronous library and the initial loading screen can finish in either order.
+    function start() {
+      const pending = new Map();
+      for (const unit of document.querySelectorAll('.ad-slot > ins.adsbygoogle:not([data-adsbygoogle-status])')) {
+        pending.set(unit.parentElement, unit);
+        // A push selects the next unit in DOM order. Do not let a hidden
+        // sidebar take the request intended for an article.
+        unit.remove();
+      }
+      if (!pending.size) return;
+      const observer = window.ResizeObserver ? new ResizeObserver(requestVisible) : null;
+      const reveal = new MutationObserver(requestVisible);
+      function requestVisible() {
+        if (document.documentElement.classList.contains('loading') || document.body.classList.contains('is-loading')) return;
+        for (const [box, unit] of pending) {
+          if (!box.isConnected || !box.clientWidth || getComputedStyle(box).visibility !== 'visible') continue;
+          pending.delete(box);
+          if (observer) observer.unobserve(box);
+          box.appendChild(unit);
+          try { window.adsbygoogle.push({}); } catch (e) { /* Ads unavailable. */ }
+        }
+        if (!pending.size) {
+          reveal.disconnect();
+          window.removeEventListener('resize', requestVisible);
+        }
+      }
+      if (observer) pending.forEach((unit, box) => observer.observe(box));
+      else window.addEventListener('resize', requestVisible);
+      for (const node of [document.documentElement, document.body]) {
+        reveal.observe(node, { attributes: true, attributeFilter: ['class'] });
+      }
+      requestVisible();
+    }
+
+    if (window.adsbygoogle) start();
+    else script.addEventListener('load', start, { once: true });
   }
   function releaseLoadingBuffer() {
     const root = document.documentElement;
@@ -189,7 +223,6 @@
       </div>
     </section>
     <nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="caves-of-qud" href="https://gamewikihub.com/news/#caves-of-qud">Caves of Qud news on GameWikiHub</a><a href="/updates/patch-notes/">Patch guide</a></nav>
-    ${adSlot('banner')}
     <div class="home-grid">
       <section class="page"><h2>Choose a guide</h2><ul class="link-list">${guides.join('')}</ul></section>
       <section class="page terminal-panel">
@@ -245,7 +278,7 @@
     else if (seg.length === 2) renderDetail(seg[0], seg[1]);
     else render404(r);
     applySeo(r);
-    setTimeout(loadAds, 100);
+    setTimeout(loadAds, 0);
   }
   function go(path) {
     const clean = path.replace(/\/$/, '') || '/';
@@ -311,7 +344,7 @@
   if (window.__GW_PRERENDER__) {
     navigate();
   } else {
-    setTimeout(loadAds, 100);
+    setTimeout(loadAds, 0);
   }
   setTimeout(releaseLoadingBuffer, 320);
 })();

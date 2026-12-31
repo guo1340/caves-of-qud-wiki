@@ -222,7 +222,7 @@
         </nav>
       </div>
     </section>
-    <nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="caves-of-qud" href="https://gamewikihub.com/news/#caves-of-qud">Caves of Qud news on GameWikiHub</a><a href="/updates/patch-notes/">Patch guide</a></nav>
+    <nav class="game-news" aria-label="Game updates"><strong>News</strong><a data-gwh-news="caves-of-qud" href="https://gamewikihub.com/news/#caves-of-qud">Caves of Qud news on GameWikiHub</a><a href="https://gamewikihub.com/news/feed.xml" type="application/rss+xml">All games RSS</a><a href="/updates/patch-notes/">Patch guide</a></nav>
     <div class="home-grid">
       <section class="page"><h2>Choose a guide</h2><ul class="link-list">${guides.join('')}</ul></section>
       <section class="page terminal-panel">

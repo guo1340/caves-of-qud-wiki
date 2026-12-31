@@ -336,3 +336,47 @@ function run() {
   );
 }
 run();
+
+// Include hand-picked next steps in the static article, even without JavaScript.
+function addFurtherReading() {
+  const links = {
+    "beginner-guide/beginner-mistakes/index.html": [
+      [
+        "https://caves-of-qud.gamewikihub.com/maps/rainbow-wood/",
+        "Plan the final approach to the Rainbow Wood"
+      ]
+    ],
+    "beginner-guide/reputation-basics/index.html": [
+      [
+        "https://caves-of-qud.gamewikihub.com/factions/goatfolk/",
+        "Check the Goatfolk reputation bonus from a fork-horned helm"
+      ]
+    ],
+    "factions/reputation-guide/index.html": [
+      [
+        "https://caves-of-qud.gamewikihub.com/factions/putus-templar/",
+        "Putus Templar faction guide"
+      ]
+    ],
+    "skills/skill-progression/index.html": [
+      [
+        "https://caves-of-qud.gamewikihub.com/builds/tinker-build/",
+        "Budget skill points for a Tinker build"
+      ]
+    ]
+  };
+  const escapeText = text => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  for (const [name, items] of Object.entries(links)) {
+    const file = require('path').join(__dirname, name);
+    const doc = fs.readFileSync(file, 'utf8');
+    if (doc.split('</main>').length !== 2 || doc.includes('aria-label="Further reading"')) {
+      throw new Error('Unexpected article layout in ' + name);
+    }
+    const anchors = items.map(([url, label]) =>
+      '<a style="display:block;min-width:0;padding:.5rem 0;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.22em;color:inherit;font-size:1rem" href="' + url + '">' + escapeText(label) + '</a>'
+    ).join('');
+    const nav = '<nav aria-label="Further reading" style="display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1rem;margin:2.25rem 0 1.25rem;padding:1rem;border:1px solid currentColor;border-radius:.45rem;text-align:left;line-height:1.45"><strong style="font-size:.9rem">Further reading</strong>' + anchors + '</nav>';
+    fs.writeFileSync(file, doc.replace('</main>', () => nav + '\n</main>'));
+  }
+}
+addFurtherReading();

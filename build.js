@@ -257,7 +257,7 @@ function buildPage(template, route) {
   if (route === '/') {
     html = html.replace('</head>', '  <script defer src="/js/hub-news.js"></script>\n  </head>');
   }
-  if (route === '/updates' || M.routeInfo(route).kind === 'info') {
+  if (['/updates', '/lore', '/mods', '/beginner-guide'].includes(route) || M.routeInfo(route).kind === 'info') {
     html = html.replace(/\s*<script\b[^>]*\bsrc="https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js[^"]*"[^>]*><\/script>/g, '');
   }
   html = html.replace(

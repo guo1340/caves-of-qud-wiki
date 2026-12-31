@@ -41,7 +41,7 @@
       "title": "Beginner Guide",
       "icon": "compass",
       "summary": "Choose a guide for your current problem, from building a character to reading a missed attack or figuring out why a stranger turned hostile.",
-      "lastUpdated": "2026-12-24",
+      "lastUpdated": "2026-12-31",
       "scope": "Unmodded PC game. The melee example covers ordinary weapon damage. The wiki documents these combat rules for 2.0.201.49. Check the actual creature in your run.",
       "references": [
         {
@@ -67,6 +67,10 @@
         {
           "url": "https://wiki.cavesofqud.com/wiki/Water",
           "label": "Water · trade and thirst"
+        },
+        {
+          "label": "Sprint · default duration and melee cancellation",
+          "url": "https://wiki.cavesofqud.com/wiki/Sprint"
         }
       ],
       "heading": "Beginner guides by task",
@@ -617,6 +621,14 @@
         {
           "heading": "Keep two sets of notes",
           "body": "For a generated ruler, record the run, ruler, event and where you read it together. If a friend describes a different event for the third ruler, keep that in their notes. A shared position in the sequence does not establish a shared biography. For a Resheph event, compare the two passages directly."
+        },
+        {
+          "heading": "Did the statue show a particular plague?",
+          "body": "A history clue about Resheph follows. His statue at the Six Day Stilt presents him as a healer. Your notes from the annals might point to 3 BR, when the water turned salty. A friend might choose 2 BR, when limbs turned to iron."
+        },
+        {
+          "heading": "Keep the date open",
+          "body": "Both annals describe him healing people during a plague. The statue inscription gives no year. File it under Resheph with the date unknown. Keep the salt and iron details on their own dated entries. You can agree about the healer without deciding which year the sculptor meant."
         }
       ],
       "cardNotes": {
@@ -629,10 +641,14 @@
         {
           "label": "Sultan succession and generated histories",
           "url": "https://wiki.cavesofqud.com/wiki/Sultan"
+        },
+        {
+          "label": "Resheph · statue and dated annals (story spoilers)",
+          "url": "https://wiki.cavesofqud.com/wiki/Resheph"
         }
       ],
       "scope": "Sultan histories. The suggested note system is optional.",
-      "lastUpdated": "2026-12-18"
+      "lastUpdated": "2026-12-31"
     },
     {
       "id": "mods",
@@ -643,6 +659,14 @@
         {
           "heading": "Start with the launch path",
           "body": "For a Steam Workshop installation, use the Steam account you play with, subscribe on the mod page and let the desktop client finish the download. Launch Qud through Steam. Running the executable outside Steam can leave Workshop mods unloaded."
+        },
+        {
+          "heading": "Subscribed, but where is the new menu?",
+          "body": "Suppose a mod promises a new menu option. You subscribed yesterday, then started Qud from a shortcut to the game executable. Leave the subscription alone. Close the game and start it from your Steam Library with the same account. Check the exact screen the author describes."
+        },
+        {
+          "heading": "Read the result",
+          "body": "If the option appears through Steam, you have a working launch route. Skip the extra manual install. If it is missing both ways, the comparison has yet to show a conflict. Confirm the download finished, then read the mod page for any setup step needed to reveal the option."
         },
         {
           "heading": "Separate installation from conflicts",
@@ -666,7 +690,7 @@
         }
       ],
       "scope": "Steam desktop client. Compatibility depends on the individual mod and build.",
-      "lastUpdated": "2026-12-18"
+      "lastUpdated": "2026-12-31"
     },
     {
       "id": "updates",

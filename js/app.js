@@ -34,18 +34,20 @@
   };
   const icon = (name) => `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="${icons[name] || icons.scroll}" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
-  function isUpdateDirectory() {
-    return route().replace(/\/$/, '') === '/updates';
+  function isAdFreeDirectory() {
+    return ['/updates', '/lore', '/mods', '/beginner-guide'].includes(route().replace(/\/$/, ''));
   }
 
   function adSlot(kind) {
-    if (isUpdateDirectory()) return '';
+    // Keep the home feature break and the separate end-of-article slot.
+    if (kind === 'banner' && route() !== '/') return '';
+    if (isAdFreeDirectory()) return '';
     if (D.infoPages[route().split('/')[1]]) return '';
     const banner = kind === 'banner';
     return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
   }
   function loadAds() {
-    if (isUpdateDirectory()) return;
+    if (isAdFreeDirectory()) return;
     if (!window.adsbygoogle) return;
     document.querySelectorAll('.adsbygoogle:not([data-adsbygoogle-status])').forEach(() => {
       try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
@@ -208,6 +210,13 @@
     const firstTrip = id === 'beginner-guide' ? `<h2>Did the problem start before or after the first swing?</h2>
       <p>Suppose your faction reputation is zero. A creature with a neutral demeanor may leave you alone on the road and attack in its faction’s holy place. An aggressive one can attack in either location. Use Look to check its attitude. If the trouble started before you swung, open <a href="/beginner-guide/reputation-basics/">Reputation Basics</a>.</p>
       <p>If you chose to fight, read the result of one swing. A miss points you toward the hit roll. A hit that deals no ordinary weapon damage calls for a look at armor and penetration. Follow the two stages in <a href="/beginner-guide/combat-basics/">Combat Basics</a>.</p>
+      <h2>Can you reach the exit without swinging?</h2>
+      <p>Suppose a hostile creature is beside you and Sprint is ready. A clear path leads back the way you came. The shorter route goes through the creature. Which route would you take?</p>
+      <details style="padding:0.9em;border:1px solid currentColor;margin:1em 0">
+        <summary style="cursor:pointer"><strong>Compare the two routes</strong></summary>
+        <p><strong>Open path.</strong> Activate Sprint and move along the clear tiles. By default it doubles movement speed for ten turns. Watch the route as you move. A new obstacle can change your plan.</p>
+        <p><strong>Blocked shortcut.</strong> A melee attack ends the sprint. If reaching the exit is the goal, avoid a route that requires a swing. The movement bonus alone cannot guarantee an escape.</p>
+      </details>
       <h2>Choose your next step</h2>` : '';
     main.innerHTML = `${adSlot('banner')}<section class="page"><h1>${esc(c.heading || c.title)}</h1><div class="breadcrumb">Home / ${esc(c.title)}</div><p class="lead">${esc(c.summary)}</p>${firstTrip}${routeAdvice}<div class="cards">${pages.map((p) => `<a class="card" href="/${esc(p.category)}/${esc(p.id)}/"><h4>${esc(p.heading || p.title)}</h4><p>${esc(c.cardNotes?.[p.id] || p.summary)}</p></a>`).join('')}</div>${c.references ? sourceNotes(c) : ''}</section>${adSlot('in-article')}`;
   }

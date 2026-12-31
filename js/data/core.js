@@ -672,33 +672,58 @@
       "id": "updates",
       "title": "Updates",
       "icon": "signal",
-      "summary": "Choose the setup guide for Diaspora or the patch guide for changes to autoexplore.",
+      "summary": "Match your Steam branch and build to the right Caves of Qud notes. Check Diaspora character options or compare Standard and Performance autoexplore.",
       "decisions": [
         {
-          "heading": "Which mode should you try?",
-          "body": "Build 211.55 introduced Standard as the default with the older pathing. Performance reduces CPU use and can take a less direct route. If you dislike detours, compare against Standard first. If CPU load is the issue, test Performance on a comparable area."
+          "heading": "Base game · Should I see animal characters?",
+          "body": "If you play the stable base game and cannot select a frog, check which release the guide describes before changing your install. Freehold’s December 7 preview put the new character choices in the Diaspora expansion at its Early Access launch. Missing those choices on the base game alone was expected."
         },
         {
-          "heading": "Report an unexpected stop",
-          "body": "In 211.55, losing domination interrupts autoexplore. If the stop happened as domination broke, record that event. For a repeatable report, include the build number, mode and last action before the stop. Keep a separate record for each build."
+          "heading": "Diaspora · I can choose a frog but no spider",
+          "body": "A frog was playable at launch on December 9. Spiders arrived in the December 17 feature patch. If you can already pick a frog, check whether the later patch has downloaded. If neither choice appears, check the diaspora branch in Steam and the expansion under Mods in Qud. Back up an existing save before trying to move it over. Freehold recommends a new game for all features."
+        },
+        {
+          "heading": "September beta · Why does my guide say Classic?",
+          "body": "The September 7 autoexplore test on the beta branch used Classic as its default in build 211.52. If you see Standard and Performance, check the build number before hunting through the menus for Classic. The names changed between those notes."
+        },
+        {
+          "heading": "Historical base patch · Which mode should I try?",
+          "body": "In build 211.55, Standard used the older pathing and was the default. Performance used less CPU but could take a longer route. If a detour bothers you, try Standard. If the game slows down, compare Performance in a similar area. Keep the branch and build fixed so you only change one setting."
+        },
+        {
+          "heading": "A detour or a stop?",
+          "body": "Suppose your route curved around a room and then autoexplore stopped as domination broke. Treat these as two observations. The 211.55 notes list losing domination as an interruption. Switching modes tests the route, but that alone cannot explain the stop. For a repeatable report include the build, branch, mode and last event before movement ended."
         }
       ],
       "cardNotes": {
-        "patch-notes": "Compare autoexplore behaviors by build.",
-        "recent-updates": "Find the Diaspora setup instructions for Steam."
+        "patch-notes": "Match world map thirst symptoms to a build or check the digging rules.",
+        "recent-updates": "Check the expansion setup and compare the two psionic hand options."
       },
       "references": [
         {
-          "label": "Freehold Games autoexplore patch 211.55",
-          "url": "https://freeholdgames.itch.io/cavesofqud/devlog/1675043/autoexplore-patch-september-23-2026"
+          "label": "December 7 · Base game and expansion scope",
+          "url": "https://store.steampowered.com/news/app/333640/view/711168036880516649"
         },
         {
-          "label": "Diaspora Early Access announcement",
-          "url": "https://steamcommunity.com/games/333640/announcements/detail/711168036880517657"
+          "label": "December 9 · Steam branch, Mods and save advice",
+          "url": "https://store.steampowered.com/news/app/333640/view/711168036880517656"
+        },
+        {
+          "label": "December 17 · Playable spiders",
+          "url": "https://store.steampowered.com/news/app/333640/view/714547004504539681"
+        },
+        {
+          "label": "September 7 · Autoexplore beta 211.52",
+          "url": "https://store.steampowered.com/news/app/333640/view/701026688965805539"
+        },
+        {
+          "label": "September 23 patch · Autoexplore 211.55",
+          "url": "https://store.steampowered.com/news/app/333640/view/679636495422719043"
         }
       ],
-      "scope": "Historical patch behavior in 211.55. Check your installed version before comparing results.",
-      "lastUpdated": "2026-12-18"
+      "scope": "Steam, 2026. These notes describe specific builds. Check the branch and version you play.",
+      "lastUpdated": "2026-12-31",
+      "heading": "Updates by branch and build"
     }
   ],
   "facts": [

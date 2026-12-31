@@ -34,12 +34,18 @@
   };
   const icon = (name) => `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="${icons[name] || icons.scroll}" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 
+  function isUpdateDirectory() {
+    return route().replace(/\/$/, '') === '/updates';
+  }
+
   function adSlot(kind) {
+    if (isUpdateDirectory()) return '';
     if (D.infoPages[route().split('/')[1]]) return '';
     const banner = kind === 'banner';
     return `<div class="ad-slot ad-${esc(kind)}" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisements</span><ins class="adsbygoogle" style="display:block;${banner ? 'width:100%;height:90px;' : ''}" data-ad-client="ca-pub-1319817671788428" data-ad-slot="6141169453" ${banner ? '' : 'data-ad-format="auto"'} data-full-width-responsive="true"></ins></div>`;
   }
   function loadAds() {
+    if (isUpdateDirectory()) return;
     if (!window.adsbygoogle) return;
     document.querySelectorAll('.adsbygoogle:not([data-adsbygoogle-status])').forEach(() => {
       try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
@@ -133,6 +139,7 @@
   }
   function renderRightNav() {
     const fieldNote = {
+      '/updates': 'Before comparing two patch notes, write down the branch, build number and one thing you expected to happen.',
       '/updates/recent-updates': 'Check the number of Floating Nearby slots before spending four points on Psionic Hands.',
       '/updates/patch-notes': 'For a world map report, record thirst and water carried separately. Include your build and branch.',
       '/mutations/best-mutations': 'Trace a route to open ground before you phase through a wall. Where will you stand when the effect ends?',

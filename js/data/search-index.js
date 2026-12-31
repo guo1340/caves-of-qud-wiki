@@ -77,10 +77,10 @@
       "tags": "If a Workshop mod seems missing, check how you launched Qud before installing another copy."
     },
     {
-      "title": "Updates",
+      "title": "Updates by branch and build",
       "sub": "Category",
       "href": "/updates/",
-      "tags": "Choose the setup guide for Diaspora or the patch guide for changes to autoexplore."
+      "tags": "Match your Steam branch and build to the right Caves of Qud notes. Check Diaspora character options or compare Standard and Performance autoexplore. Classic beta 211.52 211.55 frog spider"
     },
     {
       "title": "Your first trip from Joppa to Red Rock",

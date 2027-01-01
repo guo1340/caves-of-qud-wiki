@@ -256,6 +256,30 @@ function headBlock(route) {
 function buildPage(template, route) {
   let html = template.replace(/\s*<script defer src="\/js\/hub-news\.js"><\/script>/g, '');
   if (route === '/') {
+    // Serve the complete record immediately. Only switch to the mobile menu
+    // and search box once app.js has actually attached their handlers.
+    html = html
+      .replace(/\s*<script>\s*document\.documentElement\.classList\.add\("loading"\);\s*<\/script>/, '')
+      .replace(/\s*<div class="page-loader"[^>]*>[\s\S]*?<\/div>/, '')
+      .replace(/<script>\s*window\.addEventListener\("load",[\s\S]*?<\/script>/, `<script>
+      if (typeof document.getElementById('menuToggle')?.onclick === 'function') {
+        document.documentElement.classList.add('controls-ready');
+      }
+    </script>`);
+    if (html.includes('classList.add("loading")') || !html.includes("classList.add('controls-ready')")) {
+      throw new Error('Unexpected homepage loading markup');
+    }
+    html = html.replace('</head>', `  <style>
+      body { min-width: 0; }
+      html:not(.controls-ready) .search, html:not(.controls-ready) .menu-toggle { display: none; }
+      @media (max-width: 780px) {
+        html:not(.controls-ready) nav.top {
+          display: flex; width: 100%; flex-wrap: nowrap; overflow-x: auto;
+        }
+        html:not(.controls-ready) nav.top a { flex: none; min-height: 40px; display: flex; align-items: center; }
+      }
+    </style>
+  </head>`);
     html = html.replace('</head>', '  <script defer src="/js/hub-news.js"></script>\n  </head>');
   }
   if (['/updates', '/lore', '/mods', '/beginner-guide'].includes(route) || M.routeInfo(route).kind === 'info') {

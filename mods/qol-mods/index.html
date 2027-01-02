@@ -1,12 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-gwh-static>
   <head>
     <meta charset="UTF-8" />
     <base href="/" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script>
-      document.documentElement.classList.add("loading");
-    </script>
+    
     <!-- coq:head -->
     <title>QoL Mods | Caves of Qud Wiki</title>
     <meta name="description" content="For repeated repairs, start with Bulk Trader Services! For unloading loot or consolidating merchant inventories, compare M32’s QoL. The second choice also..." />
@@ -41,7 +39,17 @@
       src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1319817671788428"
       crossorigin="anonymous"
     ></script>
-  </head>
+  <style id="gwh-static">
+    html[data-gwh-static] .page-loader { display: none !important; }
+    html[data-gwh-static] body { min-width: 0; }
+    html[data-gwh-static] #main { min-width: 0; visibility: visible; opacity: 1; pointer-events: auto; transform: none; }
+    html[data-gwh-static]:not(.gwh-bound) :is(header .search, #menuToggle) { display: none; }
+    #main .gwh-collection { display: block; margin: 2rem 0 1rem; padding: 1rem 1.15rem; border-inline-start: .22rem solid currentColor; background: color-mix(in srgb,currentColor 5%,transparent); font: inherit; line-height: 1.55; overflow-wrap: anywhere; }
+    #main .gwh-collection a { display: inline-block; padding: .25rem 0; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+    #main .gwh-collection a:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+    #main .gwh-collection p { margin: .3rem 0 0; color: inherit; }
+  </style>
+</head>
   <body>
     <div class="scanlines" aria-hidden="true"></div>
 <header class="site">
@@ -112,7 +120,7 @@
 </footer>
     <script src="/js/data.js"></script>
     <script src="/js/meta.js"></script>
-    <script src="/js/app.js"></script>
+    <script src="/js/app.js?v=static-20270102"></script>
     <script>
       window.addEventListener("load", function () {
         document.documentElement.classList.remove("loading");

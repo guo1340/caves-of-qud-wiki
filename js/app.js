@@ -347,4 +347,5 @@
     setTimeout(loadAds, 0);
   }
   setTimeout(releaseLoadingBuffer, 320);
+  if (document.documentElement?.hasAttribute?.('data-gwh-static')) document.documentElement.classList.add('gwh-bound');
 })();

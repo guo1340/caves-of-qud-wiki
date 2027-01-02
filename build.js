@@ -352,7 +352,7 @@ function run() {
   allRoutes.forEach((route) => {
     const file = outPath(route);
     fs.mkdirSync(path.dirname(file), { recursive: true });
-    fs.writeFileSync(file, buildPage(template, route), "utf8");
+    fs.writeFileSync(file, staticArticle(route, buildPage(template, route)), 'utf8');
   });
   writeSitemap(allRoutes);
   verifySitemapCoverage(allRoutes);
@@ -405,3 +405,31 @@ function addFurtherReading() {
   }
 }
 addFurtherReading();
+
+// Serve the article immediately. Only interactive navigation waits for app.js.
+function staticArticle(route, html) {
+  const key = route.replace(/\/+$/, '');
+  if (!key || key === '/404' || /<meta name="robots" content="noindex/i.test(html)) return html;
+  const collections = {
+    "/maps/joppa": "<nav class=\"gwh-collection\" aria-label=\"Related guide collection\"><a href=\"https://gamewikihub.com/guide-planner#read=caves-of-qud.maps.joppa,caves-of-qud.beginner-guide.water-economy,caves-of-qud.maps.salt-marshes\">Joppa trip in Guide Planner <span aria-hidden=\"true\">→</span></a><p>Scout from Joppa. Choose a starting point, set aside water for the return trip and check the Salt Marshes map.</p></nav>",
+    "/beginner-guide/water-economy": "<nav class=\"gwh-collection\" aria-label=\"Related guide collection\"><a href=\"https://gamewikihub.com/guide-planner#read=caves-of-qud.maps.joppa,caves-of-qud.beginner-guide.water-economy,caves-of-qud.maps.salt-marshes\">Joppa trip in Guide Planner <span aria-hidden=\"true\">→</span></a><p>Scout from Joppa. Choose a starting point, set aside water for the return trip and check the Salt Marshes map.</p></nav>",
+    "/maps/salt-marshes": "<nav class=\"gwh-collection\" aria-label=\"Related guide collection\"><a href=\"https://gamewikihub.com/guide-planner#read=caves-of-qud.maps.joppa,caves-of-qud.beginner-guide.water-economy,caves-of-qud.maps.salt-marshes\">Joppa trip in Guide Planner <span aria-hidden=\"true\">→</span></a><p>Scout from Joppa. Choose a starting point, set aside water for the return trip and check the Salt Marshes map.</p></nav>"
+  };
+  const pack = collections[key];
+  const styles = `<style id="gwh-static">
+    html[data-gwh-static] .page-loader { display: none !important; }
+    html[data-gwh-static] body { min-width: 0; }
+    html[data-gwh-static] #main { min-width: 0; visibility: visible; opacity: 1; pointer-events: auto; transform: none; }
+    html[data-gwh-static]:not(.gwh-bound) :is(header .search, #menuToggle) { display: none; }
+    #main .gwh-collection { display: block; margin: 2rem 0 1rem; padding: 1rem 1.15rem; border-inline-start: .22rem solid currentColor; background: color-mix(in srgb,currentColor 5%,transparent); font: inherit; line-height: 1.55; overflow-wrap: anywhere; }
+    #main .gwh-collection a { display: inline-block; padding: .25rem 0; font-weight: 700; text-decoration: underline; text-underline-offset: .18em; }
+    #main .gwh-collection a:focus-visible { outline: 2px solid currentColor; outline-offset: .2rem; }
+    #main .gwh-collection p { margin: .3rem 0 0; color: inherit; }
+  </style>`;
+  return html.replace('<html lang="en">', '<html lang="en" data-gwh-static>')
+    .replace(/<body class="(?:is-loading|pzw-loading|site-loading)">/, '<body>')
+    .replace(/<script>\s*document\.documentElement\.classList\.add\("loading"\);\s*<\/script>/, '')
+    .replace('</head>', () => styles + '\n</head>')
+    .replace('src="/js/app.js"', 'src="/js/app.js?v=static-20270102"')
+    .replace('</main>', () => (pack || '') + '</main>');
+}
